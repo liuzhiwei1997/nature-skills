@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nature MONAI"
+  short_description: "Build reproducible MONAI medical-imaging workflows"
+  default_prompt: "Use $nature-monai to design or debug a reproducible MONAI medical-imaging workflow."
