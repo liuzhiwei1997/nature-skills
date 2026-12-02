@@ -16,7 +16,7 @@ import warnings
 os.environ.setdefault("MPLCONFIGDIR", "/tmp/sci-figure-studio-mpl")
 os.environ.setdefault("XDG_CACHE_HOME", "/tmp/sci-figure-studio-cache")
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 API_URL = "https://api.openai.com/v1/responses"
 CHARTS = ["distribution", "paired", "scatter", "trend", "heatmap"]
 STYLES = ["editorial", "clinical", "technical"]

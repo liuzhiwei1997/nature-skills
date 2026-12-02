@@ -1,0 +1,1062 @@
+{
+  "generated_at": "2026-12-02T16:01:56.715421+00:00",
+  "metadata_records": 358497,
+  "distinct_dois": 341588,
+  "verified_journal_records": 357635,
+  "provider_journal_labels_with_hits": 247,
+  "open_access_with_pmcid": 32886,
+  "xml_status": {
+    "jats_figures_extracted": 708,
+    "not_requested": 357744,
+    "retrieval_failed": 41,
+    "retrieved_license_unresolved": 4
+  },
+  "figure_records": 4250,
+  "figures_visually_reviewed": 8,
+  "pubmed_unique_pmids": 356604,
+  "pubmed_only_pmids_pending_metadata": 0,
+  "pubmed_queries": [
+    {
+      "query_id": "de92f579d6f3177e",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 14,
+      "received": 14,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:17:51.450187+00:00"
+    },
+    {
+      "query_id": "e2fbc7b6c9cfcb10",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 948,
+      "received": 948,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:17:53.627547+00:00"
+    },
+    {
+      "query_id": "eb1b3d36c9b7bdb2",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1984/12/31\"[Date - Publication])",
+      "expected": 3077,
+      "received": 3077,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:17:57.491769+00:00"
+    },
+    {
+      "query_id": "4152125c9f01f33f",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1985/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 8693,
+      "received": 8693,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:17:58.332015+00:00"
+    },
+    {
+      "query_id": "1db3a309fc8a083a",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2005/12/31\"[Date - Publication])",
+      "expected": 5484,
+      "received": 5484,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:01.693633+00:00"
+    },
+    {
+      "query_id": "1bfb060af34f32bc",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2006/01/01\"[Date - Publication] : \"2012/12/31\"[Date - Publication])",
+      "expected": 6821,
+      "received": 6821,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:02.598791+00:00"
+    },
+    {
+      "query_id": "4c263395cd22c535",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2013/01/01\"[Date - Publication] : \"2016/12/31\"[Date - Publication])",
+      "expected": 7203,
+      "received": 7203,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:06.213410+00:00"
+    },
+    {
+      "query_id": "9a331002a4edbc1b",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2017/01/01\"[Date - Publication] : \"2019/12/31\"[Date - Publication])",
+      "expected": 6394,
+      "received": 6394,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:07.361980+00:00"
+    },
+    {
+      "query_id": "2e8aea4b2841453b",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2020/01/01\"[Date - Publication] : \"2021/12/31\"[Date - Publication])",
+      "expected": 4968,
+      "received": 4968,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:11.113716+00:00"
+    },
+    {
+      "query_id": "c2057674cbef71b8",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2022/01/01\"[Date - Publication] : \"2023/12/31\"[Date - Publication])",
+      "expected": 5394,
+      "received": 5394,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:11.943982+00:00"
+    },
+    {
+      "query_id": "4af3a842897daa98",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2024/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+      "expected": 7180,
+      "received": 7180,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:13.968924+00:00"
+    },
+    {
+      "query_id": "ebb71f0c3afca3c1",
+      "query": "(\"0002-9165\"[ISSN] OR \"0002-9297\"[ISSN] OR \"0002-9378\"[ISSN] OR \"0003-2700\"[ISSN] OR \"0003-3022\"[ISSN] OR \"0003-4819\"[ISSN] OR \"0003-4932\"[ISSN] OR \"0003-4967\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0196-0644\"[ISSN] OR \"0364-5134\"[ISSN] OR \"0935-9648\"[ISSN] OR \"1073-449X\"[ISSN] OR \"1078-8956\"[ISSN] OR \"1097-6760\"[ISSN] OR \"1097-6868\"[ISSN] OR \"1433-7851\"[ISSN] OR \"1468-2060\"[ISSN] OR \"1520-6882\"[ISSN] OR \"1521-3773\"[ISSN] OR \"1521-4095\"[ISSN] OR \"1528-1140\"[ISSN] OR \"1528-1175\"[ISSN] OR \"1531-8249\"[ISSN] OR \"1535-4970\"[ISSN] OR \"1537-6605\"[ISSN] OR \"1539-3704\"[ISSN] OR \"1546-170X\"[ISSN] OR \"1616-301X\"[ISSN] OR \"1616-3028\"[ISSN] OR \"1936-0851\"[ISSN] OR \"1936-086X\"[ISSN] OR \"1938-3207\"[ISSN] OR \"2041-1723\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 3639,
+      "received": 3639,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:14.564410+00:00"
+    },
+    {
+      "query_id": "d606c8abbfc5d62d",
+      "query": "(\"0006-4971\"[ISSN] OR \"0006-8950\"[ISSN] OR \"0007-1323\"[ISSN] OR \"0008-5472\"[ISSN] OR \"0009-7322\"[ISSN] OR \"0012-3692\"[ISSN] OR \"0090-3493\"[ISSN] OR \"0092-8674\"[ISSN] OR \"0149-5992\"[ISSN] OR \"0960-9822\"[ISSN] OR \"1058-4838\"[ISSN] OR \"1097-4172\"[ISSN] OR \"1365-2168\"[ISSN] OR \"1460-2156\"[ISSN] OR \"1524-4539\"[ISSN] OR \"1528-0020\"[ISSN] OR \"1530-0293\"[ISSN] OR \"1534-5807\"[ISSN] OR \"1535-6108\"[ISSN] OR \"1537-6591\"[ISSN] OR \"1538-7445\"[ISSN] OR \"1550-4131\"[ISSN] OR \"1875-9777\"[ISSN] OR \"1878-1551\"[ISSN] OR \"1878-3686\"[ISSN] OR \"1879-0445\"[ISSN] OR \"1931-3128\"[ISSN] OR \"1931-3543\"[ISSN] OR \"1932-7420\"[ISSN] OR \"1934-5909\"[ISSN] OR \"1934-6069\"[ISSN] OR \"1935-5548\"[ISSN] OR \"2041-6520\"[ISSN] OR \"2041-6539\"[ISSN] OR \"2326-5191\"[ISSN] OR \"2326-5205\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:16.184241+00:00"
+    },
+    {
+      "query_id": "6f35e66a6973e79c",
+      "query": "(\"0006-4971\"[ISSN] OR \"0006-8950\"[ISSN] OR \"0007-1323\"[ISSN] OR \"0008-5472\"[ISSN] OR \"0009-7322\"[ISSN] OR \"0012-3692\"[ISSN] OR \"0090-3493\"[ISSN] OR \"0092-8674\"[ISSN] OR \"0149-5992\"[ISSN] OR \"0960-9822\"[ISSN] OR \"1058-4838\"[ISSN] OR \"1097-4172\"[ISSN] OR \"1365-2168\"[ISSN] OR \"1460-2156\"[ISSN] OR \"1524-4539\"[ISSN] OR \"1528-0020\"[ISSN] OR \"1530-0293\"[ISSN] OR \"1534-5807\"[ISSN] OR \"1535-6108\"[ISSN] OR \"1537-6591\"[ISSN] OR \"1538-7445\"[ISSN] OR \"1550-4131\"[ISSN] OR \"1875-9777\"[ISSN] OR \"1878-1551\"[ISSN] OR \"1878-3686\"[ISSN] OR \"1879-0445\"[ISSN] OR \"1931-3128\"[ISSN] OR \"1931-3543\"[ISSN] OR \"1932-7420\"[ISSN] OR \"1934-5909\"[ISSN] OR \"1934-6069\"[ISSN] OR \"1935-5548\"[ISSN] OR \"2041-6520\"[ISSN] OR \"2041-6539\"[ISSN] OR \"2326-5191\"[ISSN] OR \"2326-5205\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 77,
+      "received": 77,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:17.806130+00:00"
+    },
+    {
+      "query_id": "72ded8bf584b6e4c",
+      "query": "(\"0006-4971\"[ISSN] OR \"0006-8950\"[ISSN] OR \"0007-1323\"[ISSN] OR \"0008-5472\"[ISSN] OR \"0009-7322\"[ISSN] OR \"0012-3692\"[ISSN] OR \"0090-3493\"[ISSN] OR \"0092-8674\"[ISSN] OR \"0149-5992\"[ISSN] OR \"0960-9822\"[ISSN] OR \"1058-4838\"[ISSN] OR \"1097-4172\"[ISSN] OR \"1365-2168\"[ISSN] OR \"1460-2156\"[ISSN] OR \"1524-4539\"[ISSN] OR \"1528-0020\"[ISSN] OR \"1530-0293\"[ISSN] OR \"1534-5807\"[ISSN] OR \"1535-6108\"[ISSN] OR \"1537-6591\"[ISSN] OR \"1538-7445\"[ISSN] OR \"1550-4131\"[ISSN] OR \"1875-9777\"[ISSN] OR \"1878-1551\"[ISSN] OR \"1878-3686\"[ISSN] OR \"1879-0445\"[ISSN] OR \"1931-3128\"[ISSN] OR \"1931-3543\"[ISSN] OR \"1932-7420\"[ISSN] OR \"1934-5909\"[ISSN] OR \"1934-6069\"[ISSN] OR \"1935-5548\"[ISSN] OR \"2041-6520\"[ISSN] OR \"2041-6539\"[ISSN] OR \"2326-5191\"[ISSN] OR \"2326-5205\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 4036,
+      "received": 4036,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:19.993037+00:00"
+    },
+    {
+      "query_id": "9ffe0f78aca53b5d",
+      "query": "(\"0006-4971\"[ISSN] OR \"0006-8950\"[ISSN] OR \"0007-1323\"[ISSN] OR \"0008-5472\"[ISSN] OR \"0009-7322\"[ISSN] OR \"0012-3692\"[ISSN] OR \"0090-3493\"[ISSN] OR \"0092-8674\"[ISSN] OR \"0149-5992\"[ISSN] OR \"0960-9822\"[ISSN] OR \"1058-4838\"[ISSN] OR \"1097-4172\"[ISSN] OR \"1365-2168\"[ISSN] OR \"1460-2156\"[ISSN] OR \"1524-4539\"[ISSN] OR \"1528-0020\"[ISSN] OR \"1530-0293\"[ISSN] OR \"1534-5807\"[ISSN] OR \"1535-6108\"[ISSN] OR \"1537-6591\"[ISSN] OR \"1538-7445\"[ISSN] OR \"1550-4131\"[ISSN] OR \"1875-9777\"[ISSN] OR \"1878-1551\"[ISSN] OR \"1878-3686\"[ISSN] OR \"1879-0445\"[ISSN] OR \"1931-3128\"[ISSN] OR \"1931-3543\"[ISSN] OR \"1932-7420\"[ISSN] OR \"1934-5909\"[ISSN] OR \"1934-6069\"[ISSN] OR \"1935-5548\"[ISSN] OR \"2041-6520\"[ISSN] OR \"2041-6539\"[ISSN] OR \"2326-5191\"[ISSN] OR \"2326-5205\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2012/12/31\"[Date - Publication])",
+      "expected": 5811,
+      "received": 5811,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:21.973349+00:00"
+    },
+    {
+      "query_id": "c34bb60c397f2839",
+      "query": "(\"0006-4971\"[ISSN] OR \"0006-8950\"[ISSN] OR \"0007-1323\"[ISSN] OR \"0008-5472\"[ISSN] OR \"0009-7322\"[ISSN] OR \"0012-3692\"[ISSN] OR \"0090-3493\"[ISSN] OR \"0092-8674\"[ISSN] OR \"0149-5992\"[ISSN] OR \"0960-9822\"[ISSN] OR \"1058-4838\"[ISSN] OR \"1097-4172\"[ISSN] OR \"1365-2168\"[ISSN] OR \"1460-2156\"[ISSN] OR \"1524-4539\"[ISSN] OR \"1528-0020\"[ISSN] OR \"1530-0293\"[ISSN] OR \"1534-5807\"[ISSN] OR \"1535-6108\"[ISSN] OR \"1537-6591\"[ISSN] OR \"1538-7445\"[ISSN] OR \"1550-4131\"[ISSN] OR \"1875-9777\"[ISSN] OR \"1878-1551\"[ISSN] OR \"1878-3686\"[ISSN] OR \"1879-0445\"[ISSN] OR \"1931-3128\"[ISSN] OR \"1931-3543\"[ISSN] OR \"1932-7420\"[ISSN] OR \"1934-5909\"[ISSN] OR \"1934-6069\"[ISSN] OR \"1935-5548\"[ISSN] OR \"2041-6520\"[ISSN] OR \"2041-6539\"[ISSN] OR \"2326-5191\"[ISSN] OR \"2326-5205\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2013/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 8768,
+      "received": 8768,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:23.085014+00:00"
+    },
+    {
+      "query_id": "3fa27b2d84b852f9",
+      "query": "(\"0012-821X\"[ISSN] OR \"0013-936X\"[ISSN] OR \"0016-5085\"[ISSN] OR \"0016-7037\"[ISSN] OR \"0017-5749\"[ISSN] OR \"0091-6765\"[ISSN] OR \"0091-7613\"[ISSN] OR \"0094-8276\"[ISSN] OR \"0195-668X\"[ISSN] OR \"0268-1161\"[ISSN] OR \"0270-9139\"[ISSN] OR \"0300-5771\"[ISSN] OR \"0302-2838\"[ISSN] OR \"0890-9369\"[ISSN] OR \"1074-7613\"[ISSN] OR \"1088-9051\"[ISSN] OR \"1097-4180\"[ISSN] OR \"1385-013X\"[ISSN] OR \"1460-2350\"[ISSN] OR \"1461-023X\"[ISSN] OR \"1461-0248\"[ISSN] OR \"1464-3685\"[ISSN] OR \"1468-3288\"[ISSN] OR \"1520-5851\"[ISSN] OR \"1522-9645\"[ISSN] OR \"1527-3350\"[ISSN] OR \"1528-0012\"[ISSN] OR \"1549-5469\"[ISSN] OR \"1549-5477\"[ISSN] OR \"1552-9924\"[ISSN] OR \"1872-9533\"[ISSN] OR \"1873-7560\"[ISSN] OR \"1943-2682\"[ISSN] OR \"1944-8007\"[ISSN] OR \"2168-6106\"[ISSN] OR \"2168-6114\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:24.467847+00:00"
+    },
+    {
+      "query_id": "f9eb58aa41245d7b",
+      "query": "(\"0012-821X\"[ISSN] OR \"0013-936X\"[ISSN] OR \"0016-5085\"[ISSN] OR \"0016-7037\"[ISSN] OR \"0017-5749\"[ISSN] OR \"0091-6765\"[ISSN] OR \"0091-7613\"[ISSN] OR \"0094-8276\"[ISSN] OR \"0195-668X\"[ISSN] OR \"0268-1161\"[ISSN] OR \"0270-9139\"[ISSN] OR \"0300-5771\"[ISSN] OR \"0302-2838\"[ISSN] OR \"0890-9369\"[ISSN] OR \"1074-7613\"[ISSN] OR \"1088-9051\"[ISSN] OR \"1097-4180\"[ISSN] OR \"1385-013X\"[ISSN] OR \"1460-2350\"[ISSN] OR \"1461-023X\"[ISSN] OR \"1461-0248\"[ISSN] OR \"1464-3685\"[ISSN] OR \"1468-3288\"[ISSN] OR \"1520-5851\"[ISSN] OR \"1522-9645\"[ISSN] OR \"1527-3350\"[ISSN] OR \"1528-0012\"[ISSN] OR \"1549-5469\"[ISSN] OR \"1549-5477\"[ISSN] OR \"1552-9924\"[ISSN] OR \"1872-9533\"[ISSN] OR \"1873-7560\"[ISSN] OR \"1943-2682\"[ISSN] OR \"1944-8007\"[ISSN] OR \"2168-6106\"[ISSN] OR \"2168-6114\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 34,
+      "received": 34,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:26.192975+00:00"
+    },
+    {
+      "query_id": "394e753dab7a7509",
+      "query": "(\"0012-821X\"[ISSN] OR \"0013-936X\"[ISSN] OR \"0016-5085\"[ISSN] OR \"0016-7037\"[ISSN] OR \"0017-5749\"[ISSN] OR \"0091-6765\"[ISSN] OR \"0091-7613\"[ISSN] OR \"0094-8276\"[ISSN] OR \"0195-668X\"[ISSN] OR \"0268-1161\"[ISSN] OR \"0270-9139\"[ISSN] OR \"0300-5771\"[ISSN] OR \"0302-2838\"[ISSN] OR \"0890-9369\"[ISSN] OR \"1074-7613\"[ISSN] OR \"1088-9051\"[ISSN] OR \"1097-4180\"[ISSN] OR \"1385-013X\"[ISSN] OR \"1460-2350\"[ISSN] OR \"1461-023X\"[ISSN] OR \"1461-0248\"[ISSN] OR \"1464-3685\"[ISSN] OR \"1468-3288\"[ISSN] OR \"1520-5851\"[ISSN] OR \"1522-9645\"[ISSN] OR \"1527-3350\"[ISSN] OR \"1528-0012\"[ISSN] OR \"1549-5469\"[ISSN] OR \"1549-5477\"[ISSN] OR \"1552-9924\"[ISSN] OR \"1872-9533\"[ISSN] OR \"1873-7560\"[ISSN] OR \"1943-2682\"[ISSN] OR \"1944-8007\"[ISSN] OR \"2168-6106\"[ISSN] OR \"2168-6114\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 1673,
+      "received": 1673,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:28.113198+00:00"
+    },
+    {
+      "query_id": "b05fd1c371b02211",
+      "query": "(\"0012-821X\"[ISSN] OR \"0013-936X\"[ISSN] OR \"0016-5085\"[ISSN] OR \"0016-7037\"[ISSN] OR \"0017-5749\"[ISSN] OR \"0091-6765\"[ISSN] OR \"0091-7613\"[ISSN] OR \"0094-8276\"[ISSN] OR \"0195-668X\"[ISSN] OR \"0268-1161\"[ISSN] OR \"0270-9139\"[ISSN] OR \"0300-5771\"[ISSN] OR \"0302-2838\"[ISSN] OR \"0890-9369\"[ISSN] OR \"1074-7613\"[ISSN] OR \"1088-9051\"[ISSN] OR \"1097-4180\"[ISSN] OR \"1385-013X\"[ISSN] OR \"1460-2350\"[ISSN] OR \"1461-023X\"[ISSN] OR \"1461-0248\"[ISSN] OR \"1464-3685\"[ISSN] OR \"1468-3288\"[ISSN] OR \"1520-5851\"[ISSN] OR \"1522-9645\"[ISSN] OR \"1527-3350\"[ISSN] OR \"1528-0012\"[ISSN] OR \"1549-5469\"[ISSN] OR \"1549-5477\"[ISSN] OR \"1552-9924\"[ISSN] OR \"1872-9533\"[ISSN] OR \"1873-7560\"[ISSN] OR \"1943-2682\"[ISSN] OR \"1944-8007\"[ISSN] OR \"2168-6106\"[ISSN] OR \"2168-6114\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 8855,
+      "received": 8855,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:29.390997+00:00"
+    },
+    {
+      "query_id": "f12874d7f0580326",
+      "query": "(\"0002-7863\"[ISSN] OR \"0021-9355\"[ISSN] OR \"0021-9525\"[ISSN] OR \"0021-972X\"[ISSN] OR \"0021-9738\"[ISSN] OR \"0022-1007\"[ISSN] OR \"0022-5223\"[ISSN] OR \"0098-7484\"[ISSN] OR \"0168-8278\"[ISSN] OR \"0190-9622\"[ISSN] OR \"0270-6474\"[ISSN] OR \"0732-183X\"[ISSN] OR \"0890-8567\"[ISSN] OR \"1029-8479\"[ISSN] OR \"1097-6787\"[ISSN] OR \"1097-685X\"[ISSN] OR \"1520-5126\"[ISSN] OR \"1527-5418\"[ISSN] OR \"1527-7755\"[ISSN] OR \"1529-2401\"[ISSN] OR \"1535-1386\"[ISSN] OR \"1538-3598\"[ISSN] OR \"1540-8140\"[ISSN] OR \"1540-9538\"[ISSN] OR \"1558-8238\"[ISSN] OR \"1600-0641\"[ISSN] OR \"1945-7197\"[ISSN] OR \"2168-6203\"[ISSN] OR \"2168-6211\"[ISSN] OR \"2168-622X\"[ISSN] OR \"2168-6238\"[ISSN] OR \"2168-6254\"[ISSN] OR \"2168-6262\"[ISSN] OR \"2169-9313\"[ISSN] OR \"2169-9356\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 1,
+      "received": 1,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:30.954754+00:00"
+    },
+    {
+      "query_id": "678127e606ca0bdb",
+      "query": "(\"0002-7863\"[ISSN] OR \"0021-9355\"[ISSN] OR \"0021-9525\"[ISSN] OR \"0021-972X\"[ISSN] OR \"0021-9738\"[ISSN] OR \"0022-1007\"[ISSN] OR \"0022-5223\"[ISSN] OR \"0098-7484\"[ISSN] OR \"0168-8278\"[ISSN] OR \"0190-9622\"[ISSN] OR \"0270-6474\"[ISSN] OR \"0732-183X\"[ISSN] OR \"0890-8567\"[ISSN] OR \"1029-8479\"[ISSN] OR \"1097-6787\"[ISSN] OR \"1097-685X\"[ISSN] OR \"1520-5126\"[ISSN] OR \"1527-5418\"[ISSN] OR \"1527-7755\"[ISSN] OR \"1529-2401\"[ISSN] OR \"1535-1386\"[ISSN] OR \"1538-3598\"[ISSN] OR \"1540-8140\"[ISSN] OR \"1540-9538\"[ISSN] OR \"1558-8238\"[ISSN] OR \"1600-0641\"[ISSN] OR \"1945-7197\"[ISSN] OR \"2168-6203\"[ISSN] OR \"2168-6211\"[ISSN] OR \"2168-622X\"[ISSN] OR \"2168-6238\"[ISSN] OR \"2168-6254\"[ISSN] OR \"2168-6262\"[ISSN] OR \"2169-9313\"[ISSN] OR \"2169-9356\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 337,
+      "received": 337,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:32.765191+00:00"
+    },
+    {
+      "query_id": "12781ecb9885a14a",
+      "query": "(\"0002-7863\"[ISSN] OR \"0021-9355\"[ISSN] OR \"0021-9525\"[ISSN] OR \"0021-972X\"[ISSN] OR \"0021-9738\"[ISSN] OR \"0022-1007\"[ISSN] OR \"0022-5223\"[ISSN] OR \"0098-7484\"[ISSN] OR \"0168-8278\"[ISSN] OR \"0190-9622\"[ISSN] OR \"0270-6474\"[ISSN] OR \"0732-183X\"[ISSN] OR \"0890-8567\"[ISSN] OR \"1029-8479\"[ISSN] OR \"1097-6787\"[ISSN] OR \"1097-685X\"[ISSN] OR \"1520-5126\"[ISSN] OR \"1527-5418\"[ISSN] OR \"1527-7755\"[ISSN] OR \"1529-2401\"[ISSN] OR \"1535-1386\"[ISSN] OR \"1538-3598\"[ISSN] OR \"1540-8140\"[ISSN] OR \"1540-9538\"[ISSN] OR \"1558-8238\"[ISSN] OR \"1600-0641\"[ISSN] OR \"1945-7197\"[ISSN] OR \"2168-6203\"[ISSN] OR \"2168-6211\"[ISSN] OR \"2168-622X\"[ISSN] OR \"2168-6238\"[ISSN] OR \"2168-6254\"[ISSN] OR \"2168-6262\"[ISSN] OR \"2169-9313\"[ISSN] OR \"2169-9356\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 3727,
+      "received": 3727,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:35.124638+00:00"
+    },
+    {
+      "query_id": "90d673dab2e907b4",
+      "query": "(\"0002-7863\"[ISSN] OR \"0021-9355\"[ISSN] OR \"0021-9525\"[ISSN] OR \"0021-972X\"[ISSN] OR \"0021-9738\"[ISSN] OR \"0022-1007\"[ISSN] OR \"0022-5223\"[ISSN] OR \"0098-7484\"[ISSN] OR \"0168-8278\"[ISSN] OR \"0190-9622\"[ISSN] OR \"0270-6474\"[ISSN] OR \"0732-183X\"[ISSN] OR \"0890-8567\"[ISSN] OR \"1029-8479\"[ISSN] OR \"1097-6787\"[ISSN] OR \"1097-685X\"[ISSN] OR \"1520-5126\"[ISSN] OR \"1527-5418\"[ISSN] OR \"1527-7755\"[ISSN] OR \"1529-2401\"[ISSN] OR \"1535-1386\"[ISSN] OR \"1538-3598\"[ISSN] OR \"1540-8140\"[ISSN] OR \"1540-9538\"[ISSN] OR \"1558-8238\"[ISSN] OR \"1600-0641\"[ISSN] OR \"1945-7197\"[ISSN] OR \"2168-6203\"[ISSN] OR \"2168-6211\"[ISSN] OR \"2168-622X\"[ISSN] OR \"2168-6238\"[ISSN] OR \"2168-6254\"[ISSN] OR \"2168-6262\"[ISSN] OR \"2169-9313\"[ISSN] OR \"2169-9356\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2005/12/31\"[Date - Publication])",
+      "expected": 4952,
+      "received": 4952,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:38.096244+00:00"
+    },
+    {
+      "query_id": "1049b7e0a95d7a6c",
+      "query": "(\"0002-7863\"[ISSN] OR \"0021-9355\"[ISSN] OR \"0021-9525\"[ISSN] OR \"0021-972X\"[ISSN] OR \"0021-9738\"[ISSN] OR \"0022-1007\"[ISSN] OR \"0022-5223\"[ISSN] OR \"0098-7484\"[ISSN] OR \"0168-8278\"[ISSN] OR \"0190-9622\"[ISSN] OR \"0270-6474\"[ISSN] OR \"0732-183X\"[ISSN] OR \"0890-8567\"[ISSN] OR \"1029-8479\"[ISSN] OR \"1097-6787\"[ISSN] OR \"1097-685X\"[ISSN] OR \"1520-5126\"[ISSN] OR \"1527-5418\"[ISSN] OR \"1527-7755\"[ISSN] OR \"1529-2401\"[ISSN] OR \"1535-1386\"[ISSN] OR \"1538-3598\"[ISSN] OR \"1540-8140\"[ISSN] OR \"1540-9538\"[ISSN] OR \"1558-8238\"[ISSN] OR \"1600-0641\"[ISSN] OR \"1945-7197\"[ISSN] OR \"2168-6203\"[ISSN] OR \"2168-6211\"[ISSN] OR \"2168-622X\"[ISSN] OR \"2168-6238\"[ISSN] OR \"2168-6254\"[ISSN] OR \"2168-6262\"[ISSN] OR \"2169-9313\"[ISSN] OR \"2169-9356\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2006/01/01\"[Date - Publication] : \"2012/12/31\"[Date - Publication])",
+      "expected": 7812,
+      "received": 7812,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:38.925438+00:00"
+    },
+    {
+      "query_id": "4f5abf7fc5e08eac",
+      "query": "(\"0002-7863\"[ISSN] OR \"0021-9355\"[ISSN] OR \"0021-9525\"[ISSN] OR \"0021-972X\"[ISSN] OR \"0021-9738\"[ISSN] OR \"0022-1007\"[ISSN] OR \"0022-5223\"[ISSN] OR \"0098-7484\"[ISSN] OR \"0168-8278\"[ISSN] OR \"0190-9622\"[ISSN] OR \"0270-6474\"[ISSN] OR \"0732-183X\"[ISSN] OR \"0890-8567\"[ISSN] OR \"1029-8479\"[ISSN] OR \"1097-6787\"[ISSN] OR \"1097-685X\"[ISSN] OR \"1520-5126\"[ISSN] OR \"1527-5418\"[ISSN] OR \"1527-7755\"[ISSN] OR \"1529-2401\"[ISSN] OR \"1535-1386\"[ISSN] OR \"1538-3598\"[ISSN] OR \"1540-8140\"[ISSN] OR \"1540-9538\"[ISSN] OR \"1558-8238\"[ISSN] OR \"1600-0641\"[ISSN] OR \"1945-7197\"[ISSN] OR \"2168-6203\"[ISSN] OR \"2168-6211\"[ISSN] OR \"2168-622X\"[ISSN] OR \"2168-6238\"[ISSN] OR \"2168-6254\"[ISSN] OR \"2168-6262\"[ISSN] OR \"2169-9313\"[ISSN] OR \"2169-9356\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2013/01/01\"[Date - Publication] : \"2019/12/31\"[Date - Publication])",
+      "expected": 7613,
+      "received": 7613,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:40.878771+00:00"
+    },
+    {
+      "query_id": "7fc5c485e1cf8852",
+      "query": "(\"0002-7863\"[ISSN] OR \"0021-9355\"[ISSN] OR \"0021-9525\"[ISSN] OR \"0021-972X\"[ISSN] OR \"0021-9738\"[ISSN] OR \"0022-1007\"[ISSN] OR \"0022-5223\"[ISSN] OR \"0098-7484\"[ISSN] OR \"0168-8278\"[ISSN] OR \"0190-9622\"[ISSN] OR \"0270-6474\"[ISSN] OR \"0732-183X\"[ISSN] OR \"0890-8567\"[ISSN] OR \"1029-8479\"[ISSN] OR \"1097-6787\"[ISSN] OR \"1097-685X\"[ISSN] OR \"1520-5126\"[ISSN] OR \"1527-5418\"[ISSN] OR \"1527-7755\"[ISSN] OR \"1529-2401\"[ISSN] OR \"1535-1386\"[ISSN] OR \"1538-3598\"[ISSN] OR \"1540-8140\"[ISSN] OR \"1540-9538\"[ISSN] OR \"1558-8238\"[ISSN] OR \"1600-0641\"[ISSN] OR \"1945-7197\"[ISSN] OR \"2168-6203\"[ISSN] OR \"2168-6211\"[ISSN] OR \"2168-622X\"[ISSN] OR \"2168-6238\"[ISSN] OR \"2168-6254\"[ISSN] OR \"2168-6262\"[ISSN] OR \"2169-9313\"[ISSN] OR \"2169-9356\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2020/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 7381,
+      "received": 7381,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:41.736469+00:00"
+    },
+    {
+      "query_id": "8a4aa243b4d696c5",
+      "query": "(\"0024-9297\"[ISSN] OR \"0027-8874\"[ISSN] OR \"0028-0836\"[ISSN] OR \"0085-2538\"[ISSN] OR \"0735-1097\"[ISSN] OR \"1046-6673\"[ISSN] OR \"1061-4036\"[ISSN] OR \"1087-0156\"[ISSN] OR \"1097-2765\"[ISSN] OR \"1097-4164\"[ISSN] OR \"1359-4184\"[ISSN] OR \"1460-2105\"[ISSN] OR \"1465-7392\"[ISSN] OR \"1476-1122\"[ISSN] OR \"1476-4660\"[ISSN] OR \"1476-4679\"[ISSN] OR \"1476-4687\"[ISSN] OR \"1476-5578\"[ISSN] OR \"1520-5835\"[ISSN] OR \"1523-1755\"[ISSN] OR \"1529-2908\"[ISSN] OR \"1529-2916\"[ISSN] OR \"1530-6984\"[ISSN] OR \"1530-6992\"[ISSN] OR \"1533-3450\"[ISSN] OR \"1546-1696\"[ISSN] OR \"1546-1718\"[ISSN] OR \"1552-4450\"[ISSN] OR \"1552-4469\"[ISSN] OR \"1558-3597\"[ISSN] OR \"1752-0894\"[ISSN] OR \"1752-0908\"[ISSN] OR \"1755-4330\"[ISSN] OR \"1755-4349\"[ISSN] OR \"1758-678X\"[ISSN] OR \"1758-6798\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:43.662583+00:00"
+    },
+    {
+      "query_id": "e90597539e631383",
+      "query": "(\"0024-9297\"[ISSN] OR \"0027-8874\"[ISSN] OR \"0028-0836\"[ISSN] OR \"0085-2538\"[ISSN] OR \"0735-1097\"[ISSN] OR \"1046-6673\"[ISSN] OR \"1061-4036\"[ISSN] OR \"1087-0156\"[ISSN] OR \"1097-2765\"[ISSN] OR \"1097-4164\"[ISSN] OR \"1359-4184\"[ISSN] OR \"1460-2105\"[ISSN] OR \"1465-7392\"[ISSN] OR \"1476-1122\"[ISSN] OR \"1476-4660\"[ISSN] OR \"1476-4679\"[ISSN] OR \"1476-4687\"[ISSN] OR \"1476-5578\"[ISSN] OR \"1520-5835\"[ISSN] OR \"1523-1755\"[ISSN] OR \"1529-2908\"[ISSN] OR \"1529-2916\"[ISSN] OR \"1530-6984\"[ISSN] OR \"1530-6992\"[ISSN] OR \"1533-3450\"[ISSN] OR \"1546-1696\"[ISSN] OR \"1546-1718\"[ISSN] OR \"1552-4450\"[ISSN] OR \"1552-4469\"[ISSN] OR \"1558-3597\"[ISSN] OR \"1752-0894\"[ISSN] OR \"1752-0908\"[ISSN] OR \"1755-4330\"[ISSN] OR \"1755-4349\"[ISSN] OR \"1758-678X\"[ISSN] OR \"1758-6798\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 276,
+      "received": 276,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:45.058568+00:00"
+    },
+    {
+      "query_id": "eb81412a2aa3f5d0",
+      "query": "(\"0024-9297\"[ISSN] OR \"0027-8874\"[ISSN] OR \"0028-0836\"[ISSN] OR \"0085-2538\"[ISSN] OR \"0735-1097\"[ISSN] OR \"1046-6673\"[ISSN] OR \"1061-4036\"[ISSN] OR \"1087-0156\"[ISSN] OR \"1097-2765\"[ISSN] OR \"1097-4164\"[ISSN] OR \"1359-4184\"[ISSN] OR \"1460-2105\"[ISSN] OR \"1465-7392\"[ISSN] OR \"1476-1122\"[ISSN] OR \"1476-4660\"[ISSN] OR \"1476-4679\"[ISSN] OR \"1476-4687\"[ISSN] OR \"1476-5578\"[ISSN] OR \"1520-5835\"[ISSN] OR \"1523-1755\"[ISSN] OR \"1529-2908\"[ISSN] OR \"1529-2916\"[ISSN] OR \"1530-6984\"[ISSN] OR \"1530-6992\"[ISSN] OR \"1533-3450\"[ISSN] OR \"1546-1696\"[ISSN] OR \"1546-1718\"[ISSN] OR \"1552-4450\"[ISSN] OR \"1552-4469\"[ISSN] OR \"1558-3597\"[ISSN] OR \"1752-0894\"[ISSN] OR \"1752-0908\"[ISSN] OR \"1755-4330\"[ISSN] OR \"1755-4349\"[ISSN] OR \"1758-678X\"[ISSN] OR \"1758-6798\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 1856,
+      "received": 1856,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:47.033698+00:00"
+    },
+    {
+      "query_id": "e7e9ab9f866d9db4",
+      "query": "(\"0024-9297\"[ISSN] OR \"0027-8874\"[ISSN] OR \"0028-0836\"[ISSN] OR \"0085-2538\"[ISSN] OR \"0735-1097\"[ISSN] OR \"1046-6673\"[ISSN] OR \"1061-4036\"[ISSN] OR \"1087-0156\"[ISSN] OR \"1097-2765\"[ISSN] OR \"1097-4164\"[ISSN] OR \"1359-4184\"[ISSN] OR \"1460-2105\"[ISSN] OR \"1465-7392\"[ISSN] OR \"1476-1122\"[ISSN] OR \"1476-4660\"[ISSN] OR \"1476-4679\"[ISSN] OR \"1476-4687\"[ISSN] OR \"1476-5578\"[ISSN] OR \"1520-5835\"[ISSN] OR \"1523-1755\"[ISSN] OR \"1529-2908\"[ISSN] OR \"1529-2916\"[ISSN] OR \"1530-6984\"[ISSN] OR \"1530-6992\"[ISSN] OR \"1533-3450\"[ISSN] OR \"1546-1696\"[ISSN] OR \"1546-1718\"[ISSN] OR \"1552-4450\"[ISSN] OR \"1552-4469\"[ISSN] OR \"1558-3597\"[ISSN] OR \"1752-0894\"[ISSN] OR \"1752-0908\"[ISSN] OR \"1755-4330\"[ISSN] OR \"1755-4349\"[ISSN] OR \"1758-678X\"[ISSN] OR \"1758-6798\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2012/12/31\"[Date - Publication])",
+      "expected": 4557,
+      "received": 4557,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:48.814106+00:00"
+    },
+    {
+      "query_id": "26b08c55454fe370",
+      "query": "(\"0024-9297\"[ISSN] OR \"0027-8874\"[ISSN] OR \"0028-0836\"[ISSN] OR \"0085-2538\"[ISSN] OR \"0735-1097\"[ISSN] OR \"1046-6673\"[ISSN] OR \"1061-4036\"[ISSN] OR \"1087-0156\"[ISSN] OR \"1097-2765\"[ISSN] OR \"1097-4164\"[ISSN] OR \"1359-4184\"[ISSN] OR \"1460-2105\"[ISSN] OR \"1465-7392\"[ISSN] OR \"1476-1122\"[ISSN] OR \"1476-4660\"[ISSN] OR \"1476-4679\"[ISSN] OR \"1476-4687\"[ISSN] OR \"1476-5578\"[ISSN] OR \"1520-5835\"[ISSN] OR \"1523-1755\"[ISSN] OR \"1529-2908\"[ISSN] OR \"1529-2916\"[ISSN] OR \"1530-6984\"[ISSN] OR \"1530-6992\"[ISSN] OR \"1533-3450\"[ISSN] OR \"1546-1696\"[ISSN] OR \"1546-1718\"[ISSN] OR \"1552-4450\"[ISSN] OR \"1552-4469\"[ISSN] OR \"1558-3597\"[ISSN] OR \"1752-0894\"[ISSN] OR \"1752-0908\"[ISSN] OR \"1755-4330\"[ISSN] OR \"1755-4349\"[ISSN] OR \"1758-678X\"[ISSN] OR \"1758-6798\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2013/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 8240,
+      "received": 8240,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:49.714712+00:00"
+    },
+    {
+      "query_id": "0eb98c322de794be",
+      "query": "(\"0027-8424\"[ISSN] OR \"0031-4005\"[ISSN] OR \"0031-9007\"[ISSN] OR \"0036-8075\"[ISSN] OR \"0161-6420\"[ISSN] OR \"0896-6273\"[ISSN] OR \"0962-8452\"[ISSN] OR \"1079-7114\"[ISSN] OR \"1091-6490\"[ISSN] OR \"1095-9203\"[ISSN] OR \"1097-4199\"[ISSN] OR \"1097-6256\"[ISSN] OR \"1098-4275\"[ISSN] OR \"1471-2954\"[ISSN] OR \"1523-7052\"[ISSN] OR \"1523-7060\"[ISSN] OR \"1544-9173\"[ISSN] OR \"1545-7885\"[ISSN] OR \"1545-9985\"[ISSN] OR \"1545-9993\"[ISSN] OR \"1546-1726\"[ISSN] OR \"1548-7091\"[ISSN] OR \"1548-7105\"[ISSN] OR \"1549-1277\"[ISSN] OR \"1549-1676\"[ISSN] OR \"1549-4713\"[ISSN] OR \"1553-7404\"[ISSN] OR \"1745-2473\"[ISSN] OR \"1745-2481\"[ISSN] OR \"1748-3387\"[ISSN] OR \"1748-3395\"[ISSN] OR \"1749-4885\"[ISSN] OR \"1749-4893\"[ISSN] OR \"2160-3308\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:51.106309+00:00"
+    },
+    {
+      "query_id": "308429bcf044e512",
+      "query": "(\"0027-8424\"[ISSN] OR \"0031-4005\"[ISSN] OR \"0031-9007\"[ISSN] OR \"0036-8075\"[ISSN] OR \"0161-6420\"[ISSN] OR \"0896-6273\"[ISSN] OR \"0962-8452\"[ISSN] OR \"1079-7114\"[ISSN] OR \"1091-6490\"[ISSN] OR \"1095-9203\"[ISSN] OR \"1097-4199\"[ISSN] OR \"1097-6256\"[ISSN] OR \"1098-4275\"[ISSN] OR \"1471-2954\"[ISSN] OR \"1523-7052\"[ISSN] OR \"1523-7060\"[ISSN] OR \"1544-9173\"[ISSN] OR \"1545-7885\"[ISSN] OR \"1545-9985\"[ISSN] OR \"1545-9993\"[ISSN] OR \"1546-1726\"[ISSN] OR \"1548-7091\"[ISSN] OR \"1548-7105\"[ISSN] OR \"1549-1277\"[ISSN] OR \"1549-1676\"[ISSN] OR \"1549-4713\"[ISSN] OR \"1553-7404\"[ISSN] OR \"1745-2473\"[ISSN] OR \"1745-2481\"[ISSN] OR \"1748-3387\"[ISSN] OR \"1748-3395\"[ISSN] OR \"1749-4885\"[ISSN] OR \"1749-4893\"[ISSN] OR \"2160-3308\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 533,
+      "received": 533,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:52.749530+00:00"
+    },
+    {
+      "query_id": "f95cf7c347975f9c",
+      "query": "(\"0027-8424\"[ISSN] OR \"0031-4005\"[ISSN] OR \"0031-9007\"[ISSN] OR \"0036-8075\"[ISSN] OR \"0161-6420\"[ISSN] OR \"0896-6273\"[ISSN] OR \"0962-8452\"[ISSN] OR \"1079-7114\"[ISSN] OR \"1091-6490\"[ISSN] OR \"1095-9203\"[ISSN] OR \"1097-4199\"[ISSN] OR \"1097-6256\"[ISSN] OR \"1098-4275\"[ISSN] OR \"1471-2954\"[ISSN] OR \"1523-7052\"[ISSN] OR \"1523-7060\"[ISSN] OR \"1544-9173\"[ISSN] OR \"1545-7885\"[ISSN] OR \"1545-9985\"[ISSN] OR \"1545-9993\"[ISSN] OR \"1546-1726\"[ISSN] OR \"1548-7091\"[ISSN] OR \"1548-7105\"[ISSN] OR \"1549-1277\"[ISSN] OR \"1549-1676\"[ISSN] OR \"1549-4713\"[ISSN] OR \"1553-7404\"[ISSN] OR \"1745-2473\"[ISSN] OR \"1745-2481\"[ISSN] OR \"1748-3387\"[ISSN] OR \"1748-3395\"[ISSN] OR \"1749-4885\"[ISSN] OR \"1749-4893\"[ISSN] OR \"2160-3308\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 3636,
+      "received": 3636,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:54.917327+00:00"
+    },
+    {
+      "query_id": "704329698e81a5e9",
+      "query": "(\"0027-8424\"[ISSN] OR \"0031-4005\"[ISSN] OR \"0031-9007\"[ISSN] OR \"0036-8075\"[ISSN] OR \"0161-6420\"[ISSN] OR \"0896-6273\"[ISSN] OR \"0962-8452\"[ISSN] OR \"1079-7114\"[ISSN] OR \"1091-6490\"[ISSN] OR \"1095-9203\"[ISSN] OR \"1097-4199\"[ISSN] OR \"1097-6256\"[ISSN] OR \"1098-4275\"[ISSN] OR \"1471-2954\"[ISSN] OR \"1523-7052\"[ISSN] OR \"1523-7060\"[ISSN] OR \"1544-9173\"[ISSN] OR \"1545-7885\"[ISSN] OR \"1545-9985\"[ISSN] OR \"1545-9993\"[ISSN] OR \"1546-1726\"[ISSN] OR \"1548-7091\"[ISSN] OR \"1548-7105\"[ISSN] OR \"1549-1277\"[ISSN] OR \"1549-1676\"[ISSN] OR \"1549-4713\"[ISSN] OR \"1553-7404\"[ISSN] OR \"1745-2473\"[ISSN] OR \"1745-2481\"[ISSN] OR \"1748-3387\"[ISSN] OR \"1748-3395\"[ISSN] OR \"1749-4885\"[ISSN] OR \"1749-4893\"[ISSN] OR \"2160-3308\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2012/12/31\"[Date - Publication])",
+      "expected": 9715,
+      "received": 9715,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:57.148018+00:00"
+    },
+    {
+      "query_id": "793f9cad6de28ef1",
+      "query": "(\"0027-8424\"[ISSN] OR \"0031-4005\"[ISSN] OR \"0031-9007\"[ISSN] OR \"0036-8075\"[ISSN] OR \"0161-6420\"[ISSN] OR \"0896-6273\"[ISSN] OR \"0962-8452\"[ISSN] OR \"1079-7114\"[ISSN] OR \"1091-6490\"[ISSN] OR \"1095-9203\"[ISSN] OR \"1097-4199\"[ISSN] OR \"1097-6256\"[ISSN] OR \"1098-4275\"[ISSN] OR \"1471-2954\"[ISSN] OR \"1523-7052\"[ISSN] OR \"1523-7060\"[ISSN] OR \"1544-9173\"[ISSN] OR \"1545-7885\"[ISSN] OR \"1545-9985\"[ISSN] OR \"1545-9993\"[ISSN] OR \"1546-1726\"[ISSN] OR \"1548-7091\"[ISSN] OR \"1548-7105\"[ISSN] OR \"1549-1277\"[ISSN] OR \"1549-1676\"[ISSN] OR \"1549-4713\"[ISSN] OR \"1553-7404\"[ISSN] OR \"1745-2473\"[ISSN] OR \"1745-2481\"[ISSN] OR \"1748-3387\"[ISSN] OR \"1748-3395\"[ISSN] OR \"1749-4885\"[ISSN] OR \"1749-4893\"[ISSN] OR \"2160-3308\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2013/01/01\"[Date - Publication] : \"2019/12/31\"[Date - Publication])",
+      "expected": 6763,
+      "received": 6763,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:18:59.133706+00:00"
+    },
+    {
+      "query_id": "4fa4198aca6af949",
+      "query": "(\"0027-8424\"[ISSN] OR \"0031-4005\"[ISSN] OR \"0031-9007\"[ISSN] OR \"0036-8075\"[ISSN] OR \"0161-6420\"[ISSN] OR \"0896-6273\"[ISSN] OR \"0962-8452\"[ISSN] OR \"1079-7114\"[ISSN] OR \"1091-6490\"[ISSN] OR \"1095-9203\"[ISSN] OR \"1097-4199\"[ISSN] OR \"1097-6256\"[ISSN] OR \"1098-4275\"[ISSN] OR \"1471-2954\"[ISSN] OR \"1523-7052\"[ISSN] OR \"1523-7060\"[ISSN] OR \"1544-9173\"[ISSN] OR \"1545-7885\"[ISSN] OR \"1545-9985\"[ISSN] OR \"1545-9993\"[ISSN] OR \"1546-1726\"[ISSN] OR \"1548-7091\"[ISSN] OR \"1548-7105\"[ISSN] OR \"1549-1277\"[ISSN] OR \"1549-1676\"[ISSN] OR \"1549-4713\"[ISSN] OR \"1553-7404\"[ISSN] OR \"1745-2473\"[ISSN] OR \"1745-2481\"[ISSN] OR \"1748-3387\"[ISSN] OR \"1748-3395\"[ISSN] OR \"1749-4885\"[ISSN] OR \"1749-4893\"[ISSN] OR \"2160-3308\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2020/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 6004,
+      "received": 6004,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:00.072342+00:00"
+    },
+    {
+      "query_id": "49dfeaed2face1ae",
+      "query": "(\"0028-4793\"[ISSN] OR \"0040-6376\"[ISSN] OR \"0043-1354\"[ISSN] OR \"0091-6749\"[ISSN] OR \"0140-6736\"[ISSN] OR \"0261-4189\"[ISSN] OR \"0959-535X\"[ISSN] OR \"1040-4651\"[ISSN] OR \"1097-6825\"[ISSN] OR \"1460-2075\"[ISSN] OR \"1468-3296\"[ISSN] OR \"1470-2045\"[ISSN] OR \"1474-4422\"[ISSN] OR \"1474-4465\"[ISSN] OR \"1474-547X\"[ISSN] OR \"1474-5488\"[ISSN] OR \"1532-298X\"[ISSN] OR \"1533-4406\"[ISSN] OR \"1751-7362\"[ISSN] OR \"1751-7370\"[ISSN] OR \"1756-1833\"[ISSN] OR \"1879-2448\"[ISSN] OR \"1946-6234\"[ISSN] OR \"1946-6242\"[ISSN] OR \"1948-7185\"[ISSN] OR \"2041-8205\"[ISSN] OR \"2041-8213\"[ISSN] OR \"2213-8587\"[ISSN] OR \"2213-8595\"[ISSN] OR \"2214-109X\"[ISSN] OR \"2215-0374\"[ISSN] OR \"2375-2548\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:01.899426+00:00"
+    },
+    {
+      "query_id": "0fa78e9457126783",
+      "query": "(\"0028-4793\"[ISSN] OR \"0040-6376\"[ISSN] OR \"0043-1354\"[ISSN] OR \"0091-6749\"[ISSN] OR \"0140-6736\"[ISSN] OR \"0261-4189\"[ISSN] OR \"0959-535X\"[ISSN] OR \"1040-4651\"[ISSN] OR \"1097-6825\"[ISSN] OR \"1460-2075\"[ISSN] OR \"1468-3296\"[ISSN] OR \"1470-2045\"[ISSN] OR \"1474-4422\"[ISSN] OR \"1474-4465\"[ISSN] OR \"1474-547X\"[ISSN] OR \"1474-5488\"[ISSN] OR \"1532-298X\"[ISSN] OR \"1533-4406\"[ISSN] OR \"1751-7362\"[ISSN] OR \"1751-7370\"[ISSN] OR \"1756-1833\"[ISSN] OR \"1879-2448\"[ISSN] OR \"1946-6234\"[ISSN] OR \"1946-6242\"[ISSN] OR \"1948-7185\"[ISSN] OR \"2041-8205\"[ISSN] OR \"2041-8213\"[ISSN] OR \"2213-8587\"[ISSN] OR \"2213-8595\"[ISSN] OR \"2214-109X\"[ISSN] OR \"2215-0374\"[ISSN] OR \"2375-2548\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 208,
+      "received": 208,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:03.702753+00:00"
+    },
+    {
+      "query_id": "5cbeda915a089719",
+      "query": "(\"0028-4793\"[ISSN] OR \"0040-6376\"[ISSN] OR \"0043-1354\"[ISSN] OR \"0091-6749\"[ISSN] OR \"0140-6736\"[ISSN] OR \"0261-4189\"[ISSN] OR \"0959-535X\"[ISSN] OR \"1040-4651\"[ISSN] OR \"1097-6825\"[ISSN] OR \"1460-2075\"[ISSN] OR \"1468-3296\"[ISSN] OR \"1470-2045\"[ISSN] OR \"1474-4422\"[ISSN] OR \"1474-4465\"[ISSN] OR \"1474-547X\"[ISSN] OR \"1474-5488\"[ISSN] OR \"1532-298X\"[ISSN] OR \"1533-4406\"[ISSN] OR \"1751-7362\"[ISSN] OR \"1751-7370\"[ISSN] OR \"1756-1833\"[ISSN] OR \"1879-2448\"[ISSN] OR \"1946-6234\"[ISSN] OR \"1946-6242\"[ISSN] OR \"1948-7185\"[ISSN] OR \"2041-8205\"[ISSN] OR \"2041-8213\"[ISSN] OR \"2213-8587\"[ISSN] OR \"2213-8595\"[ISSN] OR \"2214-109X\"[ISSN] OR \"2215-0374\"[ISSN] OR \"2375-2548\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 2116,
+      "received": 2116,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:05.846343+00:00"
+    },
+    {
+      "query_id": "6a7d0fe78c62e102",
+      "query": "(\"0028-4793\"[ISSN] OR \"0040-6376\"[ISSN] OR \"0043-1354\"[ISSN] OR \"0091-6749\"[ISSN] OR \"0140-6736\"[ISSN] OR \"0261-4189\"[ISSN] OR \"0959-535X\"[ISSN] OR \"1040-4651\"[ISSN] OR \"1097-6825\"[ISSN] OR \"1460-2075\"[ISSN] OR \"1468-3296\"[ISSN] OR \"1470-2045\"[ISSN] OR \"1474-4422\"[ISSN] OR \"1474-4465\"[ISSN] OR \"1474-547X\"[ISSN] OR \"1474-5488\"[ISSN] OR \"1532-298X\"[ISSN] OR \"1533-4406\"[ISSN] OR \"1751-7362\"[ISSN] OR \"1751-7370\"[ISSN] OR \"1756-1833\"[ISSN] OR \"1879-2448\"[ISSN] OR \"1946-6234\"[ISSN] OR \"1946-6242\"[ISSN] OR \"1948-7185\"[ISSN] OR \"2041-8205\"[ISSN] OR \"2041-8213\"[ISSN] OR \"2213-8587\"[ISSN] OR \"2213-8595\"[ISSN] OR \"2214-109X\"[ISSN] OR \"2215-0374\"[ISSN] OR \"2375-2548\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2012/12/31\"[Date - Publication])",
+      "expected": 2496,
+      "received": 2496,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:07.584143+00:00"
+    },
+    {
+      "query_id": "b343433cd8f89d38",
+      "query": "(\"0028-4793\"[ISSN] OR \"0040-6376\"[ISSN] OR \"0043-1354\"[ISSN] OR \"0091-6749\"[ISSN] OR \"0140-6736\"[ISSN] OR \"0261-4189\"[ISSN] OR \"0959-535X\"[ISSN] OR \"1040-4651\"[ISSN] OR \"1097-6825\"[ISSN] OR \"1460-2075\"[ISSN] OR \"1468-3296\"[ISSN] OR \"1470-2045\"[ISSN] OR \"1474-4422\"[ISSN] OR \"1474-4465\"[ISSN] OR \"1474-547X\"[ISSN] OR \"1474-5488\"[ISSN] OR \"1532-298X\"[ISSN] OR \"1533-4406\"[ISSN] OR \"1751-7362\"[ISSN] OR \"1751-7370\"[ISSN] OR \"1756-1833\"[ISSN] OR \"1879-2448\"[ISSN] OR \"1946-6234\"[ISSN] OR \"1946-6242\"[ISSN] OR \"1948-7185\"[ISSN] OR \"2041-8205\"[ISSN] OR \"2041-8213\"[ISSN] OR \"2213-8587\"[ISSN] OR \"2213-8595\"[ISSN] OR \"2214-109X\"[ISSN] OR \"2215-0374\"[ISSN] OR \"2375-2548\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2013/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 8028,
+      "received": 8028,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:08.700562+00:00"
+    },
+    {
+      "query_id": "cdd74289318fe5aa",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"1913/12/31\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:10.144863+00:00"
+    },
+    {
+      "query_id": "2481cffa84cd765b",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1914/01/01\"[Date - Publication] : \"1970/12/31\"[Date - Publication])",
+      "expected": 57,
+      "received": 57,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:12.180088+00:00"
+    },
+    {
+      "query_id": "961d354d7a8a878c",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1971/01/01\"[Date - Publication] : \"1984/12/31\"[Date - Publication])",
+      "expected": 1952,
+      "received": 1952,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:14.970060+00:00"
+    },
+    {
+      "query_id": "b16ccf69b51472e8",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1985/01/01\"[Date - Publication] : \"1991/12/31\"[Date - Publication])",
+      "expected": 3783,
+      "received": 3783,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:16.837925+00:00"
+    },
+    {
+      "query_id": "e6131b57c6a7d43c",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1992/01/01\"[Date - Publication] : \"1998/12/31\"[Date - Publication])",
+      "expected": 6357,
+      "received": 6357,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:17.529629+00:00"
+    },
+    {
+      "query_id": "b1a76b8f20f3fbd5",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"1999/01/01\"[Date - Publication] : \"2002/12/31\"[Date - Publication])",
+      "expected": 5300,
+      "received": 5300,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:21.444928+00:00"
+    },
+    {
+      "query_id": "e053b7bcf758fd17",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2003/01/01\"[Date - Publication] : \"2005/12/31\"[Date - Publication])",
+      "expected": 5675,
+      "received": 5675,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:22.211998+00:00"
+    },
+    {
+      "query_id": "a56d3e69081c40a1",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2006/01/01\"[Date - Publication] : \"2009/12/31\"[Date - Publication])",
+      "expected": 8731,
+      "received": 8731,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:24.190962+00:00"
+    },
+    {
+      "query_id": "22c09eea2191ffa6",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2010/01/01\"[Date - Publication] : \"2012/12/31\"[Date - Publication])",
+      "expected": 7950,
+      "received": 7950,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:24.982812+00:00"
+    },
+    {
+      "query_id": "3f80ee9dd077a37c",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2013/01/01\"[Date - Publication] : \"2014/12/31\"[Date - Publication])",
+      "expected": 5156,
+      "received": 5156,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:28.563277+00:00"
+    },
+    {
+      "query_id": "0a08132c80943e42",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2015/01/01\"[Date - Publication] : \"2016/12/31\"[Date - Publication])",
+      "expected": 5469,
+      "received": 5469,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:29.450745+00:00"
+    },
+    {
+      "query_id": "f48217cef6aa7e02",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2017/01/01\"[Date - Publication] : \"2019/12/31\"[Date - Publication])",
+      "expected": 8798,
+      "received": 8798,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:30.526074+00:00"
+    },
+    {
+      "query_id": "4d5b74746cb132bb",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2020/01/01\"[Date - Publication] : \"2021/12/31\"[Date - Publication])",
+      "expected": 7408,
+      "received": 7408,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:33.507443+00:00"
+    },
+    {
+      "query_id": "c5c4bb6ac4bb77f0",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2022/01/01\"[Date - Publication] : \"2023/12/31\"[Date - Publication])",
+      "expected": 7126,
+      "received": 7126,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:34.403422+00:00"
+    },
+    {
+      "query_id": "b63904a2d7b78805",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2024/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+      "expected": 7639,
+      "received": 7639,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:36.162669+00:00"
+    },
+    {
+      "query_id": "7aa68a5d27ebd9fd",
+      "query": "(\"0020-9996\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR \"radiation oncology\"[Title/Abstract] OR brachytherap*[Title/Abstract] OR radiosurg*[Title/Abstract] OR dosimetr*[Title/Abstract] OR \"dose volume\"[Title/Abstract] OR \"treatment planning\"[Title/Abstract] OR \"proton therapy\"[Title/Abstract] OR \"medical imaging\"[Title/Abstract] OR imaging[Title/Abstract] OR tomograph*[Title/Abstract] OR \"magnetic resonance\"[Title/Abstract] OR \"positron emission\"[Title/Abstract] OR ultrasonograph*[Title/Abstract] OR radiomics[Title/Abstract] OR \"image segmentation\"[Title/Abstract] OR \"image reconstruction\"[Title/Abstract] OR \"image registration\"[Title/Abstract] OR \"X-ray\"[Title/Abstract] OR mammograph*[Title/Abstract] OR \"computed tomography\"[Title/Abstract]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 4586,
+      "received": 4586,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:19:36.904128+00:00"
+    },
+    {
+      "query_id": "3c5d2f02051516bb",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1800/01/01\"[Date - Publication] : \"1913/06/18\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:40:52.260892+00:00"
+    },
+    {
+      "query_id": "fdb810bb929bf8a2",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1913/06/19\"[Date - Publication] : \"1970/03/11\"[Date - Publication])",
+      "expected": 6761,
+      "received": 6761,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:40:55.721430+00:00"
+    },
+    {
+      "query_id": "c7040919af470f00",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1970/03/12\"[Date - Publication] : \"1977/04/13\"[Date - Publication])",
+      "expected": 6564,
+      "received": 6564,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:01.869355+00:00"
+    },
+    {
+      "query_id": "72b4a6d182af8718",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1977/04/14\"[Date - Publication] : \"1984/05/16\"[Date - Publication])",
+      "expected": 9339,
+      "received": 9339,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:03.411304+00:00"
+    },
+    {
+      "query_id": "a6e138cc439df393",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1984/05/17\"[Date - Publication] : \"1987/12/02\"[Date - Publication])",
+      "expected": 5933,
+      "received": 5933,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:07.681750+00:00"
+    },
+    {
+      "query_id": "8b73c56ed4f1b424",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1987/12/03\"[Date - Publication] : \"1991/06/19\"[Date - Publication])",
+      "expected": 7166,
+      "received": 7166,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:09.295665+00:00"
+    },
+    {
+      "query_id": "476eadd0fe0105df",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1991/06/20\"[Date - Publication] : \"1995/01/04\"[Date - Publication])",
+      "expected": 7747,
+      "received": 7747,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:13.556778+00:00"
+    },
+    {
+      "query_id": "ff01435285673694",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1995/01/05\"[Date - Publication] : \"1998/07/22\"[Date - Publication])",
+      "expected": 7963,
+      "received": 7963,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:15.061766+00:00"
+    },
+    {
+      "query_id": "7ae4f85af0d0e702",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"1998/07/23\"[Date - Publication] : \"2002/02/06\"[Date - Publication])",
+      "expected": 9104,
+      "received": 9104,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:21.444293+00:00"
+    },
+    {
+      "query_id": "65e6bdfa5289337a",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2002/02/07\"[Date - Publication] : \"2003/11/16\"[Date - Publication])",
+      "expected": 5570,
+      "received": 5570,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:23.924574+00:00"
+    },
+    {
+      "query_id": "0fc3a95a0fede690",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2003/11/17\"[Date - Publication] : \"2005/08/24\"[Date - Publication])",
+      "expected": 6269,
+      "received": 6269,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:25.455674+00:00"
+    },
+    {
+      "query_id": "6f6910da9fd9b58a",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2005/08/25\"[Date - Publication] : \"2007/06/03\"[Date - Publication])",
+      "expected": 6804,
+      "received": 6804,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:30.060519+00:00"
+    },
+    {
+      "query_id": "fc678be5d4aae0bc",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2007/06/04\"[Date - Publication] : \"2009/03/11\"[Date - Publication])",
+      "expected": 6983,
+      "received": 6983,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:31.539172+00:00"
+    },
+    {
+      "query_id": "556ae5428a2293ec",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2009/03/12\"[Date - Publication] : \"2010/12/19\"[Date - Publication])",
+      "expected": 8112,
+      "received": 8112,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:34.574515+00:00"
+    },
+    {
+      "query_id": "bc5ee6cd5c993e69",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2010/12/20\"[Date - Publication] : \"2012/09/26\"[Date - Publication])",
+      "expected": 8610,
+      "received": 8610,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:36.257005+00:00"
+    },
+    {
+      "query_id": "73512a64c0b35194",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2012/09/27\"[Date - Publication] : \"2014/07/06\"[Date - Publication])",
+      "expected": 8207,
+      "received": 8207,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:42.068429+00:00"
+    },
+    {
+      "query_id": "5ea6c864a8552d33",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2014/07/07\"[Date - Publication] : \"2016/04/13\"[Date - Publication])",
+      "expected": 9085,
+      "received": 9085,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:43.797385+00:00"
+    },
+    {
+      "query_id": "aa04ff6690002a5c",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2016/04/14\"[Date - Publication] : \"2018/01/21\"[Date - Publication])",
+      "expected": 9594,
+      "received": 9594,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:46.793998+00:00"
+    },
+    {
+      "query_id": "3ce4116e62bbf98d",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2018/01/22\"[Date - Publication] : \"2018/12/11\"[Date - Publication])",
+      "expected": 6329,
+      "received": 6329,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:49.576812+00:00"
+    },
+    {
+      "query_id": "844170abd19e1cca",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2018/12/12\"[Date - Publication] : \"2019/10/30\"[Date - Publication])",
+      "expected": 6282,
+      "received": 6282,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:51.207559+00:00"
+    },
+    {
+      "query_id": "7b1e28ca56cddba0",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2019/10/31\"[Date - Publication] : \"2020/09/18\"[Date - Publication])",
+      "expected": 7105,
+      "received": 7105,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:57.162732+00:00"
+    },
+    {
+      "query_id": "471d2681c8d4d980",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2020/09/19\"[Date - Publication] : \"2021/08/08\"[Date - Publication])",
+      "expected": 7816,
+      "received": 7816,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:41:58.722956+00:00"
+    },
+    {
+      "query_id": "f42ed19c41e01c80",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2021/08/09\"[Date - Publication] : \"2022/06/28\"[Date - Publication])",
+      "expected": 6967,
+      "received": 6967,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:42:01.567947+00:00"
+    },
+    {
+      "query_id": "ecba880ac43c0cbc",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2022/06/29\"[Date - Publication] : \"2023/05/17\"[Date - Publication])",
+      "expected": 6956,
+      "received": 6956,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:42:03.172467+00:00"
+    },
+    {
+      "query_id": "2b2e8e02f58a9179",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2023/05/18\"[Date - Publication] : \"2024/04/05\"[Date - Publication])",
+      "expected": 6869,
+      "received": 6869,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:42:07.594197+00:00"
+    },
+    {
+      "query_id": "682c5ef9ad1ceafe",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2024/04/06\"[Date - Publication] : \"2025/02/23\"[Date - Publication])",
+      "expected": 6676,
+      "received": 6676,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:42:09.290750+00:00"
+    },
+    {
+      "query_id": "fd1f344dd757c75f",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2025/02/24\"[Date - Publication] : \"2026/01/13\"[Date - Publication])",
+      "expected": 8226,
+      "received": 8226,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:42:12.341130+00:00"
+    },
+    {
+      "query_id": "001e8d71f23f97e7",
+      "query": "(\"0020-9996\"[ISSN] OR \"0033-8419\"[ISSN] OR \"0161-5505\"[ISSN] OR \"0167-8140\"[ISSN] OR \"0278-0062\"[ISSN] OR \"0360-3016\"[ISSN] OR \"0938-7994\"[ISSN] OR \"1053-8119\"[ISSN] OR \"1361-8415\"[ISSN] OR \"1619-7070\"[ISSN] OR \"1869-4101\"[ISSN] OR \"2157-846X\"[ISSN] OR \"2168-2194\"[ISSN] OR \"2374-2437\"[ISSN] OR \"2398-6352\"[ISSN] OR \"2589-7500\"[ISSN] OR \"2638-6100\"[ISSN]) AND (\"2026/01/14\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 9035,
+      "received": 9035,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:42:13.778123+00:00"
+    },
+    {
+      "query_id": "fa60e4d2c6187e50",
+      "query": "(\"0271-5333\"[ISSN] OR \"1527-1323\"[ISSN] OR \"1876-7591\"[ISSN] OR \"1936-878X\"[ISSN] OR \"1941-9651\"[ISSN] OR \"1942-0080\"[ISSN] OR \"2047-2404\"[ISSN] OR \"2047-2412\"[ISSN]) AND (\"1800/01/01\"[Date - Publication] : \"1913/06/18\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:46:47.843870+00:00"
+    },
+    {
+      "query_id": "abcbdc03a05e8042",
+      "query": "(\"0271-5333\"[ISSN] OR \"1527-1323\"[ISSN] OR \"1876-7591\"[ISSN] OR \"1936-878X\"[ISSN] OR \"1941-9651\"[ISSN] OR \"1942-0080\"[ISSN] OR \"2047-2404\"[ISSN] OR \"2047-2412\"[ISSN]) AND (\"1913/06/19\"[Date - Publication] : \"1970/03/11\"[Date - Publication])",
+      "expected": 0,
+      "received": 0,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:46:50.863278+00:00"
+    },
+    {
+      "query_id": "dc26a9921fc9eef5",
+      "query": "(\"0271-5333\"[ISSN] OR \"1527-1323\"[ISSN] OR \"1876-7591\"[ISSN] OR \"1936-878X\"[ISSN] OR \"1941-9651\"[ISSN] OR \"1942-0080\"[ISSN] OR \"2047-2404\"[ISSN] OR \"2047-2412\"[ISSN]) AND (\"1970/03/12\"[Date - Publication] : \"1998/07/22\"[Date - Publication])",
+      "expected": 1365,
+      "received": 1365,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:46:54.014164+00:00"
+    },
+    {
+      "query_id": "b98b4a623cc0e9a4",
+      "query": "(\"0271-5333\"[ISSN] OR \"1527-1323\"[ISSN] OR \"1876-7591\"[ISSN] OR \"1936-878X\"[ISSN] OR \"1941-9651\"[ISSN] OR \"1942-0080\"[ISSN] OR \"2047-2404\"[ISSN] OR \"2047-2412\"[ISSN]) AND (\"1998/07/23\"[Date - Publication] : \"2012/09/26\"[Date - Publication])",
+      "expected": 3730,
+      "received": 3730,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:46:57.224263+00:00"
+    },
+    {
+      "query_id": "48253b9d24c207b9",
+      "query": "(\"0271-5333\"[ISSN] OR \"1527-1323\"[ISSN] OR \"1876-7591\"[ISSN] OR \"1936-878X\"[ISSN] OR \"1941-9651\"[ISSN] OR \"1942-0080\"[ISSN] OR \"2047-2404\"[ISSN] OR \"2047-2412\"[ISSN]) AND (\"2012/09/27\"[Date - Publication] : \"2019/10/30\"[Date - Publication])",
+      "expected": 6609,
+      "received": 6609,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:47:00.350184+00:00"
+    },
+    {
+      "query_id": "60cecf3673d55844",
+      "query": "(\"0271-5333\"[ISSN] OR \"1527-1323\"[ISSN] OR \"1876-7591\"[ISSN] OR \"1936-878X\"[ISSN] OR \"1941-9651\"[ISSN] OR \"1942-0080\"[ISSN] OR \"2047-2404\"[ISSN] OR \"2047-2412\"[ISSN]) AND (\"2019/10/31\"[Date - Publication] : \"2026/12/02\"[Date - Publication])",
+      "expected": 7408,
+      "received": 7408,
+      "complete": 1,
+      "error": null,
+      "updated": "2026-12-02T15:47:01.890904+00:00"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "12567d8b4b1c2e33",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0002-9165 OR ISSN:0002-9297 OR ISSN:0002-9378 OR ISSN:0003-2700 OR ISSN:0003-3022 OR ISSN:0003-4819 OR ISSN:0003-4932 OR ISSN:0003-4967 OR ISSN:0033-8419 OR ISSN:0196-0644 OR ISSN:0364-5134 OR ISSN:0935-9648 OR ISSN:1073-449X OR ISSN:1078-8956 OR ISSN:1097-6760 OR ISSN:1097-6868 OR ISSN:1433-7851 OR ISSN:1468-2060 OR ISSN:1520-6882 OR ISSN:1521-3773 OR ISSN:1521-4095 OR ISSN:1528-1140 OR ISSN:1528-1175 OR ISSN:1531-8249 OR ISSN:1535-4970 OR ISSN:1537-6605 OR ISSN:1539-3704 OR ISSN:1546-170X OR ISSN:1616-301X OR ISSN:1616-3028 OR ISSN:1936-0851 OR ISSN:1936-086X OR ISSN:1938-3207 OR ISSN:2041-1723) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 56287,
+      "cursor": "AoIIPoGwtic5NTAxNzI0",
+      "received": 50000,
+      "pages": 50,
+      "complete": 0,
+      "last_error": "HTTP Error 503: Service Unavailable",
+      "updated": "2026-12-02T15:33:40.174106+00:00",
+      "completion_method": "cursor",
+      "unique_records": 49999
+    },
+    {
+      "query_id": "5a4fc09d810adb5d",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0006-4971 OR ISSN:0006-8950 OR ISSN:0007-1323 OR ISSN:0008-5472 OR ISSN:0009-7322 OR ISSN:0012-3692 OR ISSN:0090-3493 OR ISSN:0092-8674 OR ISSN:0149-5992 OR ISSN:0960-9822 OR ISSN:1058-4838 OR ISSN:1097-4172 OR ISSN:1365-2168 OR ISSN:1460-2156 OR ISSN:1524-4539 OR ISSN:1528-0020 OR ISSN:1530-0293 OR ISSN:1534-5807 OR ISSN:1535-6108 OR ISSN:1537-6591 OR ISSN:1538-7445 OR ISSN:1550-4131 OR ISSN:1875-9777 OR ISSN:1878-1551 OR ISSN:1878-3686 OR ISSN:1879-0445 OR ISSN:1931-3128 OR ISSN:1931-3543 OR ISSN:1932-7420 OR ISSN:1934-5909 OR ISSN:1934-6069 OR ISSN:1935-5548 OR ISSN:2041-6520 OR ISSN:2041-6539 OR ISSN:2326-5191 OR ISSN:2326-5205) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 18524,
+      "cursor": "AoIIPgb/HCYyMTY4MzY=",
+      "received": 18524,
+      "pages": 20,
+      "complete": 1,
+      "last_error": null,
+      "updated": "2026-12-02T15:20:10.241709+00:00",
+      "completion_method": "cursor",
+      "unique_records": 18524
+    },
+    {
+      "query_id": "f5a7efc9b4c6359d",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0012-821X OR ISSN:0013-936X OR ISSN:0016-5085 OR ISSN:0016-7037 OR ISSN:0017-5749 OR ISSN:0091-6765 OR ISSN:0091-7613 OR ISSN:0094-8276 OR ISSN:0195-668X OR ISSN:0268-1161 OR ISSN:0270-9139 OR ISSN:0300-5771 OR ISSN:0302-2838 OR ISSN:0890-9369 OR ISSN:1074-7613 OR ISSN:1088-9051 OR ISSN:1097-4180 OR ISSN:1385-013X OR ISSN:1460-2350 OR ISSN:1461-023X OR ISSN:1461-0248 OR ISSN:1464-3685 OR ISSN:1468-3288 OR ISSN:1520-5851 OR ISSN:1522-9645 OR ISSN:1527-3350 OR ISSN:1528-0012 OR ISSN:1549-5469 OR ISSN:1549-5477 OR ISSN:1552-9924 OR ISSN:1872-9533 OR ISSN:1873-7560 OR ISSN:1943-2682 OR ISSN:1944-8007 OR ISSN:2168-6106 OR ISSN:2168-6114) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 10249,
+      "cursor": "AoIIPiauKSgyMjc0MjgzNw==",
+      "received": 10250,
+      "pages": 12,
+      "complete": 1,
+      "last_error": null,
+      "updated": "2026-12-02T15:17:59.623589+00:00",
+      "completion_method": "cursor",
+      "unique_records": 10249
+    },
+    {
+      "query_id": "c7a7ed43fb47d848",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0002-7863 OR ISSN:0021-9355 OR ISSN:0021-9525 OR ISSN:0021-972X OR ISSN:0021-9738 OR ISSN:0022-1007 OR ISSN:0022-5223 OR ISSN:0098-7484 OR ISSN:0168-8278 OR ISSN:0190-9622 OR ISSN:0270-6474 OR ISSN:0732-183X OR ISSN:0890-8567 OR ISSN:1029-8479 OR ISSN:1097-6787 OR ISSN:1097-685X OR ISSN:1520-5126 OR ISSN:1527-5418 OR ISSN:1527-7755 OR ISSN:1529-2401 OR ISSN:1535-1386 OR ISSN:1538-3598 OR ISSN:1540-8140 OR ISSN:1540-9538 OR ISSN:1558-8238 OR ISSN:1600-0641 OR ISSN:1945-7197 OR ISSN:2168-6203 OR ISSN:2168-6211 OR ISSN:2168-622X OR ISSN:2168-6238 OR ISSN:2168-6254 OR ISSN:2168-6262 OR ISSN:2169-9313 OR ISSN:2169-9356) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 31045,
+      "cursor": "AoIIPc0WJCgyNDIzMzc1OA==",
+      "received": 31049,
+      "pages": 33,
+      "complete": 1,
+      "last_error": null,
+      "updated": "2026-12-02T15:30:10.285786+00:00",
+      "completion_method": "cursor",
+      "unique_records": 31044
+    },
+    {
+      "query_id": "3cf0ec50d7eae4ed",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0024-9297 OR ISSN:0027-8874 OR ISSN:0028-0836 OR ISSN:0085-2538 OR ISSN:0735-1097 OR ISSN:1046-6673 OR ISSN:1061-4036 OR ISSN:1087-0156 OR ISSN:1097-2765 OR ISSN:1097-4164 OR ISSN:1359-4184 OR ISSN:1460-2105 OR ISSN:1465-7392 OR ISSN:1476-1122 OR ISSN:1476-4660 OR ISSN:1476-4679 OR ISSN:1476-4687 OR ISSN:1476-5578 OR ISSN:1520-5835 OR ISSN:1523-1755 OR ISSN:1529-2908 OR ISSN:1529-2916 OR ISSN:1530-6984 OR ISSN:1530-6992 OR ISSN:1533-3450 OR ISSN:1546-1696 OR ISSN:1546-1718 OR ISSN:1552-4450 OR ISSN:1552-4469 OR ISSN:1558-3597 OR ISSN:1752-0894 OR ISSN:1752-0908 OR ISSN:1755-4330 OR ISSN:1755-4349 OR ISSN:1758-678X OR ISSN:1758-6798) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 14237,
+      "cursor": "AoIIPc45YigyNzcwMzc0NQ==",
+      "received": 14238,
+      "pages": 16,
+      "complete": 1,
+      "last_error": null,
+      "updated": "2026-12-02T15:23:22.385437+00:00",
+      "completion_method": "cursor",
+      "unique_records": 14237
+    },
+    {
+      "query_id": "4b6e40ba9a9b621b",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0027-8424 OR ISSN:0031-4005 OR ISSN:0031-9007 OR ISSN:0036-8075 OR ISSN:0161-6420 OR ISSN:0896-6273 OR ISSN:0962-8452 OR ISSN:1079-7114 OR ISSN:1091-6490 OR ISSN:1095-9203 OR ISSN:1097-4199 OR ISSN:1097-6256 OR ISSN:1098-4275 OR ISSN:1471-2954 OR ISSN:1523-7052 OR ISSN:1523-7060 OR ISSN:1544-9173 OR ISSN:1545-7885 OR ISSN:1545-9985 OR ISSN:1545-9993 OR ISSN:1546-1726 OR ISSN:1548-7091 OR ISSN:1548-7105 OR ISSN:1549-1277 OR ISSN:1549-1676 OR ISSN:1549-4713 OR ISSN:1553-7404 OR ISSN:1745-2473 OR ISSN:1745-2481 OR ISSN:1748-3387 OR ISSN:1748-3395 OR ISSN:1749-4885 OR ISSN:1749-4893 OR ISSN:2160-3308) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 25954,
+      "cursor": "AoIIPeEoJCgyMTU0Mzg4Mw==",
+      "received": 25957,
+      "pages": 27,
+      "complete": 1,
+      "last_error": null,
+      "updated": "2026-12-02T15:35:06.939952+00:00",
+      "completion_method": "cursor",
+      "unique_records": 25954
+    },
+    {
+      "query_id": "889f28e22f2af127",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0028-4793 OR ISSN:0040-6376 OR ISSN:0043-1354 OR ISSN:0091-6749 OR ISSN:0140-6736 OR ISSN:0261-4189 OR ISSN:0959-535X OR ISSN:1040-4651 OR ISSN:1097-6825 OR ISSN:1460-2075 OR ISSN:1468-3296 OR ISSN:1470-2045 OR ISSN:1474-4422 OR ISSN:1474-4465 OR ISSN:1474-547X OR ISSN:1474-5488 OR ISSN:1532-298X OR ISSN:1533-4406 OR ISSN:1751-7362 OR ISSN:1751-7370 OR ISSN:1756-1833 OR ISSN:1879-2448 OR ISSN:1946-6234 OR ISSN:1946-6242 OR ISSN:1948-7185 OR ISSN:2041-8205 OR ISSN:2041-8213 OR ISSN:2213-8587 OR ISSN:2213-8595 OR ISSN:2214-109X OR ISSN:2215-0374 OR ISSN:2375-2548) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 12354,
+      "cursor": "AoIIPdbq+igyMjEwOTc3NQ==",
+      "received": 12355,
+      "pages": 14,
+      "complete": 1,
+      "last_error": null,
+      "updated": "2026-12-02T15:30:42.577563+00:00",
+      "completion_method": "cursor",
+      "unique_records": 12354
+    },
+    {
+      "query_id": "4672d09a7613e495",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 2026-12-02] AND (ISSN:0020-9996 OR ISSN:0161-5505 OR ISSN:0167-8140 OR ISSN:0278-0062 OR ISSN:0360-3016 OR ISSN:0938-7994 OR ISSN:1053-8119 OR ISSN:1361-8415 OR ISSN:1619-7070 OR ISSN:1869-4101 OR ISSN:2157-846X OR ISSN:2168-2194 OR ISSN:2374-2437 OR ISSN:2398-6352 OR ISSN:2589-7500 OR ISSN:2638-6100) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 78086,
+      "cursor": "AoIIPz5wGSg0MDY1MTg1OA==",
+      "received": 33000,
+      "pages": 33,
+      "complete": 0,
+      "last_error": "HTTP Error 503: Service Unavailable",
+      "updated": "2026-12-02T15:44:02.536063+00:00",
+      "completion_method": "date_partitions",
+      "unique_records": 58905
+    },
+    {
+      "query_id": "91554c69e1bd87ce",
+      "query": "SRC:MED AND FIRST_PDATE:[* TO 1999-12-31] AND (ISSN:0020-9996 OR ISSN:0161-5505 OR ISSN:0167-8140 OR ISSN:0278-0062 OR ISSN:0360-3016 OR ISSN:0938-7994 OR ISSN:1053-8119 OR ISSN:1361-8415 OR ISSN:1619-7070 OR ISSN:1869-4101 OR ISSN:2157-846X OR ISSN:2168-2194 OR ISSN:2374-2437 OR ISSN:2398-6352 OR ISSN:2589-7500 OR ISSN:2638-6100) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": null,
+      "cursor": "*",
+      "received": 0,
+      "pages": 0,
+      "complete": 0,
+      "last_error": "HTTP Error 503: Service Unavailable",
+      "updated": "2026-12-02T15:33:37.269434+00:00",
+      "completion_method": "cursor",
+      "unique_records": 0
+    },
+    {
+      "query_id": "0435d39fb5213e42",
+      "query": "SRC:MED AND FIRST_PDATE:[2000-01-01 TO 2009-12-31] AND (ISSN:0020-9996 OR ISSN:0161-5505 OR ISSN:0167-8140 OR ISSN:0278-0062 OR ISSN:0360-3016 OR ISSN:0938-7994 OR ISSN:1053-8119 OR ISSN:1361-8415 OR ISSN:1619-7070 OR ISSN:1869-4101 OR ISSN:2157-846X OR ISSN:2168-2194 OR ISSN:2374-2437 OR ISSN:2398-6352 OR ISSN:2589-7500 OR ISSN:2638-6100) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 18057,
+      "cursor": "AoIIPo5H8SgxNTk4NjA2Mg==",
+      "received": 15000,
+      "pages": 15,
+      "complete": 0,
+      "last_error": "The read operation timed out",
+      "updated": "2026-12-02T15:43:14.882995+00:00",
+      "completion_method": "cursor",
+      "unique_records": 15000
+    },
+    {
+      "query_id": "e6d6885dd527600c",
+      "query": "SRC:MED AND FIRST_PDATE:[2010-01-01 TO 2017-12-31] AND (ISSN:0020-9996 OR ISSN:0161-5505 OR ISSN:0167-8140 OR ISSN:0278-0062 OR ISSN:0360-3016 OR ISSN:0938-7994 OR ISSN:1053-8119 OR ISSN:1361-8415 OR ISSN:1619-7070 OR ISSN:1869-4101 OR ISSN:2157-846X OR ISSN:2168-2194 OR ISSN:2374-2437 OR ISSN:2398-6352 OR ISSN:2589-7500 OR ISSN:2638-6100) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": 18603,
+      "cursor": "AoIIPsnN4igyOTA3NTI3NQ==",
+      "received": 17000,
+      "pages": 17,
+      "complete": 0,
+      "last_error": "HTTP Error 503: Service Unavailable",
+      "updated": "2026-12-02T15:43:59.483602+00:00",
+      "completion_method": "cursor",
+      "unique_records": 16999
+    },
+    {
+      "query_id": "2b72d339d7d24676",
+      "query": "SRC:MED AND FIRST_PDATE:[2018-01-01 TO 2022-12-31] AND (ISSN:0020-9996 OR ISSN:0161-5505 OR ISSN:0167-8140 OR ISSN:0278-0062 OR ISSN:0360-3016 OR ISSN:0938-7994 OR ISSN:1053-8119 OR ISSN:1361-8415 OR ISSN:1619-7070 OR ISSN:1869-4101 OR ISSN:2157-846X OR ISSN:2168-2194 OR ISSN:2374-2437 OR ISSN:2398-6352 OR ISSN:2589-7500 OR ISSN:2638-6100) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": null,
+      "cursor": "*",
+      "received": 0,
+      "pages": 0,
+      "complete": 0,
+      "last_error": "HTTP Error 503: Service Unavailable",
+      "updated": "2026-12-02T15:33:38.510195+00:00",
+      "completion_method": "cursor",
+      "unique_records": 0
+    },
+    {
+      "query_id": "6881237aa693a9d1",
+      "query": "SRC:MED AND FIRST_PDATE:[2023-01-01 TO 2026-12-02] AND (ISSN:0020-9996 OR ISSN:0161-5505 OR ISSN:0167-8140 OR ISSN:0278-0062 OR ISSN:0360-3016 OR ISSN:0938-7994 OR ISSN:1053-8119 OR ISSN:1361-8415 OR ISSN:1619-7070 OR ISSN:1869-4101 OR ISSN:2157-846X OR ISSN:2168-2194 OR ISSN:2374-2437 OR ISSN:2398-6352 OR ISSN:2589-7500 OR ISSN:2638-6100) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:\"radiation oncology\" OR TITLE_ABS:brachytherap* OR TITLE_ABS:radiosurg* OR TITLE_ABS:dosimetr* OR TITLE_ABS:\"dose volume\" OR TITLE_ABS:\"treatment planning\" OR TITLE_ABS:\"proton therapy\" OR TITLE_ABS:\"medical imaging\" OR TITLE_ABS:imaging OR TITLE_ABS:tomograph* OR TITLE_ABS:\"magnetic resonance\" OR TITLE_ABS:\"positron emission\" OR TITLE_ABS:ultrasonograph* OR TITLE_ABS:radiomics OR TITLE_ABS:\"image segmentation\" OR TITLE_ABS:\"image reconstruction\" OR TITLE_ABS:\"image registration\" OR TITLE_ABS:\"X-ray\" OR TITLE_ABS:mammograph* OR TITLE_ABS:\"computed tomography\")",
+      "expected": null,
+      "cursor": "*",
+      "received": 0,
+      "pages": 0,
+      "complete": 0,
+      "last_error": "HTTP Error 503: Service Unavailable",
+      "updated": "2026-12-02T15:33:44.027336+00:00",
+      "completion_method": "cursor",
+      "unique_records": 0
+    }
+  ],
+  "tag_frequencies": {
+    "dose_dvh": 19,
+    "segmentation": 314,
+    "image_reconstruction": 191,
+    "image_plate": 1509,
+    "roc_pr": 55,
+    "calibration": 32,
+    "survival": 194,
+    "effect_interval": 185,
+    "agreement": 32,
+    "workflow": 936,
+    "distribution": 700,
+    "heatmap": 48,
+    "external_validation": 79
+  },
+  "limitations": [
+    "Europe PMC MED index snapshot and explicit title/abstract query; not all world literature.",
+    "Journal registry is a documented verified subset, not all CAS-qualified journals.",
+    "Keywords are candidate screening, not a validated topical inclusion decision.",
+    "Cursor exhaustion demonstrates provider query enumeration, not global recall.",
+    "JATS caption inventory and heuristic tags are not image retrieval or visual learning.",
+    "No subscribed Scopus/Web of Science/Embase or unrestricted publisher archive access was used."
+  ],
+  "cutoff": "2026-12-02",
+  "journal_registry_sha256": "54a5509c88dd2c2f23a0cab039dc5825d91f0db044005188d23212517e896121"
+}

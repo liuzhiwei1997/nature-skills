@@ -8,6 +8,14 @@
 或出版社品牌替代分区证据，未核验期刊排除。[文献图谱](references/literature-atlas.md)
 和[白名单](references/journal-policy.json)记录原文、图号、版本与实际访问范围。
 
+## 系统检索经验库
+
+现已增加 [检索与学习协议](references/corpus-protocol.md)、可断点续跑的 Europe PMC/PubMed
+检索器和[已精读图形的设计规则](references/learned-design-rules.md)。
+逐篇题录、图形定位与实际查看状态保存在 `references/corpus/` 的可检索压缩 CSV 与覆盖报告中。
+这些候选记录还需主题筛选；没有访问或未实际看图的部分不计为完成学习。
+检索器的 source registry 是有依据的可核验子集，仍需扩展，不能冒充所有合格期刊全集。
+
 ![放疗剂量比较的原创解析体模布局研究](assets/previews/radiotherapy-composite.png)
 
 ![多中心影像分割的原创模拟数据布局研究](assets/previews/imaging-composite.png)

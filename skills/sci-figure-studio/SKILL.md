@@ -6,7 +6,7 @@ description: >-
   提出有依据的设计方案，使用真实数据和可复现代码生成最终数据图；减少模板感，
   核验目标期刊的实时要求，交付可编辑源文件、图注、来源和质量检查记录。
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   maintainer: liuzhiwei1997
   reviewed: "2026-12-02"
 ---
@@ -15,6 +15,15 @@ metadata:
 
 服务于证据表达，而非固定的“Nature 风”模板。中文沟通优先；英文投稿图默认用准确、
 简洁的英文标签。论文图、幻灯片和图形摘要按各自用途设计。
+
+## 系统检索与经验库
+
+用户要求尽可能覆盖所有可检索文献。使用 [系统检索协议](references/corpus-protocol.md)
+进行多来源、完整分页与断点恢复；扩大并核验期刊名单，不只按近年/高被引截断。
+`references/corpus/coverage.json` 是最新已保存快照的量化覆盖记录。
+题录命中、图注提取、原图取得、实际视觉归纳分开统计，绝不混称“已学习全部”。
+只有实际查看后才将图写入 [审查卡片](references/figure-lessons.json)；
+优先应用 [已提炼的设计规则](references/learned-design-rules.md)，并说明适用条件。
 
 ## 参考来源硬门槛
 

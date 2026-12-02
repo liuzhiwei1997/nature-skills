@@ -23,6 +23,8 @@
 - [安装、API 与绘图命令](skills/sci-figure-studio/README.md)
 - [设计与统计判断](skills/sci-figure-studio/references/design.md)
 - [顶刊原文图形图谱](skills/sci-figure-studio/references/literature-atlas.md)
+- [系统检索覆盖报告与可下载清单](skills/sci-figure-studio/references/corpus/README.md)
+- [实际读图笔记与设计取舍](skills/sci-figure-studio/references/learned-design-rules.md)
 - [期刊/DOI 白名单与分区依据](skills/sci-figure-studio/references/journal-policy.json)
 - [期刊核验单](skills/sci-figure-studio/references/journal-check.md)
 - [GitHub 检索来源](skills/sci-figure-studio/references/sources.md)

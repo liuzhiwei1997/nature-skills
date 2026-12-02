@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "unit_tests": {
     "command": "python -m unittest discover -s skills/sci-figure-studio/tests -v",
-    "tests": 18,
+    "tests": 27,
     "status": "passed"
   },
   "synthetic_examples": {
@@ -41,27 +41,44 @@
   },
   "python": "3.12.14",
   "files_sha256": {
-    "SKILL.md": "fd73dd1bc79e1be40d1b83e6aee4b85a475f7331d4d866733e1217e84bc09b5d",
-    "README.md": "c871ade972cdd4808f24a9b465a3ef5a20bf73fc4b27ad8a1964efbbf1c24cdd",
-    "requirements.txt": "0ff95e75c8bb3232f8764037cc30c30d0feaffb90239dac6ce5f88b6726b7c6c",
-    "CHANGELOG.md": "8d105e5ec206289746a18d8449eab7262cd469d2a90652e22cca71ffeff45485",
     ".gitignore": "a5381190fbfcd49a922938b311f5c360ba138caf74498d50b547b334684d8d43",
+    "CHANGELOG.md": "dc732d90b2f3c2b4dd04b30af4b594f7da01c297bb95327ac907396869268d88",
     "LICENSE": "1f72044db17a4ac172fe51d7557d7065304c751cf973069f806fe69203b270b9",
-    "references/journal-check.md": "19d8a22766ab42517b6c6a412be546ccea62da1b200a75c2fce406df3ce71f38",
-    "references/literature-atlas.md": "c09d77867271d7565338b93a1be3a5b2c6aa52d823a37e11dd6774a1f45ad288",
-    "references/journal-policy.json": "222b3eb8399bfa2f7a6de870c637d96ce633973195b01d138fd01894d2d59175",
-    "references/maintenance.md": "1380a27c9fd3155b42f4fee6e923f244df4eb6e15dfe61a31efaf2d0056db2fc",
-    "references/sources.md": "9ebf98a418efff2d8bb6302f244ec270d8eae77c6eaed9aeab5cc89a6e61862d",
-    "references/design.md": "b0d8cb9c8939303df825b01cfac939f32cc67566ec31d8aae600e2fb8ec24726",
-    "tests/test_studio.py": "c54f87dc7cecb975559418335df628e7fa1403445f0177b4447ad5dc7829c891",
-    "tests/test_publication.py": "4a3ddf49c0c080936e6d104b60c844a58397a5d0fe19228d18fe6b3d59b4de1c",
-    "scripts/publication_examples.py": "587957b2fddb61f7465aa2f955b2a5aa13b33819a0dec2adcf00106e8e5f77e4",
-    "scripts/literature_design.py": "b84de136c2ff2ef3a126720e8469be82e6b7761d6c4e7d6df6b2589bfc27f953",
-    "scripts/figure_studio.py": "e11d4c706aa0298ab239cc27966b5bdc38d025582302202c8e53103b046d43a8",
-    "scripts/demo.py": "59e147f62895f6411dc884045e687c7c26137de2652550ec629cd1bd9b4894da",
+    "README.md": "32db1ff4e30e663c6c599b384cf6ca07aae56ff4bd4aec9ba0675a2ede8cfd77",
+    "SKILL.md": "4a160ae7be0da464abed487681c842688ec0cc87172130b1439222285b3bec94",
     "agents/openai.yaml": "775714c352cc3dbe3c5a35f79fd7ecd3974545afd96802438a2279cb61a34693",
+    "assets/previews/imaging-composite.png": "cd3761fbede358564810fb7e78ee4aa0d9cf036db4cdf67725e81ca35cda5ad4",
     "assets/previews/radiotherapy-composite.png": "0f709916d4242b7416b98a49438155d3c2908581aa78adb68efb9ad9b5e384f7",
-    "assets/previews/imaging-composite.png": "cd3761fbede358564810fb7e78ee4aa0d9cf036db4cdf67725e81ca35cda5ad4"
+    "references/corpus/README.md": "dce93e6ffd9abc71f4db99a265d905f55ac6a31a30eabfd85cc76c9e938bc18b",
+    "references/corpus/articles.csv.gz": "8116539b5bfdd1b7295255848a4d9e75bc38d7eeee0f0ce5a7fa791394e4619b",
+    "references/corpus/coverage.json": "14e1d8ab1e99d21ab8f8474e635a5ffca20e133ad1f6fa967a5c105013e1a0e5",
+    "references/corpus/figures.csv.gz": "02c10d43b6dbdbd5b3cdeae5544fb2fe94e8f66d70a800094e192ea768b88884",
+    "references/corpus/journal-counts.csv": "cfbbde3afe4e09854f9c57d714d614ea5317d5bff847339465b2f79517099b4c",
+    "references/corpus/pubmed-identifiers.csv.gz": "39c880f702ed1925133ddfcec780ed3b0ccfe1e4da46c865820e13934fb86986",
+    "references/corpus/query-checkpoints.json": "b910ef291880dfee31b7e98bcf370f82cfa5542aa605bc49ac1a8b63c8acd4c8",
+    "references/corpus/query-membership.csv.gz": "917ea221fba7421a61940bd2a76b0d1e138d611ad3b52f8191e2df1f77b79fcf",
+    "references/corpus/query-partitions.json": "955caea2d4721739165f5782b39ce99b0be82f28d4c1a8752d6b21ffd6a85d3b",
+    "references/corpus/retrieval-events.csv.gz": "b8f60bb72a5a2a6a0047049c6a7c01de7dd4d4e5c803232a29a314bdf0139284",
+    "references/corpus/year-counts.csv": "731cea51962c7b53a0337d8733b97bdbb50cb8c520471681733e8e8266d64a87",
+    "references/corpus-protocol.md": "666618fcdf1447f07f456a0d6b070bce2ec23c06913a871651b850127fffb502",
+    "references/design.md": "b0d8cb9c8939303df825b01cfac939f32cc67566ec31d8aae600e2fb8ec24726",
+    "references/figure-lessons.json": "9176910d9c128e96cf6d97c6dd8d699150422e4ea06dbed39ae143f5ca32685f",
+    "references/journal-check.md": "19d8a22766ab42517b6c6a412be546ccea62da1b200a75c2fce406df3ce71f38",
+    "references/journal-policy.json": "54a5509c88dd2c2f23a0cab039dc5825d91f0db044005188d23212517e896121",
+    "references/journal-qualification-queue.json": "f4fc523c8b188ff34bfabf2b373973520792976f76ba8b7d2d8429029e76e3f6",
+    "references/learned-design-rules.md": "62e071e499ef05b91528e42d816b1ba1227092b9a4561887ed7e8034820ae509",
+    "references/literature-atlas.md": "3fb66b185e1bc0efab2c46e31f8c8c204c82b027e201cb135f0c2d6544e0f58f",
+    "references/maintenance.md": "e07bf0ce4863d7b3187eb4dc8164bfc3d7ac4a5b3bdc5b42d2a8bc0979eb78f5",
+    "references/sources.md": "9ebf98a418efff2d8bb6302f244ec270d8eae77c6eaed9aeab5cc89a6e61862d",
+    "requirements.txt": "0ff95e75c8bb3232f8764037cc30c30d0feaffb90239dac6ce5f88b6726b7c6c",
+    "scripts/demo.py": "59e147f62895f6411dc884045e687c7c26137de2652550ec629cd1bd9b4894da",
+    "scripts/figure_corpus.py": "e352ee9cc3dca220677f79080a4b748910f2bcadc2328f3eeb8e1b572d602349",
+    "scripts/figure_studio.py": "805393f28b5608c410955b82e3a9c77c49d19a51e08a1850c6cd31e97c15e9b8",
+    "scripts/literature_design.py": "b84de136c2ff2ef3a126720e8469be82e6b7761d6c4e7d6df6b2589bfc27f953",
+    "scripts/publication_examples.py": "587957b2fddb61f7465aa2f955b2a5aa13b33819a0dec2adcf00106e8e5f77e4",
+    "tests/test_corpus.py": "af64acae1a151cc90c0996c96e332f4abcff45292fc9e383c68e6ea907eefa07",
+    "tests/test_publication.py": "4a3ddf49c0c080936e6d104b60c844a58397a5d0fe19228d18fe6b3d59b4de1c",
+    "tests/test_studio.py": "c54f87dc7cecb975559418335df628e7fa1403445f0177b4447ad5dc7829c891"
   },
   "literature_examples": {
     "status": "rendered_and_color_and_grayscale_visually_inspected",
@@ -95,5 +112,38 @@
       "Radiology"
     ],
     "source": "https://lib.usx.edu.cn/info/1904/4774.htm"
+  },
+  "version": "1.1.0",
+  "corpus": {
+    "cutoff": "2026-12-02",
+    "generated_at_utc": "2026-12-02T16:01:56.715421+00:00",
+    "journal_registry": 146,
+    "full_archive_journals": 21,
+    "metadata_records": 358497,
+    "verified_journal_records": 357635,
+    "pubmed_unique_pmids": 356604,
+    "pubmed_pending_metadata": 0,
+    "figure_index_records": 4250,
+    "new_visual_reviews": 8,
+    "qualification_candidates_pending": 36,
+    "europe_pmc_query_or_partition_errors": 7,
+    "snapshot_restore": {
+      "status": "passed",
+      "checks": [
+        "bibliography count",
+        "verified ISSN count",
+        "unique DOI count",
+        "figure index count",
+        "visual review count",
+        "PubMed identifiers and pending queue",
+        "per-query unique membership"
+      ]
+    },
+    "limitations": [
+      "Candidate bibliography, not all confirmed relevant original studies.",
+      "Registry is a documented subset of qualified journals.",
+      "Figure indexing is not image acquisition or visual learning.",
+      "Some sources remain inaccessible or unresolved."
+    ]
   }
 }

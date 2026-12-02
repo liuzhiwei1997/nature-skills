@@ -5,14 +5,2584 @@
   "edition_note": "CAS documentation center announced no further updates from 2026; do not relabel another ranking as CAS 2026.",
   "edition_notice": "https://las.cas.cn/news/tzgg/202603/t20260327_8178738.html",
   "journals": [
-    {"journal": "Nature Medicine", "issn": "1078-8956", "scheme": "CAS", "edition": 2025, "scope": "large_category", "rank": 1, "top": true, "verified": true, "evidence_type": "university_library_public_2025_table", "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm", "source_row": 105},
-    {"journal": "Nature Communications", "issn": "2041-1723", "scheme": "CAS", "edition": 2025, "scope": "large_category", "rank": 1, "top": true, "verified": true, "evidence_type": "university_library_public_2025_table", "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm", "source_row": 100},
-    {"journal": "Radiology", "issn": "0033-8419", "scheme": "CAS", "edition": 2025, "scope": "large_category", "rank": 1, "top": true, "verified": true, "evidence_type": "university_library_public_2025_table", "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm", "source_row": 126}
+    {
+      "journal": "Nature Medicine",
+      "issn": "1078-8956",
+      "issns": [
+        "1078-8956",
+        "1546-170X"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 105
+    },
+    {
+      "journal": "Nature Communications",
+      "issn": "2041-1723",
+      "issns": [
+        "2041-1723"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 100
+    },
+    {
+      "journal": "Radiology",
+      "issn": "0033-8419",
+      "issns": [
+        "0033-8419"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 126,
+      "full_archive": true
+    },
+    {
+      "journal": "ACS Nano",
+      "issn": "1936-0851",
+      "issns": [
+        "1936-0851",
+        "1936-086X"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 1
+    },
+    {
+      "journal": "Advanced Functional Materials",
+      "issn": "1616-301X",
+      "issns": [
+        "1616-301X",
+        "1616-3028"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 2
+    },
+    {
+      "journal": "Advanced Materials",
+      "issn": "0935-9648",
+      "issns": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 3
+    },
+    {
+      "journal": "American Journal of Clinical Nutrition",
+      "issn": "0002-9165",
+      "issns": [
+        "0002-9165",
+        "1938-3207"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 4
+    },
+    {
+      "journal": "American Journal of Human Genetics",
+      "issn": "0002-9297",
+      "issns": [
+        "0002-9297",
+        "1537-6605"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 6
+    },
+    {
+      "journal": "American Journal of Obstetrics and Gynecology",
+      "issn": "0002-9378",
+      "issns": [
+        "0002-9378",
+        "1097-6868"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 7
+    },
+    {
+      "journal": "American Journal of Respiratory and Critical Care Medicine",
+      "issn": "1073-449X",
+      "issns": [
+        "1073-449X",
+        "1535-4970"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 9
+    },
+    {
+      "journal": "Analytical Chemistry",
+      "issn": "0003-2700",
+      "issns": [
+        "0003-2700",
+        "1520-6882"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 10
+    },
+    {
+      "journal": "Anesthesiology",
+      "issn": "0003-3022",
+      "issns": [
+        "0003-3022",
+        "1528-1175"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 11
+    },
+    {
+      "journal": "Angewandte Chemie-International Edition",
+      "issn": "1433-7851",
+      "issns": [
+        "1433-7851",
+        "1521-3773"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 12
+    },
+    {
+      "journal": "Annals of Emergency Medicine",
+      "issn": "0196-0644",
+      "issns": [
+        "0196-0644",
+        "1097-6760"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 13
+    },
+    {
+      "journal": "Annals of Internal Medicine",
+      "issn": "0003-4819",
+      "issns": [
+        "0003-4819",
+        "1539-3704"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 15
+    },
+    {
+      "journal": "Annals of Neurology",
+      "issn": "0364-5134",
+      "issns": [
+        "0364-5134",
+        "1531-8249"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 16
+    },
+    {
+      "journal": "Annals of Surgery",
+      "issn": "0003-4932",
+      "issns": [
+        "0003-4932",
+        "1528-1140"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 17
+    },
+    {
+      "journal": "Annals of the Rheumatic Diseases",
+      "issn": "0003-4967",
+      "issns": [
+        "0003-4967",
+        "1468-2060"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 18
+    },
+    {
+      "journal": "Arthritis & Rheumatology",
+      "issn": "2326-5191",
+      "issns": [
+        "2326-5191",
+        "2326-5205"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 21
+    },
+    {
+      "journal": "Blood",
+      "issn": "0006-4971",
+      "issns": [
+        "0006-4971",
+        "1528-0020"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 23
+    },
+    {
+      "journal": "Brain",
+      "issn": "0006-8950",
+      "issns": [
+        "0006-8950",
+        "1460-2156"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 24
+    },
+    {
+      "journal": "British Journal of Surgery",
+      "issn": "0007-1323",
+      "issns": [
+        "0007-1323",
+        "1365-2168"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 25
+    },
+    {
+      "journal": "Cancer Cell",
+      "issn": "1535-6108",
+      "issns": [
+        "1535-6108",
+        "1878-3686"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 26
+    },
+    {
+      "journal": "Cancer Research",
+      "issn": "0008-5472",
+      "issns": [
+        "0008-5472",
+        "1538-7445"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 27
+    },
+    {
+      "journal": "Cell",
+      "issn": "0092-8674",
+      "issns": [
+        "0092-8674",
+        "1097-4172"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 28
+    },
+    {
+      "journal": "Cell Host & Microbe",
+      "issn": "1931-3128",
+      "issns": [
+        "1931-3128",
+        "1934-6069"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 29
+    },
+    {
+      "journal": "Cell Metabolism",
+      "issn": "1550-4131",
+      "issns": [
+        "1550-4131",
+        "1932-7420"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 30
+    },
+    {
+      "journal": "Cell Stem Cell",
+      "issn": "1934-5909",
+      "issns": [
+        "1934-5909",
+        "1875-9777"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 31
+    },
+    {
+      "journal": "Chemical Science",
+      "issn": "2041-6520",
+      "issns": [
+        "2041-6520",
+        "2041-6539"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 33
+    },
+    {
+      "journal": "Chest",
+      "issn": "0012-3692",
+      "issns": [
+        "0012-3692",
+        "1931-3543"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 34
+    },
+    {
+      "journal": "Circulation",
+      "issn": "0009-7322",
+      "issns": [
+        "0009-7322",
+        "1524-4539"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 35
+    },
+    {
+      "journal": "Clinical Infectious Diseases",
+      "issn": "1058-4838",
+      "issns": [
+        "1058-4838",
+        "1537-6591"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 36
+    },
+    {
+      "journal": "Critical Care Medicine",
+      "issn": "0090-3493",
+      "issns": [
+        "0090-3493",
+        "1530-0293"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 37
+    },
+    {
+      "journal": "Current Biology",
+      "issn": "0960-9822",
+      "issns": [
+        "0960-9822",
+        "1879-0445"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 38
+    },
+    {
+      "journal": "Developmental Cell",
+      "issn": "1534-5807",
+      "issns": [
+        "1534-5807",
+        "1878-1551"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 39
+    },
+    {
+      "journal": "Diabetes Care",
+      "issn": "0149-5992",
+      "issns": [
+        "0149-5992",
+        "1935-5548"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 40
+    },
+    {
+      "journal": "Earth and Planetary Science Letters",
+      "issn": "0012-821X",
+      "issns": [
+        "0012-821X",
+        "1385-013X"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 41
+    },
+    {
+      "journal": "Ecology Letters",
+      "issn": "1461-023X",
+      "issns": [
+        "1461-023X",
+        "1461-0248"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 42
+    },
+    {
+      "journal": "Environmental Health Perspectives",
+      "issn": "0091-6765",
+      "issns": [
+        "0091-6765",
+        "1552-9924"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 43
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "issn": "0013-936X",
+      "issns": [
+        "0013-936X",
+        "1520-5851"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 44
+    },
+    {
+      "journal": "European Heart Journal",
+      "issn": "0195-668X",
+      "issns": [
+        "0195-668X",
+        "1522-9645"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 45
+    },
+    {
+      "journal": "European Urology",
+      "issn": "0302-2838",
+      "issns": [
+        "0302-2838",
+        "1873-7560"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 47
+    },
+    {
+      "journal": "Gastroenterology",
+      "issn": "0016-5085",
+      "issns": [
+        "0016-5085",
+        "1528-0012"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 48
+    },
+    {
+      "journal": "Genes & Development",
+      "issn": "0890-9369",
+      "issns": [
+        "0890-9369",
+        "1549-5477"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 49
+    },
+    {
+      "journal": "Genome Research",
+      "issn": "1088-9051",
+      "issns": [
+        "1088-9051",
+        "1549-5469"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 50
+    },
+    {
+      "journal": "Geochimica et Cosmochimica Acta",
+      "issn": "0016-7037",
+      "issns": [
+        "0016-7037",
+        "1872-9533"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 51
+    },
+    {
+      "journal": "Geology",
+      "issn": "0091-7613",
+      "issns": [
+        "0091-7613",
+        "1943-2682"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 52
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "issns": [
+        "0094-8276",
+        "1944-8007"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 53
+    },
+    {
+      "journal": "Gut",
+      "issn": "0017-5749",
+      "issns": [
+        "0017-5749",
+        "1468-3288"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 54
+    },
+    {
+      "journal": "Hepatology",
+      "issn": "0270-9139",
+      "issns": [
+        "0270-9139",
+        "1527-3350"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 55
+    },
+    {
+      "journal": "Human Reproduction",
+      "issn": "0268-1161",
+      "issns": [
+        "0268-1161",
+        "1460-2350"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 56
+    },
+    {
+      "journal": "Immunity",
+      "issn": "1074-7613",
+      "issns": [
+        "1074-7613",
+        "1097-4180"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 57
+    },
+    {
+      "journal": "International Journal of Epidemiology",
+      "issn": "0300-5771",
+      "issns": [
+        "0300-5771",
+        "1464-3685"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 59
+    },
+    {
+      "journal": "JAMA Internal Medicine",
+      "issn": "2168-6106",
+      "issns": [
+        "2168-6106",
+        "2168-6114"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 61
+    },
+    {
+      "journal": "JAMA Pediatrics",
+      "issn": "2168-6203",
+      "issns": [
+        "2168-6203",
+        "2168-6211"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 62
+    },
+    {
+      "journal": "JAMA Psychiatry",
+      "issn": "2168-622X",
+      "issns": [
+        "2168-622X",
+        "2168-6238"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 63
+    },
+    {
+      "journal": "JAMA Surgery",
+      "issn": "2168-6254",
+      "issns": [
+        "2168-6254",
+        "2168-6262"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 64
+    },
+    {
+      "journal": "JAMA-Journal of the American Medical Association",
+      "issn": "0098-7484",
+      "issns": [
+        "0098-7484",
+        "1538-3598"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 65
+    },
+    {
+      "journal": "Journal of Bone and Joint Surgery-American Volume",
+      "issn": "0021-9355",
+      "issns": [
+        "0021-9355",
+        "1535-1386"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 67
+    },
+    {
+      "journal": "Journal of Cell Biology",
+      "issn": "0021-9525",
+      "issns": [
+        "0021-9525",
+        "1540-8140"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 68
+    },
+    {
+      "journal": "Journal of Clinical Endocrinology & Metabolism",
+      "issn": "0021-972X",
+      "issns": [
+        "0021-972X",
+        "1945-7197"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 69
+    },
+    {
+      "journal": "Journal of Clinical Investigation",
+      "issn": "0021-9738",
+      "issns": [
+        "0021-9738",
+        "1558-8238"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 70
+    },
+    {
+      "journal": "Journal of Clinical Oncology",
+      "issn": "0732-183X",
+      "issns": [
+        "0732-183X",
+        "1527-7755"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 71
+    },
+    {
+      "journal": "Journal of Experimental Medicine",
+      "issn": "0022-1007",
+      "issns": [
+        "0022-1007",
+        "1540-9538"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 72
+    },
+    {
+      "journal": "Journal of Geophysical Research-Solid Earth",
+      "issn": "2169-9313",
+      "issns": [
+        "2169-9313",
+        "2169-9356"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 74
+    },
+    {
+      "journal": "Journal of Hepatology",
+      "issn": "0168-8278",
+      "issns": [
+        "0168-8278",
+        "1600-0641"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 75
+    },
+    {
+      "journal": "Journal of High Energy Physics",
+      "issn": "1029-8479",
+      "issns": [
+        "1029-8479"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 76
+    },
+    {
+      "journal": "Journal of Neuroscience",
+      "issn": "0270-6474",
+      "issns": [
+        "0270-6474",
+        "1529-2401"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 78
+    },
+    {
+      "journal": "Journal of Thoracic and Cardiovascular Surgery",
+      "issn": "0022-5223",
+      "issns": [
+        "0022-5223",
+        "1097-685X"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 80
+    },
+    {
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "issn": "0890-8567",
+      "issns": [
+        "0890-8567",
+        "1527-5418"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 81
+    },
+    {
+      "journal": "Journal of the American Academy of Dermatology",
+      "issn": "0190-9622",
+      "issns": [
+        "0190-9622",
+        "1097-6787"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 82
+    },
+    {
+      "journal": "Journal of the American Chemical Society",
+      "issn": "0002-7863",
+      "issns": [
+        "0002-7863",
+        "1520-5126"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 83
+    },
+    {
+      "journal": "Journal of the American College of Cardiology",
+      "issn": "0735-1097",
+      "issns": [
+        "0735-1097",
+        "1558-3597"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 84
+    },
+    {
+      "journal": "Journal of the American Society of Nephrology",
+      "issn": "1046-6673",
+      "issns": [
+        "1046-6673",
+        "1533-3450"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 86
+    },
+    {
+      "journal": "JNCI-Journal of the National Cancer Institute",
+      "issn": "0027-8874",
+      "issns": [
+        "0027-8874",
+        "1460-2105"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 87
+    },
+    {
+      "journal": "Kidney International",
+      "issn": "0085-2538",
+      "issns": [
+        "0085-2538",
+        "1523-1755"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 88
+    },
+    {
+      "journal": "Macromolecules",
+      "issn": "0024-9297",
+      "issns": [
+        "0024-9297",
+        "1520-5835"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 89
+    },
+    {
+      "journal": "Molecular Cell",
+      "issn": "1097-2765",
+      "issns": [
+        "1097-2765",
+        "1097-4164"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 90
+    },
+    {
+      "journal": "Molecular Psychiatry",
+      "issn": "1359-4184",
+      "issns": [
+        "1359-4184",
+        "1476-5578"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 91
+    },
+    {
+      "journal": "Nano Letters",
+      "issn": "1530-6984",
+      "issns": [
+        "1530-6984",
+        "1530-6992"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 93
+    },
+    {
+      "journal": "Nature",
+      "issn": "0028-0836",
+      "issns": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 94
+    },
+    {
+      "journal": "Nature Biotechnology",
+      "issn": "1087-0156",
+      "issns": [
+        "1087-0156",
+        "1546-1696"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 95
+    },
+    {
+      "journal": "Nature Cell Biology",
+      "issn": "1465-7392",
+      "issns": [
+        "1465-7392",
+        "1476-4679"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 96
+    },
+    {
+      "journal": "Nature Chemical Biology",
+      "issn": "1552-4450",
+      "issns": [
+        "1552-4450",
+        "1552-4469"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 97
+    },
+    {
+      "journal": "Nature Chemistry",
+      "issn": "1755-4330",
+      "issns": [
+        "1755-4330",
+        "1755-4349"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 98
+    },
+    {
+      "journal": "Nature Climate Change",
+      "issn": "1758-678X",
+      "issns": [
+        "1758-678X",
+        "1758-6798"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 99
+    },
+    {
+      "journal": "Nature Genetics",
+      "issn": "1061-4036",
+      "issns": [
+        "1061-4036",
+        "1546-1718"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 101
+    },
+    {
+      "journal": "Nature Geoscience",
+      "issn": "1752-0894",
+      "issns": [
+        "1752-0894",
+        "1752-0908"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 102
+    },
+    {
+      "journal": "Nature Immunology",
+      "issn": "1529-2908",
+      "issns": [
+        "1529-2908",
+        "1529-2916"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 103
+    },
+    {
+      "journal": "Nature Materials",
+      "issn": "1476-1122",
+      "issns": [
+        "1476-1122",
+        "1476-4660"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 104
+    },
+    {
+      "journal": "Nature Methods",
+      "issn": "1548-7091",
+      "issns": [
+        "1548-7091",
+        "1548-7105"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 106
+    },
+    {
+      "journal": "Nature Nanotechnology",
+      "issn": "1748-3387",
+      "issns": [
+        "1748-3387",
+        "1748-3395"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 107
+    },
+    {
+      "journal": "Nature Neuroscience",
+      "issn": "1097-6256",
+      "issns": [
+        "1097-6256",
+        "1546-1726"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 108
+    },
+    {
+      "journal": "Nature Photonics",
+      "issn": "1749-4885",
+      "issns": [
+        "1749-4885",
+        "1749-4893"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 109
+    },
+    {
+      "journal": "Nature Physics",
+      "issn": "1745-2473",
+      "issns": [
+        "1745-2473",
+        "1745-2481"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 110
+    },
+    {
+      "journal": "Nature Structural & Molecular Biology",
+      "issn": "1545-9993",
+      "issns": [
+        "1545-9993",
+        "1545-9985"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 111
+    },
+    {
+      "journal": "Neuron",
+      "issn": "0896-6273",
+      "issns": [
+        "0896-6273",
+        "1097-4199"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 112
+    },
+    {
+      "journal": "Ophthalmology",
+      "issn": "0161-6420",
+      "issns": [
+        "0161-6420",
+        "1549-4713"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 113
+    },
+    {
+      "journal": "Organic Letters",
+      "issn": "1523-7060",
+      "issns": [
+        "1523-7060",
+        "1523-7052"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 114
+    },
+    {
+      "journal": "PLOS Biology",
+      "issn": "1544-9173",
+      "issns": [
+        "1544-9173",
+        "1545-7885"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 115
+    },
+    {
+      "journal": "PLOS Genetics",
+      "issn": "1553-7404",
+      "issns": [
+        "1553-7404"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 116
+    },
+    {
+      "journal": "PLOS Medicine",
+      "issn": "1549-1277",
+      "issns": [
+        "1549-1277",
+        "1549-1676"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 117
+    },
+    {
+      "journal": "Pediatrics",
+      "issn": "0031-4005",
+      "issns": [
+        "0031-4005",
+        "1098-4275"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 118
+    },
+    {
+      "journal": "Physical Review Letters",
+      "issn": "0031-9007",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 122
+    },
+    {
+      "journal": "Physical Review X",
+      "issn": "2160-3308",
+      "issns": [
+        "2160-3308"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 123
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "issn": "0027-8424",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 124
+    },
+    {
+      "journal": "Proceedings of the Royal Society B-BIOLOGICAL SCIENCES",
+      "issn": "0962-8452",
+      "issns": [
+        "0962-8452",
+        "1471-2954"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 125
+    },
+    {
+      "journal": "Science",
+      "issn": "0036-8075",
+      "issns": [
+        "0036-8075",
+        "1095-9203"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 127
+    },
+    {
+      "journal": "Science Advances",
+      "issn": "2375-2548",
+      "issns": [
+        "2375-2548"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 128
+    },
+    {
+      "journal": "Science Translational Medicine",
+      "issn": "1946-6234",
+      "issns": [
+        "1946-6234",
+        "1946-6242"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 129
+    },
+    {
+      "journal": "Astrophysical Journal Letters",
+      "issn": "2041-8205",
+      "issns": [
+        "2041-8205",
+        "2041-8213"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 130
+    },
+    {
+      "journal": "BMJ-British Medical Journal",
+      "issn": "0959-535X",
+      "issns": [
+        "0959-535X",
+        "1756-1833"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 131
+    },
+    {
+      "journal": "EMBO Journal",
+      "issn": "0261-4189",
+      "issns": [
+        "0261-4189",
+        "1460-2075"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 132
+    },
+    {
+      "journal": "ISME Journal",
+      "issn": "1751-7362",
+      "issns": [
+        "1751-7362",
+        "1751-7370"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 133
+    },
+    {
+      "journal": "Journal of Allergy and Clinical Immunology",
+      "issn": "0091-6749",
+      "issns": [
+        "0091-6749",
+        "1097-6825"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 134
+    },
+    {
+      "journal": "Journal of Physical Chemistry Letters",
+      "issn": "1948-7185",
+      "issns": [
+        "1948-7185"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 135
+    },
+    {
+      "journal": "Lancet",
+      "issn": "0140-6736",
+      "issns": [
+        "0140-6736",
+        "1474-547X"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 136
+    },
+    {
+      "journal": "Lancet Diabetes & Endocrinology",
+      "issn": "2213-8587",
+      "issns": [
+        "2213-8587",
+        "2213-8595"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 137
+    },
+    {
+      "journal": "Lancet Global Health",
+      "issn": "2214-109X",
+      "issns": [
+        "2214-109X"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 138
+    },
+    {
+      "journal": "Lancet Neurology",
+      "issn": "1474-4422",
+      "issns": [
+        "1474-4422",
+        "1474-4465"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 139
+    },
+    {
+      "journal": "Lancet Oncology",
+      "issn": "1470-2045",
+      "issns": [
+        "1470-2045",
+        "1474-5488"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 140
+    },
+    {
+      "journal": "Lancet Psychiatry",
+      "issn": "2215-0374",
+      "issns": [
+        "2215-0374"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 141
+    },
+    {
+      "journal": "New England Journal of Medicine",
+      "issn": "0028-4793",
+      "issns": [
+        "0028-4793",
+        "1533-4406"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 142
+    },
+    {
+      "journal": "Plant Cell",
+      "issn": "1040-4651",
+      "issns": [
+        "1040-4651",
+        "1532-298X"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 143
+    },
+    {
+      "journal": "Thorax",
+      "issn": "0040-6376",
+      "issns": [
+        "0040-6376",
+        "1468-3296"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 144
+    },
+    {
+      "journal": "Water Research",
+      "issn": "0043-1354",
+      "issns": [
+        "0043-1354",
+        "1879-2448"
+      ],
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "university_library_public_2025_table",
+      "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm",
+      "source_row": 145
+    },
+    {
+      "journal": "Medical Image Analysis",
+      "issn": "1361-8415",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/medical-image-analysis-13618415/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json",
+        "https://cdmc.xmu.edu.cn/info/1002/4934.htm"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "IEEE Transactions on Medical Imaging",
+      "issn": "0278-0062",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/ieee-transactions-on-medical-imaging-02780062/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json",
+        "https://www.booksci.cn/journal/13418.htm"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "International Journal of Radiation Oncology Biology Physics",
+      "issn": "0360-3016",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/international-journal-of-radiation-oncology-biology-physics-03603016/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Radiotherapy and Oncology",
+      "issn": "0167-8140",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/radiotherapy-and-oncology-01678140/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json",
+        "https://www.scholay.com/journal/1141/radiotherapy-and-oncology"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "European Radiology",
+      "issn": "0938-7994",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/european-radiology-09387994/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json",
+        "https://www.booksci.cn/journal/12076.htm"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Investigative Radiology",
+      "issn": "0020-9996",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/investigative-radiology-00209996/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "European Journal of Nuclear Medicine and Molecular Imaging",
+      "issn": "1619-7070",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/european-journal-of-nuclear-medicine-and-molecular-imaging-16197070/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "NeuroImage",
+      "issn": "1053-8119",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/neuroimage-10538119/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json",
+        "https://www.booksci.cn/journal/19299.htm"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Radiology-Artificial Intelligence",
+      "issn": "2638-6100",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/radiology-artificial-intelligence-26386100/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json",
+        "https://www.booksci.cn/journal/29787.htm"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "IEEE Journal of Biomedical and Health Informatics",
+      "issn": "2168-2194",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/ieee-journal-of-biomedical-and-health-informatics-21682194/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Nature Biomedical Engineering",
+      "issn": "2157-846X",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/nature-biomedical-engineering-2157846X/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Journal of Nuclear Medicine",
+      "issn": "0161-5505",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/journal-of-nuclear-medicine-01615505/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Insights into Imaging",
+      "issn": "1869-4101",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 2,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/insights-into-imaging-18694101/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json",
+        "https://www.booksci.cn/journal/13639.htm"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Lancet Digital Health",
+      "issn": "2589-7500",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/lancet-digital-health-25897500/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "npj Digital Medicine",
+      "issn": "2398-6352",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/npj-digital-medicine-23986352/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "JAMA Oncology",
+      "issn": "2374-2437",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "source_url": "https://www.sci365.cn/journals/jama-oncology-23742437/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/metadata.json"
+      ],
+      "verification_caveat": "Public secondary records cross-checked; not direct access to the closed official CAS database.",
+      "full_archive": true
+    },
+    {
+      "journal": "Radiographics",
+      "issn": "0271-5333",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "full_archive": true,
+      "issns": [
+        "0271-5333",
+        "1527-1323"
+      ],
+      "source_url": "https://www.sci365.cn/journals/radiographics-02715333/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/journals.json"
+      ],
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "verification_caveat": "2025 CAS large-category rank 1 in two public secondary records; not authenticated official CAS database access. Ignore 2026 Xinrui and JCR columns."
+    },
+    {
+      "journal": "JACC-Cardiovascular Imaging",
+      "issn": "1936-878X",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "full_archive": true,
+      "issns": [
+        "1936-878X",
+        "1876-7591"
+      ],
+      "source_url": "https://www.sci365.cn/journals/jacc-cardiovascular-imaging-1936878X/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/journals.json"
+      ],
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "verification_caveat": "2025 CAS large-category rank 1 in two public secondary records; not authenticated official CAS database access. Ignore 2026 Xinrui and JCR columns."
+    },
+    {
+      "journal": "European Heart Journal-Cardiovascular Imaging",
+      "issn": "2047-2404",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "full_archive": true,
+      "issns": [
+        "2047-2404",
+        "2047-2412"
+      ],
+      "source_url": "https://www.sci365.cn/journals/european-heart-journal-cardiovascular-imaging-20472404/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/journals.json"
+      ],
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "verification_caveat": "2025 CAS large-category rank 1 in two public secondary records; not authenticated official CAS database access. Ignore 2026 Xinrui and JCR columns."
+    },
+    {
+      "journal": "Circulation-Cardiovascular Imaging",
+      "issn": "1941-9651",
+      "scheme": "CAS",
+      "edition": 2025,
+      "scope": "large_category",
+      "rank": 1,
+      "top": true,
+      "verified": true,
+      "full_archive": true,
+      "issns": [
+        "1941-9651",
+        "1942-0080"
+      ],
+      "source_url": "https://www.sci365.cn/journals/circulation-cardiovascular-imaging-19419651/",
+      "corroborating_urls": [
+        "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/journals.json"
+      ],
+      "evidence_type": "independent_2025_reference_cross_checked_with_public_journal_record",
+      "verification_caveat": "2025 CAS large-category rank 1 in two public secondary records; not authenticated official CAS database access. Ignore 2026 Xinrui and JCR columns."
+    }
   ],
   "articles": [
-    {"journal": "Nature Medicine", "doi": "10.1038/s41591-021-01359-w", "figures": ["2", "3", "4"], "access_scope": "publisher figure images visually inspected"},
-    {"journal": "Nature Communications", "doi": "10.1038/s41467-024-44824-z", "figures": ["3", "4"], "access_scope": "publisher figure images and captions inspected"},
-    {"journal": "Radiology", "doi": "10.1148/radiol.233029", "figures": ["3", "4"], "access_scope": "captions verified; full-resolution image access incomplete; no high-resolution visual claims"},
-    {"journal": "Nature Medicine", "doi": "10.1038/s41591-025-04042-6", "figures": ["3"], "access_scope": "publisher figure image inspected; publication year 2026"}
-  ]
+    {
+      "journal": "Nature Medicine",
+      "doi": "10.1038/s41591-021-01359-w",
+      "figures": [
+        "2",
+        "3",
+        "4"
+      ],
+      "access_scope": "publisher figure images visually inspected"
+    },
+    {
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-024-44824-z",
+      "figures": [
+        "3",
+        "4"
+      ],
+      "access_scope": "publisher figure images and captions inspected"
+    },
+    {
+      "journal": "Radiology",
+      "doi": "10.1148/radiol.233029",
+      "figures": [
+        "3",
+        "4"
+      ],
+      "access_scope": "captions verified; full-resolution image access incomplete; no high-resolution visual claims"
+    },
+    {
+      "journal": "Nature Medicine",
+      "doi": "10.1038/s41591-025-04042-6",
+      "figures": [
+        "3"
+      ],
+      "access_scope": "publisher figure image inspected; publication year 2026"
+    },
+    {
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78732-1",
+      "figures": [
+        "3",
+        "4"
+      ],
+      "access_scope": "publisher figures visually inspected; linked figure-lessons.json; only these figures reviewed"
+    },
+    {
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78088-6",
+      "figures": [
+        "2",
+        "3"
+      ],
+      "access_scope": "publisher figures visually inspected; linked figure-lessons.json; only these figures reviewed"
+    },
+    {
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-75660-y",
+      "figures": [
+        "2",
+        "4"
+      ],
+      "access_scope": "publisher figures visually inspected; linked figure-lessons.json; only these figures reviewed"
+    },
+    {
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-77320-7",
+      "figures": [
+        "10"
+      ],
+      "access_scope": "publisher figures visually inspected; linked figure-lessons.json; only these figures reviewed"
+    },
+    {
+      "journal": "International Journal of Radiation Oncology Biology Physics",
+      "doi": "10.1016/j.ijrobp.2026.08.069",
+      "figures": [
+        "1"
+      ],
+      "access_scope": "Europe PMC repository main figure asset and JATS caption; figure-lessons.json; only Fig1 reviewed"
+    }
+  ],
+  "coverage_note": "University public 2025 table plus specialty journals cross-checked against independent public records. Evidence tier is recorded; not the full CAS universe."
 }

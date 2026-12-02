@@ -1,0 +1,168 @@
+[
+  {
+    "doi": "10.1038/s41467-026-78732-1",
+    "figure": "Fig3",
+    "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography.",
+    "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-78732-1/MediaObjects/41467_2026_78732_Fig3_HTML.png",
+    "sha256": "b4e3b4bb81e085d03245928052f78b1bbb31569aeab3d59070edbf1f1c3460dd",
+    "archetype": "large_anatomy_benchmark",
+    "learn": [
+      "用解剖系统分组建立结构层级，方法身份与外部来源分别编码。"
+    ],
+    "avoid": [
+      "不要把167个结构的雷达轮廓当作所有论文主图；最终尺寸下标签和局部差异难读。"
+    ],
+    "adaptation": "主图用按解剖系统分块的点区间/热图；全结构总览放补充材料。",
+    "journal": "Nature Communications",
+    "review_date": "2026-12-02",
+    "review_scope": "original publisher figure layout and JATS caption; no statistical or clinical result validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1 Top, journal-policy.json"
+  },
+  {
+    "doi": "10.1038/s41467-026-78732-1",
+    "figure": "Fig4",
+    "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography.",
+    "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-78732-1/MediaObjects/41467_2026_78732_Fig4_HTML.png",
+    "sha256": "ec82422031cca7cf5fac469b7fce70f8aa0ba0e3a42ec4737c3b1dd0423c8db4",
+    "archetype": "benchmark_evidence_chain",
+    "learn": [
+      "总体、分数据集和逐结构对照回答不同问题；identity line帮助呈现结构间差异。"
+    ],
+    "avoid": [
+      "不同物理单位的指标不要靠双轴叠加造成视觉关联，条形截断需审慎。"
+    ],
+    "adaptation": "保留三层证据，Dice与HD95分面，必要时用点区间替代截断条形。",
+    "journal": "Nature Communications",
+    "review_date": "2026-12-02",
+    "review_scope": "original publisher figure layout and JATS caption; no statistical or clinical result validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1 Top, journal-policy.json"
+  },
+  {
+    "doi": "10.1038/s41467-026-78088-6",
+    "figure": "Fig2",
+    "title": "Limosilactobacillus reuteri for oral mucositis in patients undergoing radiotherapy for malignant head and neck tumors: a randomized controlled trial.",
+    "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-78088-6/MediaObjects/41467_2026_78088_Fig2_HTML.png",
+    "sha256": "b12befc59e007eb8fd34e6240a4c06417c4ca5fc2d406c547067bd514f6e62af",
+    "archetype": "patient_state_timeline",
+    "learn": [
+      "每位患者一条时间轨迹，分段显示毒性等级，缺少放疗计划和间断有独立符号。"
+    ],
+    "avoid": [
+      "发生事件的展示子集不能冒充全部随机患者；等级颜色不能当作连续剂量。"
+    ],
+    "adaptation": "按患者绘制离散状态轨迹，写明展示规则、总分母、失访与治疗间断。",
+    "journal": "Nature Communications",
+    "review_date": "2026-12-02",
+    "review_scope": "original publisher figure layout and JATS caption; no statistical or clinical result validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1 Top, journal-policy.json"
+  },
+  {
+    "doi": "10.1038/s41467-026-78088-6",
+    "figure": "Fig3",
+    "title": "Limosilactobacillus reuteri for oral mucositis in patients undergoing radiotherapy for malignant head and neck tumors: a randomized controlled trial.",
+    "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-78088-6/MediaObjects/41467_2026_78088_Fig3_HTML.png",
+    "sha256": "a51168144d32a9f4f23f152ff209d9463341535fb2e158e136e05976ccc1acec",
+    "archetype": "longitudinal_burden_with_denominators",
+    "learn": [
+      "共同访视时间下同时交代负担和发生率，并在下方提供各时间的在险/观测人数。"
+    ],
+    "avoid": [
+      "不直接照搬双Y轴和重复图例；参考预览中的边缘文字也需重新检查。"
+    ],
+    "adaptation": "使用共享x轴的上下两面板，分别展示评分与事件比例，并保留人数表。",
+    "journal": "Nature Communications",
+    "review_date": "2026-12-02",
+    "review_scope": "original publisher figure layout and JATS caption; no statistical or clinical result validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1 Top, journal-policy.json"
+  },
+  {
+    "doi": "10.1038/s41467-026-75660-y",
+    "figure": "Fig2",
+    "title": "Single-fraction or multi-fraction stereotactic ablative body radiotherapy followed by atezolizumab in advanced triple-negative breast cancer: a randomized phase II trial.",
+    "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-75660-y/MediaObjects/41467_2026_75660_Fig2_HTML.png",
+    "sha256": "e3a8e64e74542115cf812aba42e6a08fb2fbec18c19fd36d662ea9ddd81bee2d",
+    "archetype": "population_and_individual_response",
+    "learn": [
+      "总体生存曲线、时点估计表、风险人数与个体swimmer轨迹互相补充。"
+    ],
+    "avoid": [
+      "同一治疗组在不同面板更换颜色会增加认知负担；不能从非显著结果编造优效结论。"
+    ],
+    "adaptation": "整图固定治疗组颜色与线型，标明删失和事件，保留风险人数。",
+    "journal": "Nature Communications",
+    "review_date": "2026-12-02",
+    "review_scope": "original publisher figure layout and JATS caption; no statistical or clinical result validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1 Top, journal-policy.json"
+  },
+  {
+    "doi": "10.1038/s41467-026-75660-y",
+    "figure": "Fig4",
+    "title": "Single-fraction or multi-fraction stereotactic ablative body radiotherapy followed by atezolizumab in advanced triple-negative breast cancer: a randomized phase II trial.",
+    "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-75660-y/MediaObjects/41467_2026_75660_Fig4_HTML.png",
+    "sha256": "e97ec88a4fad003d8b66a441f5942ac14d866b31df84e71a5cbd902e9f0065b5",
+    "archetype": "time_stratified_biomarker_distribution",
+    "learn": [
+      "时间点作为分面层次，组别内显示全部观测点、中位数和样本数。"
+    ],
+    "avoid": [
+      "时间点样本量变化不等于独立样本，不能按图上的p值选择检验或忽略多重比较。"
+    ],
+    "adaptation": "按患者ID核对纵向结构，标签写清分母，再选择配对轨迹或适当纵向模型输出。",
+    "journal": "Nature Communications",
+    "review_date": "2026-12-02",
+    "review_scope": "original publisher figure layout and JATS caption; no statistical or clinical result validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1 Top, journal-policy.json"
+  },
+  {
+    "doi": "10.1038/s41467-026-77320-7",
+    "figure": "Fig10",
+    "title": "Autophagy inhibition sensitizes radiotherapy responses in high-grade mutant IDH1 glioma.",
+    "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-77320-7/MediaObjects/41467_2026_77320_Fig10_HTML.png",
+    "sha256": "98f905597201af114f7a43e502058717f44c1f2fed40f9eecea364940980e4c3",
+    "archetype": "intervention_timeline_to_mechanism_and_outcome",
+    "learn": [
+      "治疗日程、结局、组织影像及功能读数形成证据链；组织总览和放大图各带比例尺。"
+    ],
+    "avoid": [
+      "机制示意不能代替机制证据；不要照搬图标、配色或从不同项目拼出因果故事。"
+    ],
+    "adaptation": "以真实实验日程作锚点，按证据强弱分配面板面积，标明ROI与比例尺。",
+    "journal": "Nature Communications",
+    "review_date": "2026-12-02",
+    "review_scope": "original publisher figure layout and JATS caption; no statistical or clinical result validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1 Top, journal-policy.json"
+  },
+  {
+    "doi": "10.1016/j.ijrobp.2026.08.069",
+    "figure": "F1",
+    "journal": "International Journal of Radiation Oncology Biology Physics",
+    "title": "Phase 1a Clinical Trial of XRD-0394 in Combination With Palliative Radiation Therapy",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13734973/supplementaryFiles?includeInlineImage=true",
+    "archive_member": "nihms-2213948-f0001.webp",
+    "sha256": "999619cbaf7fc2322192e663051e4ed3df7e5c30726d17e443d81baabed94e0e",
+    "archetype": "pharmacology_biomarker_imaging_evidence_chain",
+    "learn": [
+      "用药代时间曲线、组织生物标志物和同一患者前后 CT 建立三种不同尺度的证据链。",
+      "剂量组以颜色加点形区分，CT 的病灶标记和时间点标题帮助对应。"
+    ],
+    "avoid": [
+      "图注明确组织活检来自非配对病例，不能在新图里改写成配对疗效。",
+      "参考浓度来自临床前依据，不能借一条虚线制造已验证的临床有效阈值。",
+      "均值曲线没有展示离散程度，不能从图形推断个体变异；单例 CT 不能代表队列疗效。",
+      "检查顶端标题边距、组织图比例尺和影像定位信息，不能照搬截图中的界面控件。"
+    ],
+    "adaptation": "按研究问题整合暴露、机制标志物和临床影像，各面板注明独立样本单位、配对状态与不确定性。",
+    "review_date": "2026-12-02",
+    "review_scope": "Europe PMC main figure asset and JATS caption; repository manuscript image, no clinical/statistical validation",
+    "status": "visually_reviewed",
+    "cas_evidence": "2025 large-category rank 1; journal-policy.json; public secondary cross-check",
+    "license": "CC BY-NC-ND 4.0; original image retained privately for reading, not redistributed or altered"
+  }
+]

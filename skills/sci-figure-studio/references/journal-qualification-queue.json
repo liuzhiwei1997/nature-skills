@@ -1,0 +1,295 @@
+{
+  "source": "https://github.com/clockyee/cas-journal-search/blob/main/docs/data/journals.json",
+  "edition_claim": 2025,
+  "note": "Discovery candidates from an independent reference dataset, not an approved source list. No figure learning until verification. This is a targeted expansion queue, not all eligible journals.",
+  "candidates": [
+    {
+      "journal": "ANNALS OF ONCOLOGY",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Artificial Intelligence in Medicine",
+      "reference_rank_claim": 2,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "BIOCHIMICA ET BIOPHYSICA ACTA-REVIEWS ON CANCER",
+      "reference_rank_claim": 2,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Blood Cancer Discovery",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Blood Cancer Journal",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "BRITISH JOURNAL OF CANCER",
+      "reference_rank_claim": 2,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "CA-A CANCER JOURNAL FOR CLINICIANS",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Cancer Communications",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Cancer Discovery",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Cancer Immunology Research",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "CANCER LETTERS",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "CANCER TREATMENT REVIEWS",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "CANCER",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "CLINICAL CANCER RESEARCH",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "CRITICAL REVIEWS IN ONCOLOGY HEMATOLOGY",
+      "reference_rank_claim": 2,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "EUROPEAN JOURNAL OF CANCER",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "European Urology Oncology",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Gynecologic Oncology",
+      "reference_rank_claim": 2,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "IEEE Reviews in Biomedical Engineering",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "JACC: CardioOncology",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Journal for ImmunoTherapy of Cancer",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "JOURNAL OF EXPERIMENTAL & CLINICAL CANCER RESEARCH",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Journal of Hematology & Oncology",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Journal of Thoracic Oncology",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Liver Cancer",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Molecular Cancer",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Nature Cancer",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "NATURE REVIEWS CANCER",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Nature Reviews Clinical Oncology",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "NEURO-ONCOLOGY",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "npj Breast Cancer",
+      "reference_rank_claim": 2,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "npj Precision Oncology",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Photoacoustics",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "SEMINARS IN CANCER BIOLOGY",
+      "reference_rank_claim": 2,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Theranostics",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    },
+    {
+      "journal": "Trends in Cancer",
+      "reference_rank_claim": 1,
+      "reference_top_claim": true,
+      "verified": false,
+      "learning_allowed": false,
+      "state": "needs_independent_2025_large_category_verification_and_issn"
+    }
+  ]
+}
