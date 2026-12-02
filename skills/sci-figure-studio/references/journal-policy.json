@@ -1,0 +1,18 @@
+{
+  "reviewed": "2026-12-02",
+  "policy": "CAS large-category rank 1, or rank 2 with explicit Top=true; unverified sources are excluded",
+  "edition": 2025,
+  "edition_note": "CAS documentation center announced no further updates from 2026; do not relabel another ranking as CAS 2026.",
+  "edition_notice": "https://las.cas.cn/news/tzgg/202603/t20260327_8178738.html",
+  "journals": [
+    {"journal": "Nature Medicine", "issn": "1078-8956", "scheme": "CAS", "edition": 2025, "scope": "large_category", "rank": 1, "top": true, "verified": true, "evidence_type": "university_library_public_2025_table", "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm", "source_row": 105},
+    {"journal": "Nature Communications", "issn": "2041-1723", "scheme": "CAS", "edition": 2025, "scope": "large_category", "rank": 1, "top": true, "verified": true, "evidence_type": "university_library_public_2025_table", "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm", "source_row": 100},
+    {"journal": "Radiology", "issn": "0033-8419", "scheme": "CAS", "edition": 2025, "scope": "large_category", "rank": 1, "top": true, "verified": true, "evidence_type": "university_library_public_2025_table", "source_url": "https://lib.usx.edu.cn/info/1904/4774.htm", "source_row": 126}
+  ],
+  "articles": [
+    {"journal": "Nature Medicine", "doi": "10.1038/s41591-021-01359-w", "figures": ["2", "3", "4"], "access_scope": "publisher figure images visually inspected"},
+    {"journal": "Nature Communications", "doi": "10.1038/s41467-024-44824-z", "figures": ["3", "4"], "access_scope": "publisher figure images and captions inspected"},
+    {"journal": "Radiology", "doi": "10.1148/radiol.233029", "figures": ["3", "4"], "access_scope": "captions verified; full-resolution image access incomplete; no high-resolution visual claims"},
+    {"journal": "Nature Medicine", "doi": "10.1038/s41591-025-04042-6", "figures": ["3"], "access_scope": "publisher figure image inspected; publication year 2026"}
+  ]
+}

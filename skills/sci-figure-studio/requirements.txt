@@ -1,0 +1,6 @@
+# Tested direct-dependency snapshot, 2026-12-02. Use a project lock for transitive replay.
+matplotlib==3.10.8
+numpy==2.3.5
+pandas==2.2.3
+Pillow==13.0.0
+pypdf==6.21.4

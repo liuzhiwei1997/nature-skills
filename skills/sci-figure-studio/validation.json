@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-02",
+  "unit_tests": {
+    "command": "python -m unittest discover -s skills/sci-figure-studio/tests -v",
+    "tests": 18,
+    "status": "passed"
+  },
+  "synthetic_examples": {
+    "charts": [
+      "distribution",
+      "paired",
+      "scatter",
+      "trend",
+      "heatmap"
+    ],
+    "status": "rendered_and_visually_inspected",
+    "size_mm": [
+      120,
+      85
+    ],
+    "dpi": 300,
+    "pixels": [
+      1417,
+      1003
+    ],
+    "machine_findings": [],
+    "review_scope": "PNG appearance, labels, pairing, trend gap and heatmap missing cell; PDF dimensions/embedded TrueType and SVG text checked programmatically. Not journal compliance."
+  },
+  "live_openai_api": {
+    "status": "blocked_missing_existing_user_key",
+    "requests_made": 0,
+    "mock_transport_tests": "passed",
+    "note": "User chose reuse. No usable key was present. No new key was created. Skill authored locally; not represented as generated or validated through a live API call.",
+    "credential_still_missing": true
+  },
+  "journal_compliance": "pending_target_journal_and_submission_phase",
+  "repository_rename": {
+    "requested_name": "sci-figure-skills",
+    "status": "blocked_github_integration_administration_permission",
+    "http_status": 403
+  },
+  "python": "3.12.14",
+  "files_sha256": {
+    "SKILL.md": "fd73dd1bc79e1be40d1b83e6aee4b85a475f7331d4d866733e1217e84bc09b5d",
+    "README.md": "c871ade972cdd4808f24a9b465a3ef5a20bf73fc4b27ad8a1964efbbf1c24cdd",
+    "requirements.txt": "0ff95e75c8bb3232f8764037cc30c30d0feaffb90239dac6ce5f88b6726b7c6c",
+    "CHANGELOG.md": "8d105e5ec206289746a18d8449eab7262cd469d2a90652e22cca71ffeff45485",
+    ".gitignore": "a5381190fbfcd49a922938b311f5c360ba138caf74498d50b547b334684d8d43",
+    "LICENSE": "1f72044db17a4ac172fe51d7557d7065304c751cf973069f806fe69203b270b9",
+    "references/journal-check.md": "19d8a22766ab42517b6c6a412be546ccea62da1b200a75c2fce406df3ce71f38",
+    "references/literature-atlas.md": "c09d77867271d7565338b93a1be3a5b2c6aa52d823a37e11dd6774a1f45ad288",
+    "references/journal-policy.json": "222b3eb8399bfa2f7a6de870c637d96ce633973195b01d138fd01894d2d59175",
+    "references/maintenance.md": "1380a27c9fd3155b42f4fee6e923f244df4eb6e15dfe61a31efaf2d0056db2fc",
+    "references/sources.md": "9ebf98a418efff2d8bb6302f244ec270d8eae77c6eaed9aeab5cc89a6e61862d",
+    "references/design.md": "b0d8cb9c8939303df825b01cfac939f32cc67566ec31d8aae600e2fb8ec24726",
+    "tests/test_studio.py": "c54f87dc7cecb975559418335df628e7fa1403445f0177b4447ad5dc7829c891",
+    "tests/test_publication.py": "4a3ddf49c0c080936e6d104b60c844a58397a5d0fe19228d18fe6b3d59b4de1c",
+    "scripts/publication_examples.py": "587957b2fddb61f7465aa2f955b2a5aa13b33819a0dec2adcf00106e8e5f77e4",
+    "scripts/literature_design.py": "b84de136c2ff2ef3a126720e8469be82e6b7761d6c4e7d6df6b2589bfc27f953",
+    "scripts/figure_studio.py": "e11d4c706aa0298ab239cc27966b5bdc38d025582302202c8e53103b046d43a8",
+    "scripts/demo.py": "59e147f62895f6411dc884045e687c7c26137de2652550ec629cd1bd9b4894da",
+    "agents/openai.yaml": "775714c352cc3dbe3c5a35f79fd7ecd3974545afd96802438a2279cb61a34693",
+    "assets/previews/radiotherapy-composite.png": "0f709916d4242b7416b98a49438155d3c2908581aa78adb68efb9ad9b5e384f7",
+    "assets/previews/imaging-composite.png": "cd3761fbede358564810fb7e78ee4aa0d9cf036db4cdf67725e81ca35cda5ad4"
+  },
+  "literature_examples": {
+    "status": "rendered_and_color_and_grayscale_visually_inspected",
+    "figures": [
+      "radiotherapy-composite",
+      "imaging-composite"
+    ],
+    "size_mm": [
+      [
+        183,
+        146
+      ],
+      [
+        183,
+        157
+      ]
+    ],
+    "export_checks": "PDF physical dimensions and Type0 fonts, SVG text, RGB TIFF at 400 dpi verified",
+    "data": "analytic phantom and separate simulated cohorts; no patient images or published results",
+    "journal_compliance": "pending",
+    "live_api_used": false,
+    "grayscale_note": "Anatomy-specific markers added to DVHs after grayscale review; raw masks and numerical statistics unchanged."
+  },
+  "journal_source_gate": {
+    "status": "verified_via_public_university_library_table",
+    "scheme": "CAS large-category 2025",
+    "rule": "rank1 OR rank2-and-Top",
+    "journals": [
+      "Nature Medicine",
+      "Nature Communications",
+      "Radiology"
+    ],
+    "source": "https://lib.usx.edu.cn/info/1904/4774.htm"
+  }
+}

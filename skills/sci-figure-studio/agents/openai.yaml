@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Figure Studio"
+  short_description: "Design reproducible scientific figures with OpenAI API"
+  default_prompt: "Use $sci-figure-studio to design a scientific figure from my data. Offer evidence-based alternatives, avoid repetitive styling, verify the target journal, and deliver editable figures with source data and QA."
