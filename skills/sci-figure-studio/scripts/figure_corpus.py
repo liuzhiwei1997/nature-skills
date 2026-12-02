@@ -460,7 +460,7 @@ def _export_snapshot(db, out, policy, cutoff):
         names = [c[0] for c in rows.description]
         opener = gzip.open if filename.endswith(".gz") else open
         with opener(out / filename, "wt", encoding="utf-8", newline="") as f:
-            writer = csv.writer(f);writer.writerow(names);writer.writerows(rows)
+            writer = csv.writer(f, lineterminator='\n');writer.writerow(names);writer.writerows(rows)
     report = summary(db)
     report["cutoff"] = cutoff
     report["journal_registry_sha256"] = hashlib.sha256(Path(policy).read_bytes()).hexdigest()
