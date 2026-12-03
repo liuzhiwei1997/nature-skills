@@ -1,0 +1,69 @@
+{
+  "policy": "Use a specific viewed published statistical figure; no invented chart composition. Any deviation must be explicit.",
+  "templates": [
+    {
+      "id": "clinical-grouped-bars",
+      "journal": "Nature Medicine",
+      "doi": "10.1038/s41591-021-01359-w",
+      "figure": "3",
+      "panels": "a",
+      "chart_type": "grouped vertical columns",
+      "source_url": "https://www.nature.com/articles/s41591-021-01359-w/figures/3",
+      "source_image_sha256": "d816e5afed032d1a28ba5c18132c684dfc294535d25a3e99ec4a483196939648",
+      "visually_reviewed": true,
+      "review_date": "2026-12-03",
+      "access_scope": "complete original publisher figure image and figure title; full statistical caption not obtained; source statistical method not inferred",
+      "preserve_layout_fields": [
+        "two side-by-side axes",
+        "blue/green/grey groups",
+        "percent 0–100",
+        "bar-top values",
+        "denominator-specific legends"
+      ],
+      "reuse_scope": "statistical layout and visual encodings only; not original paper images, numbers, results or p values"
+    },
+    {
+      "id": "imaging-quality-bars",
+      "journal": "Nature Medicine",
+      "doi": "10.1038/s41591-025-04042-6",
+      "figure": "3",
+      "panels": "a–b",
+      "chart_type": "grouped horizontal bars",
+      "source_url": "https://www.nature.com/articles/s41591-025-04042-6/figures/3",
+      "source_image_sha256": "8d3a7a1817c5f7aa5426f86507a2034c30cbd601ba61db99d44314d0e0357ae3",
+      "visually_reviewed": true,
+      "review_date": "2026-12-03",
+      "access_scope": "complete original publisher figure image and figure title; full statistical caption not obtained; source statistical method not inferred",
+      "preserve_layout_fields": [
+        "two axes",
+        "ALL then five modality rows",
+        "mint/blue/periwinkle",
+        "bar-attached intervals",
+        "0–5 score ticks",
+        "shared lower legend"
+      ],
+      "reuse_scope": "statistical layout and visual encodings only; not original paper images, numbers, results or p values"
+    },
+    {
+      "id": "binary-confusion-panels",
+      "journal": "Nature Medicine",
+      "doi": "10.1038/s41591-025-04042-6",
+      "figure": "3",
+      "panels": "c–d",
+      "chart_type": "two binary confusion matrices",
+      "source_url": "https://www.nature.com/articles/s41591-025-04042-6/figures/3",
+      "source_image_sha256": "8d3a7a1817c5f7aa5426f86507a2034c30cbd601ba61db99d44314d0e0357ae3",
+      "visually_reviewed": true,
+      "review_date": "2026-12-03",
+      "access_scope": "complete original publisher figure image and figure title; full statistical caption not obtained; source statistical method not inferred",
+      "preserve_layout_fields": [
+        "two 2x2 matrices",
+        "purple/green palettes",
+        "Actual above / Prediction left",
+        "class order 2/1",
+        "joint percentages and marginal totals"
+      ],
+      "reuse_scope": "statistical layout and visual encodings only; not original paper images, numbers, results or p values"
+    }
+  ]
+}

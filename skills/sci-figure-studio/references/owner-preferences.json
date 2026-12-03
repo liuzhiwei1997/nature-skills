@@ -2,9 +2,47 @@
   "owner": "liuzhiwei1997",
   "updated": "2026-12-03",
   "priority": "explicit_user_instruction_overrides_default_design_advice_and_legacy_examples",
-  "forbidden_encodings": ["scatter", "jittered_points", "paired_dot_line", "dot_whisker", "forest_plot", "lollipop", "line_with_markers", "raincloud_with_points"],
-  "blocked_legacy_chart_types": ["paired", "scatter", "trend"],
-  "preferred_alternatives": ["patient_by_anatomy_matrix", "annotated_heatmap", "filled_density_without_points", "distribution_violin_without_points_or_whiskers", "stacked_composition", "alluvial_state_transitions", "matched_image_plate_with_difference_map", "numerical_interval_table"],
+  "forbidden_encodings": [
+    "scatter",
+    "jittered_points",
+    "paired_dot_line",
+    "dot_whisker",
+    "forest_plot",
+    "lollipop",
+    "line_with_markers",
+    "raincloud_with_points"
+  ],
+  "blocked_legacy_chart_types": [
+    "paired",
+    "scatter",
+    "trend"
+  ],
+  "preferred_alternatives": [],
   "uncertainty": "Preserve patient-level estimates and interval methods in numerical tables or justified area encodings. Never omit uncertainty merely to obey a style preference.",
-  "data_integrity": "Preserve pairing, missingness, sample units, denominators, and unfavorable results. Alternative encoding must not change data or imply new conclusions."
+  "data_integrity": "Preserve pairing, missingness, sample units, denominators, and unfavorable results. Alternative encoding must not change data or imply new conclusions.",
+  "figure_scope": "statistical_result_figures",
+  "generation_mode": "replicate_a_specific_reviewed_published_figure_layout",
+  "source_catalog": "references/source-layouts.json",
+  "source_figure_and_subpanel_required": true,
+  "invent_new_chart_compositions": false,
+  "previous_gallery_status": "rejected_by_owner; matrices/densities/state flows are not default recommendations",
+  "layout_fidelity_fields": [
+    "chart_type",
+    "panel_layout",
+    "axis_directions",
+    "group_order",
+    "palette_roles",
+    "legend",
+    "font_hierarchy",
+    "spacing"
+  ],
+  "data_rule": "Replace with authorized data, preserving its semantics; do not copy paper values, p values or conclusions. If data do not fit, find another published source rather than inventing a new layout.",
+  "bar_interval_rule": "Bar-attached error bars may follow an identified source; prohibited point-whisker/forest styles remain prohibited.",
+  "avoid_curve_dominated_defaults": true,
+  "input_mode": "batch_of_user_result_data",
+  "candidate_mode": "multiple_appropriate_published_statistical_layouts_for_user_selection",
+  "candidate_count": "usually 3–6 when supported; never force unsuitable plots",
+  "code_delivery": "complete runnable code, analysis and plot data for every candidate, delivered together with figures",
+  "catalog_scope": "starter library; extend with actually viewed CAS-qualified paper figures when user data need another familiar statistical layout",
+  "data_publication": "real research data and outputs remain local unless explicitly requested to publish"
 }

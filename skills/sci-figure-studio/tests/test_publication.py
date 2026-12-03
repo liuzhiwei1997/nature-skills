@@ -23,11 +23,11 @@ class LiteraturePolicyTests(unittest.TestCase):
 
     def plan(self, journal="Nature Medicine", doi="10.1038/s41591-021-01359-w"):
         plan = {key: "proposal" for key in SCHEMA["properties"]}
-        plan.update({"width_mm": 183, "height_mm": 146,
-                     "references": [{"journal": journal, "doi": doi, "figure_number": "4",
+        plan.update({"source_template_id":"clinical-grouped-bars","width_mm": 183, "height_mm": 83,
+                     "references": [{"journal": journal, "doi": doi, "figure_number": "3",
                         "access_scope": "notes-only", "observed_design_principle": "paired evidence",
                         "adaptation_for_this_task": "original composition"}],
-                     "panels": [{"label": "a", "question": "question", "encoding": "image plate",
+                     "panels": [{"source_doi":doi,"source_figure_panel":"3a","preserved_layout":["two grouped bar axes"],"deviations":["simulated data"],"label": "a", "question": "binary endpoints", "encoding": "grouped vertical bars",
                         "position_and_relative_area": "top half", "required_data": ["real imaging"],
                         "statistics_and_independent_unit": "patient", "consistency_checks": ["shared window"]}],
                      "visual_decisions": [], "do_not_imitate": [], "unresolved_questions": []})
@@ -57,6 +57,15 @@ class LiteraturePolicyTests(unittest.TestCase):
         plan=self.plan();plan['panels'][0]['encoding']='forest plot with confidence intervals'
         with self.assertRaisesRegex(ValueError,'Forbidden by owner'):
             self.call(plan)
+
+    def test_invented_or_unattributed_layout_is_rejected(self):
+        for change in ['unknown-template','missing-panel-source','invented-subpanel']:
+            plan=self.plan()
+            if change=='unknown-template':plan['source_template_id']='new-creative-chart'
+            elif change=='missing-panel-source':plan['panels'][0]['source_doi']=''
+            else:plan['panels'][0]['source_figure_panel']='3z'
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError,'reviewed source template'):
+                self.call(plan)
 
     def test_unattributed_images_are_rejected_before_network(self):
         with self.assertRaisesRegex(ValueError, "eligible source DOI"):

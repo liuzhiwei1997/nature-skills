@@ -1,4 +1,4 @@
 interface:
   display_name: "SCI Figure Studio"
   short_description: "Design reproducible scientific figures with OpenAI API"
-  default_prompt: "Use $sci-figure-studio to design a scientific figure from my data. Never use scatter, paired dot-lines, point errorbars, forest plots or lines with markers. Prefer matrices, filled densities, composition and state flows. Offer evidence-based alternatives, avoid repetitive styling, verify the target journal, and deliver editable figures with source data and QA."
+  default_prompt: "Use $sci-figure-studio to design a scientific figure from my data. Never use scatter, paired dot-lines, point errorbars, forest plots or lines with markers. Produce statistical result figures only, strictly following a specific viewed published DOI/figure/subpanel. No invented chart compositions. Preserve source layout, axes, group order, palette roles and legends; report deviations. Offer evidence-based alternatives, avoid repetitive styling, verify the target journal, and deliver editable figures with source data and QA."

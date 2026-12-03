@@ -1,70 +1,56 @@
 # SCI Figure Skills
 
-**liuzhiwei1997 维护的科研作图工具集。** 主 skill 为 `sci-figure-studio`：
-先理解数据与研究问题，用 OpenAI API 提出设计方案，再用真实数据和可复现代码出图。
-强调投稿规范核验、可编辑文件和统计诚实；按证据选择图型和布局，避免重复套模板。
+liuzhiwei1997 的科研统计作图 skill。主入口为 `skills/sci-figure-studio`。
 
-**文献学习范围限定：中科院大类一区，或大类二区 Top。** 先核验期刊、打开具体图号与图注，
-再设计完整 figure。其他期刊和未核验来源不进入学习库。
+**主流程：提供一批结果数据 → 生成多种适用候选图及代码 → 用户选择 → 精修。**
+每种候选都要对应已实际查看的顶刊论文、图号与子面板，沿用其现成版式；不自由发明新图型。
+只学习经核验的中科院大类一区，或大类二区且明确 Top 的期刊。保留用户对点线类表达的禁用要求。
 
-**用户偏好：以后禁止散点、配对点线、点误差棒、森林图与带点折线。** 当前样例采用矩阵、无点密度、面积、数值区间表和状态流。
+## 数据和代码交付
 
-![放疗剂量比较：模拟队列](skills/sci-figure-studio/assets/previews/dose-envelopes-density.png)
+读取 CSV、Excel 或统计结果表，核对字段、单位、独立样本、分组、配对、缺失及误差含义。
+按数据适用性提供候选预览、原文依据、完整可运行代码、绘图数据、统计说明、依赖及重现命令；
+一般 3–6 个候选，不强凑不适合的图。选定后才做最终精修。真实数据不自动发布到此仓库。
 
-![影像分割评估：模拟队列](skills/sci-figure-studio/assets/previews/imaging-matrix-density.png)
-
-![毒性状态迁移与完整队列构成](skills/sci-figure-studio/assets/previews/toxicity-state-flows.png)
-
-以上均为原创模拟设计样例，不含论文原图、患者影像或临床研究结果。
-
-> 仓库计划改名为 `sci-figure-skills`。目前远端仍为 `nature-skills`：
-> 当前 GitHub 集成无仓库设置管理权限，仓库所有者可在 Settings → General → Repository name 改名。
-> 改名不改变 skill 名称或目录；安装时使用 GitHub 显示的实际仓库地址。
-
-## 主入口
-
+- [批量数据到候选图协议](skills/sci-figure-studio/references/data-to-gallery.md)
 - [Skill 指令](skills/sci-figure-studio/SKILL.md)
-- [安装、API 与绘图命令](skills/sci-figure-studio/README.md)
-- [设计与统计判断](skills/sci-figure-studio/references/design.md)
-- [顶刊原文图形图谱](skills/sci-figure-studio/references/literature-atlas.md)
-- [系统检索覆盖报告与可下载清单](skills/sci-figure-studio/references/corpus/README.md)
-- [实际读图笔记与设计取舍](skills/sci-figure-studio/references/learned-design-rules.md)
-- [期刊/DOI 白名单与分区依据](skills/sci-figure-studio/references/journal-policy.json)
-- [期刊核验单](skills/sci-figure-studio/references/journal-check.md)
-- [GitHub 检索来源](skills/sci-figure-studio/references/sources.md)
-- [更新流程](skills/sci-figure-studio/references/maintenance.md)
-- [验证记录](skills/sci-figure-studio/validation.json)
+- [安装与命令](skills/sci-figure-studio/README.md)
+- [用户偏好](skills/sci-figure-studio/references/owner-preferences.json)
+- [原文版式目录](skills/sci-figure-studio/references/source-layouts.json)
 
-## 能力
+## 当前起始版式示例
 
-| 环节 | 行为 |
-|---|---|
-| 选图 | OpenAI Responses API 生成带理由、备选和待核验项的结构化方案 |
-| 数据 | 本地 CSV 校验；保留配对、缺失和标识符；不自动平均或编造统计量 |
-| 成图 | 无点密度与热图；矩阵、构成和状态迁移等按研究问题编写代码 |
-| 设计 | editorial / clinical / technical 为可调整起点，支持有依据的不同表达 |
-| 导出 | PDF、可编辑文本 SVG、PNG、RGB TIFF、灰度预览、图注草稿与 provenance |
-| 医学 | 指导患者级统计、ROC/PR、校准、生存、Bland–Altman、DVH 与医学图像检查 |
-| 更新 | 月度完整检查与每周机会检查；可靠且验证通过的改进才提交 |
+以下只用于说明原文版式复现；均为模拟数据，不是论文结果。目录可继续扩展，不能把用户所有数据硬塞进这三种图。
 
-SCI 没有统一作图标准。自动检查不能证明统计有效性或期刊合规。
-真实 API 调用需要用户自己的可用密钥；[验证记录](skills/sci-figure-studio/validation.json)
-区分本地验证与真实 API 验证，不把合成样例冒充 API 输出或科研结果。
+**Nature Medicine (2021), Fig. 3a：分组柱状图。**
+[原文图页](https://www.nature.com/articles/s41591-021-01359-w/figures/3)
 
-## 安装
+![按 Fig.3a 仿制的模拟分组柱状图](skills/sci-figure-studio/assets/previews/01-source-grouped-bars.png)
 
-将整个 `skills/sci-figure-studio` 目录复制到 Codex 的 skills 目录，重启/刷新后使用。
-完整步骤见 [skill README](skills/sci-figure-studio/README.md)。
+**Nature Medicine (2026), Fig. 3a–b：横向分组柱状图。**
+[原文图页](https://www.nature.com/articles/s41591-025-04042-6/figures/3)
 
-示例请求：
+![按 Fig.3a–b 仿制的模拟横向柱状图](skills/sci-figure-studio/assets/previews/02-source-horizontal-bars.png)
 
-> 使用 $sci-figure-studio，根据我的患者级 CSV，为目标期刊制作一张比较图。
-> 先提出几个合适方案，检查配对、误差定义和单位，输出 PDF/SVG 及检查记录。
+**同篇 Fig. 3c–d：混淆矩阵。**
 
-## 来源与许可
+![按 Fig.3c–d 仿制的模拟混淆矩阵](skills/sci-figure-studio/assets/previews/03-source-confusion-matrices.png)
+
+原文形状、布局和视觉编码作为依据；不复制原文数值、p 值、患者图像或研究结论。
+字体替代、组别标签、数值与原图的差异记录在各图 caption/manifest，不声称像素级一致。
+
+## 文献库与维护
+
+[检索快照、可下载题录和覆盖缺口](skills/sci-figure-studio/references/corpus/README.md)。
+题录收录和图形索引不等于实际读图；按 [维护流程](skills/sci-figure-studio/references/maintenance.md)续检并登记具体来源。
+OpenAI API 可在已有密钥安全接入后辅助版式匹配，本轮示例通过本地代码生成，未调用真实 API。
+当前验证见 [validation.json](skills/sci-figure-studio/validation.json)。投稿规范需结合目标期刊单独核验。
+
+## 安装与来源
+
+复制整个 `skills/sci-figure-studio` 到 Codex 的 skills 目录。步骤见 skill README。
+远端仓库目前仍名为 `nature-skills`，计划名为 `sci-figure-skills`；当前集成缺少仓库改名管理权限。
 
 本仓库从 [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) fork 而来。
-本次新增的 `sci-figure-studio` 与当前项目首页由 liuzhiwei1997 维护。
-原有其他 skills、作者署名、[MIT 许可证](LICENSE)与[上游 README](UPSTREAM_README.md)
-均保留，便于追溯；它们不代表全部由当前维护者原创。
+原有其他 skills、作者署名、[MIT 许可证](LICENSE)与[上游 README](UPSTREAM_README.md)保留。
 新增 skill 的许可见其 [LICENSE](skills/sci-figure-studio/LICENSE)。

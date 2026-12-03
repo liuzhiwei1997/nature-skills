@@ -16,7 +16,7 @@ import warnings
 os.environ.setdefault("MPLCONFIGDIR", "/tmp/sci-figure-studio-mpl")
 os.environ.setdefault("XDG_CACHE_HOME", "/tmp/sci-figure-studio-cache")
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 API_URL = "https://api.openai.com/v1/responses"
 CHARTS = ["distribution", "paired", "scatter", "trend", "heatmap"]
 ALLOWED_PLAN_CHARTS = ["distribution", "heatmap"]
@@ -374,6 +374,7 @@ def main():
         if args.command == "profile":
             write_json(args.out, profile(df))
         elif args.command == "plan":
+            raise ValueError("Source-free planning is retired for this owner. Choose references/source-layouts.json and use literature_design.py with a specific reviewed figure.")
             if not args.allow_summary_upload:
                 raise ValueError("Review the local profile and brief, then opt in with --allow-summary-upload.")
             key = os.environ.get("OPENAI_API_KEY", "").strip()
@@ -390,6 +391,7 @@ def main():
             result.update({"source_sha256": sha(args.csv), "api": api})
             write_json(args.out, result)
         else:
+            raise ValueError("Source-free rendering is retired for this owner. Use a reviewed published statistical layout; source_layout_examples.py provides three traced examples.")
             plan = json.loads(Path(args.plan).read_text(encoding="utf-8"))
             if plan.get("source_sha256") != sha(args.csv):
                 raise ValueError("CSV does not match the plan's source hash; regenerate/review the plan.")

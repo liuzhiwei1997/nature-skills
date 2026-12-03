@@ -2,97 +2,142 @@
   "date": "2026-12-03",
   "unit_tests": {
     "command": "python -m unittest discover -s skills/sci-figure-studio/tests -v",
-    "tests": 29,
+    "tests": 30,
     "status": "passed"
   },
   "synthetic_examples": {
-    "status": "replaced_by_owner_preference",
-    "legacy_point_line_examples": "retired; render functions reject use",
+    "status": "source_specific_statistical_layouts_only",
+    "previous_invented_gallery": "rejected_by_owner_and_withdrawn",
     "current_gallery": {
-      "imaging": {
-        "skill_version": "1.2.0",
-        "seed": 20261203,
+      "clinical": {
+        "skill_version": "1.3.0",
+        "template": {
+          "id": "clinical-grouped-bars",
+          "journal": "Nature Medicine",
+          "doi": "10.1038/s41591-021-01359-w",
+          "figure": "3",
+          "panels": "a",
+          "chart_type": "grouped vertical columns",
+          "source_url": "https://www.nature.com/articles/s41591-021-01359-w/figures/3",
+          "source_image_sha256": "d816e5afed032d1a28ba5c18132c684dfc294535d25a3e99ec4a483196939648",
+          "visually_reviewed": true,
+          "review_date": "2026-12-03",
+          "access_scope": "complete original publisher figure image and figure title; full statistical caption not obtained; source statistical method not inferred",
+          "preserve_layout_fields": [
+            "two side-by-side axes",
+            "blue/green/grey groups",
+            "percent 0–100",
+            "bar-top values",
+            "denominator-specific legends"
+          ],
+          "reuse_scope": "statistical layout and visual encodings only; not original paper images, numbers, results or p values"
+        },
         "simulated": true,
         "api_called": false,
-        "point_line_artist_count": 0,
-        "off_page_text": [],
+        "seed": 20261203,
         "pdf_size_mm": [
           182.9999999999947,
-          164.00000000000722
+          83.00000000000665
         ],
-        "png_pixels": [
-          2881,
-          2582
-        ],
-        "dpi": 400,
-        "visual_review": "reviewed_color_preview_layout_labels_and_legends",
+        "font": "Liberation Sans",
+        "font_note": "Sans-serif substitute; no claim of pixel-identical source typography.",
+        "off_page_text": [],
+        "scatter_overlays": 0,
+        "visual_review": "viewed_original_source_and_reproduction; layout_labels_palettes_legends_checked",
         "journal_compliance": "pending_target_journal",
-        "sources": {
-          "02-segmentation-subject-organ.csv": "81c15fd4bbdc3ae6e2793a0a0a11467bbb2ebb92a8119c98ba2c924b2488178e"
+        "source_data_sha256": {
+          "clinical-source-data.csv": "54e56c2679db3c24dffab91ce0b51cabeb2df6dca40ea44130efc8c455f848f7",
+          "clinical-percentages.csv": "4711407dd19a6c60198300753374117cdfe3a0b502e45c84167beea7f927768f"
         },
-        "script_sha256": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
-        "references": [
-          "10.1038/s41467-026-78732-1 Fig3/Fig4: anatomy hierarchy and distinct evidence levels; owner preference overrides point/line encodings."
-        ],
-        "machine_file_checks": "passed",
-        "grayscale_review": "preview_generated; full_accessibility_pending"
+        "render_script_sha256": "dfe5b8530c2042ea6f08a0f79c6955e1a6f7c26f2e1aa211a35958395320048c",
+        "machine_file_checks": "passed"
       },
-      "plans": {
-        "skill_version": "1.2.0",
-        "seed": 20261203,
+      "quality": {
+        "skill_version": "1.3.0",
+        "template": {
+          "id": "imaging-quality-bars",
+          "journal": "Nature Medicine",
+          "doi": "10.1038/s41591-025-04042-6",
+          "figure": "3",
+          "panels": "a–b",
+          "chart_type": "grouped horizontal bars",
+          "source_url": "https://www.nature.com/articles/s41591-025-04042-6/figures/3",
+          "source_image_sha256": "8d3a7a1817c5f7aa5426f86507a2034c30cbd601ba61db99d44314d0e0357ae3",
+          "visually_reviewed": true,
+          "review_date": "2026-12-03",
+          "access_scope": "complete original publisher figure image and figure title; full statistical caption not obtained; source statistical method not inferred",
+          "preserve_layout_fields": [
+            "two axes",
+            "ALL then five modality rows",
+            "mint/blue/periwinkle",
+            "bar-attached intervals",
+            "0–5 score ticks",
+            "shared lower legend"
+          ],
+          "reuse_scope": "statistical layout and visual encodings only; not original paper images, numbers, results or p values"
+        },
         "simulated": true,
         "api_called": false,
-        "point_line_artist_count": 0,
-        "off_page_text": [],
+        "seed": 20261203,
         "pdf_size_mm": [
           182.9999999999947,
-          144.99999999998442
+          99.99999999998805
         ],
-        "png_pixels": [
-          2881,
-          2283
-        ],
-        "dpi": 400,
-        "visual_review": "reviewed_color_preview_layout_labels_and_legends",
+        "font": "Liberation Sans",
+        "font_note": "Sans-serif substitute; no claim of pixel-identical source typography.",
+        "off_page_text": [],
+        "scatter_overlays": 0,
+        "visual_review": "viewed_original_source_and_reproduction; layout_labels_palettes_legends_checked",
         "journal_compliance": "pending_target_journal",
-        "sources": {
-          "01-plan-subjects.csv": "5741dc792ebf6d1e63176e53bc3d62bbb5006e5a1836ef196c30b29300a65cb3",
-          "01-subject-dvh.npz": "574dda8cd8ddeda0317d37bda5e6be71fcc91b57c21503ddda11d7870e43cd3c"
+        "source_data_sha256": {
+          "quality-subject-ratings.csv": "0e56954089438120620fc84ab72ec2915f35c9c8c7d2747c9010b92dd75ecba3",
+          "quality-means-and-ci.csv": "8e8a39830c562269db435503040505e3d710fad4f4ceb02021441c4b6263a9c4"
         },
-        "script_sha256": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
-        "references": [
-          "10.1038/s41591-021-01359-w Fig4: connect individual/case evidence to cohort variability; original area/density adaptation."
-        ],
-        "machine_file_checks": "passed",
-        "grayscale_review": "preview_generated; full_accessibility_pending"
+        "render_script_sha256": "dfe5b8530c2042ea6f08a0f79c6955e1a6f7c26f2e1aa211a35958395320048c",
+        "machine_file_checks": "passed"
       },
-      "toxicity": {
-        "skill_version": "1.2.0",
-        "seed": 20261203,
+      "confusion": {
+        "skill_version": "1.3.0",
+        "template": {
+          "id": "binary-confusion-panels",
+          "journal": "Nature Medicine",
+          "doi": "10.1038/s41591-025-04042-6",
+          "figure": "3",
+          "panels": "c–d",
+          "chart_type": "two binary confusion matrices",
+          "source_url": "https://www.nature.com/articles/s41591-025-04042-6/figures/3",
+          "source_image_sha256": "8d3a7a1817c5f7aa5426f86507a2034c30cbd601ba61db99d44314d0e0357ae3",
+          "visually_reviewed": true,
+          "review_date": "2026-12-03",
+          "access_scope": "complete original publisher figure image and figure title; full statistical caption not obtained; source statistical method not inferred",
+          "preserve_layout_fields": [
+            "two 2x2 matrices",
+            "purple/green palettes",
+            "Actual above / Prediction left",
+            "class order 2/1",
+            "joint percentages and marginal totals"
+          ],
+          "reuse_scope": "statistical layout and visual encodings only; not original paper images, numbers, results or p values"
+        },
         "simulated": true,
         "api_called": false,
-        "point_line_artist_count": 0,
-        "off_page_text": [],
+        "seed": 20261203,
         "pdf_size_mm": [
           182.9999999999947,
-          157.9999999999889
+          91.99999999999889
         ],
-        "png_pixels": [
-          2881,
-          2488
-        ],
-        "dpi": 400,
-        "visual_review": "reviewed_color_preview_layout_labels_and_legends",
+        "font": "Liberation Sans",
+        "font_note": "Sans-serif substitute; no claim of pixel-identical source typography.",
+        "off_page_text": [],
+        "scatter_overlays": 0,
+        "visual_review": "viewed_original_source_and_reproduction; layout_labels_palettes_legends_checked",
         "journal_compliance": "pending_target_journal",
-        "sources": {
-          "03-toxicity-longitudinal.csv": "9b0fc73a5c85dd619a330d7d7231554e8071ba6c50d088310bba56da7c6ee7f0"
+        "source_data_sha256": {
+          "confusion-subject-data.csv": "e02ea76508e30c97ff3a7ced5ea28cccbff8e688cd9d6e8ac3ba1b2f66474387",
+          "confusion-counts.csv": "7650cba4da51a2bc18c435d4d33355aa5fe3f103b42463d86c96c719e0d37a7f"
         },
-        "script_sha256": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
-        "references": [
-          "10.1038/s41467-026-78088-6 Fig2/Fig3: preserve patient states, denominators and missingness; original alluvial/composition adaptation."
-        ],
-        "machine_file_checks": "passed",
-        "grayscale_review": "preview_generated; full_accessibility_pending"
+        "render_script_sha256": "dfe5b8530c2042ea6f08a0f79c6955e1a6f7c26f2e1aa211a35958395320048c",
+        "machine_file_checks": "passed"
       }
     }
   },
@@ -112,14 +157,14 @@
   "python": "3.12.14",
   "files_sha256": {
     ".gitignore": "a5381190fbfcd49a922938b311f5c360ba138caf74498d50b547b334684d8d43",
-    "CHANGELOG.md": "2ef2389adc692c5b81c75f636c6c67f037ad35bf7cb257ddebb6e24fa8001500",
+    "CHANGELOG.md": "a686f94efb0aa089e820e74e879049d1413d968162b91f1153d718c8b8bf4293",
     "LICENSE": "1f72044db17a4ac172fe51d7557d7065304c751cf973069f806fe69203b270b9",
-    "README.md": "87f14d42400e1dd7ee68e25ee12bb961501aac345cd9e7c5c8a82479ff0d5965",
-    "SKILL.md": "8512d3929302919298a5ef1aa72ad7a66fce4916c752fbcd90b78c83da827299",
-    "agents/openai.yaml": "73a572824f0fe652c1bf52ff0529c07e8643c1e2592d26e866f9b04f639a7863",
-    "assets/previews/dose-envelopes-density.png": "5cceef856bffa72952ef2f4b27d4674db1dab4b230c7f5103c8e2ada38f4509e",
-    "assets/previews/imaging-matrix-density.png": "82b9d82d4e9640da784cee78c3e4a2c3c04b86c8217dd298e1a335224075f231",
-    "assets/previews/toxicity-state-flows.png": "81571494ffa0b6e69df2d9f58c3370df0196dfb40e0ad47c471a501cfd02dfe5",
+    "README.md": "144d3225d49ad8a1ec5fe9822035d0b5a408f78211fa20557e71e67eca36fca4",
+    "SKILL.md": "f2cd9a2707ab054d5e54f0b8d4250e8e474e3f10352f47e35ae573689aee874b",
+    "agents/openai.yaml": "acb0eb37b56cee864cef280f19b60211e826ebbf6331252f0e8240ccb6859d1e",
+    "assets/previews/01-source-grouped-bars.png": "d2615f1c82ff10147ad7989efaac1d46289365a03d846f8fb11ef862cf155a44",
+    "assets/previews/02-source-horizontal-bars.png": "0f7671ceff8bba995b44ceea376bdfb838e12dff1594f91d69f5944027b7f0c9",
+    "assets/previews/03-source-confusion-matrices.png": "806ba410d5e8e9b2475db2e2e109d178da903db4fbc21d75f18f60b8e4ac46f0",
     "examples/review-data/01-plan-subjects.csv": "5741dc792ebf6d1e63176e53bc3d62bbb5006e5a1836ef196c30b29300a65cb3",
     "examples/review-data/01-subject-dvh.npz": "574dda8cd8ddeda0317d37bda5e6be71fcc91b57c21503ddda11d7870e43cd3c",
     "examples/review-data/02-segmentation-subject-organ.csv": "81c15fd4bbdc3ae6e2793a0a0a11467bbb2ebb92a8119c98ba2c924b2488178e",
@@ -137,6 +182,7 @@
     "references/corpus/retrieval-events.csv.gz": "b8f60bb72a5a2a6a0047049c6a7c01de7dd4d4e5c803232a29a314bdf0139284",
     "references/corpus/year-counts.csv": "abc35d4a0ec1aeea05b39173eacf57003e4df708770d58da326a8b945044c34b",
     "references/corpus-protocol.md": "666618fcdf1447f07f456a0d6b070bce2ec23c06913a871651b850127fffb502",
+    "references/data-to-gallery.md": "c96ee42cf50ceca9d533bb44ae80a6769ac23f78e55ec3524fba6db7f0b2760d",
     "references/design.md": "45973b07c3d64332dccb9d0ab28cb12ca82e17cb7ff4db67696848f79ba3c871",
     "references/figure-lessons.json": "9176910d9c128e96cf6d97c6dd8d699150422e4ea06dbed39ae143f5ca32685f",
     "references/journal-check.md": "19d8a22766ab42517b6c6a412be546ccea62da1b200a75c2fce406df3ce71f38",
@@ -144,18 +190,20 @@
     "references/journal-qualification-queue.json": "f4fc523c8b188ff34bfabf2b373973520792976f76ba8b7d2d8429029e76e3f6",
     "references/learned-design-rules.md": "1f1e50e3bf66e692b2b574d075e8b6184b5c8c0c7bddadb44a19ddd1ba83df80",
     "references/literature-atlas.md": "e8383aa5a244bfb323da03b6b5722a2faa6285f405fe5f41fbd7d614663cb929",
-    "references/maintenance.md": "b8e20427b1a913a043fbd3d811687bfefb7b29d398063f289bd2312dcce4ec70",
-    "references/owner-preferences.json": "737f2d4802670dfe8de48955d5f098731810ab513a66c165c598645eb0e9e6a5",
+    "references/maintenance.md": "d805609274727515bdeb8102fbdac22c1fb9ba6443f7639cbcf9db32bcac2d29",
+    "references/owner-preferences.json": "453c95b338d4faddae91430d77e6d1c6d3a3fb2ceb65513a6241c9f6b18bde01",
+    "references/source-layouts.json": "ec984586eda3a2193678db64ba0588d0ee5dee583a58d2c1aeed92e391bf14f4",
     "references/sources.md": "9ebf98a418efff2d8bb6302f244ec270d8eae77c6eaed9aeab5cc89a6e61862d",
     "requirements.txt": "0ff95e75c8bb3232f8764037cc30c30d0feaffb90239dac6ce5f88b6726b7c6c",
-    "scripts/demo.py": "78fa252c7973fad0e749fc84e08ac19f2bff660ba24410986eb1448a7bd6c761",
+    "scripts/demo.py": "33c1bc0308ca8974441263dae7715bec428406563b419186baf785f38d651b7b",
     "scripts/figure_corpus.py": "98f6c236459727983b867bf5366682f49e610e0b50af5913392c37decf9dd29e",
-    "scripts/figure_studio.py": "c3b11762eb6e2c4a54e4144d319e817b0da9f2b425d7b78dacf987bf87d24712",
-    "scripts/literature_design.py": "6b80eba6c5b7f803d6b5fe6bae5d7ac35c2a1f2bed980d8d3c6b4e7ea5eb449a",
-    "scripts/preference_examples.py": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
+    "scripts/figure_studio.py": "a03b2d36f76edca8081a99101e61752040f183091e4093eed5e2165b490f4dc7",
+    "scripts/literature_design.py": "7f1fb025fe4b59c1df08d6312726995201b99f48c2588a9b97bd063581182f2e",
+    "scripts/preference_examples.py": "a9cfa2f28db074a239fc67578c29cb98d5f7199d2bc92e34eb6184a3b4d53299",
     "scripts/publication_examples.py": "66c8315042cb658b88c8b68bf4cb4f2e684d6354a3590810f3c88d44a9d14631",
+    "scripts/source_layout_examples.py": "dfe5b8530c2042ea6f08a0f79c6955e1a6f7c26f2e1aa211a35958395320048c",
     "tests/test_corpus.py": "af64acae1a151cc90c0996c96e332f4abcff45292fc9e383c68e6ea907eefa07",
-    "tests/test_publication.py": "7d72917b93b1f83cb5dd8fe81e5d78fc2f58e217390b31d4b8140a074d13903f",
+    "tests/test_publication.py": "8b8774d0b23961905516029770c9276c0d69be4b060d4074cef4190de6c5cac2",
     "tests/test_studio.py": "c1e79d1d7b2b2d7b0edc50ecdd0f5c0b88bd6b9f19bdb308cdbd1208b5d285cf"
   },
   "literature_examples": {
@@ -191,7 +239,7 @@
     ],
     "source": "https://lib.usx.edu.cn/info/1904/4774.htm"
   },
-  "version": "1.2.0",
+  "version": "1.3.0",
   "corpus": {
     "cutoff": "2026-12-02",
     "generated_at_utc": "2026-12-02T16:01:56.715421+00:00",
@@ -225,14 +273,23 @@
     ]
   },
   "owner_preference": {
-    "source": "explicit user instruction 2026-12-03",
-    "file": "references/owner-preferences.json",
-    "blocked_legacy_types": [
-      "paired",
-      "scatter",
-      "trend"
+    "source": "latest user clarification 2026-12-03",
+    "workflow": "batch real results -> multiple suitable published statistical layouts -> user selection -> refinement",
+    "code_delivery": "complete runnable analysis/plot code for every candidate",
+    "starter_catalog": "3 templates, extensible after actual qualified source review",
+    "source_doi_figure_subpanel_required": true,
+    "free_invention": false,
+    "real_data_uploaded_in_this_turn": false,
+    "scheduled_prompts": "updated"
+  },
+  "code_delivery": {
+    "status": "passed",
+    "bundle": "source-statistical-figures-and-code.zip",
+    "independent_replays": [
+      "C01",
+      "C02",
+      "C03"
     ],
-    "distribution_renderer": "filled violin; no points, center marks or whiskers",
-    "scheduled_maintenance_prompts": "updated"
+    "check": "Delivered candidate wrappers reproduce their corresponding PNGs byte-for-byte using only bundled modules and declared dependencies."
   }
 }

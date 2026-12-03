@@ -45,6 +45,7 @@ def fixtures():
 
 
 def main():
+    raise ValueError('Source-free demo gallery is retired. Use source_layout_examples.py and its exact published reference ledger.')
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", required=True)
     args = p.parse_args()

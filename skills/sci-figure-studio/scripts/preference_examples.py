@@ -224,6 +224,7 @@ def toxicity(out):
 
 
 def main():
+    raise ValueError("This invented-composition gallery was rejected by the owner. Use source_layout_examples.py with a specific published figure.")
     p=argparse.ArgumentParser();p.add_argument('--out',required=True);a=p.parse_args();out=Path(a.out)
     if out.exists() and any(out.iterdir()):p.error('Choose a new or empty directory.')
     out.mkdir(parents=True,exist_ok=True)
