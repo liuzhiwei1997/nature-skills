@@ -7,9 +7,13 @@
 **文献学习范围限定：中科院大类一区，或大类二区 Top。** 先核验期刊、打开具体图号与图注，
 再设计完整 figure。其他期刊和未核验来源不进入学习库。
 
-![放疗剂量比较：解析体模和模拟队列](skills/sci-figure-studio/assets/previews/radiotherapy-composite.png)
+**用户偏好：以后禁止散点、配对点线、点误差棒、森林图与带点折线。** 当前样例采用矩阵、无点密度、面积、数值区间表和状态流。
 
-![影像分割评估：解析体模和模拟队列](skills/sci-figure-studio/assets/previews/imaging-composite.png)
+![放疗剂量比较：模拟队列](skills/sci-figure-studio/assets/previews/dose-envelopes-density.png)
+
+![影像分割评估：模拟队列](skills/sci-figure-studio/assets/previews/imaging-matrix-density.png)
+
+![毒性状态迁移与完整队列构成](skills/sci-figure-studio/assets/previews/toxicity-state-flows.png)
 
 以上均为原创模拟设计样例，不含论文原图、患者影像或临床研究结果。
 
@@ -37,7 +41,7 @@
 |---|---|
 | 选图 | OpenAI Responses API 生成带理由、备选和待核验项的结构化方案 |
 | 数据 | 本地 CSV 校验；保留配对、缺失和标识符；不自动平均或编造统计量 |
-| 成图 | 内置分布、配对、散点、趋势、热图；其他科研图按问题编写代码 |
+| 成图 | 无点密度与热图；矩阵、构成和状态迁移等按研究问题编写代码 |
 | 设计 | editorial / clinical / technical 为可调整起点，支持有依据的不同表达 |
 | 导出 | PDF、可编辑文本 SVG、PNG、RGB TIFF、灰度预览、图注草稿与 provenance |
 | 医学 | 指导患者级统计、ROC/PR、校准、生存、Bland–Altman、DVH 与医学图像检查 |

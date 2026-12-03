@@ -5,6 +5,9 @@
 
 每次维护：
 
+先读取 owner-preferences.json。2026-12-03 用户禁用点线类表达；期刊原图或旧实现不能覆盖这一要求。
+运行新版样例时检查没有散点、连线与误差棒；置信区间、缺失和配对信息改用表格/适当面积保留。
+
 1. 读取当前 skill、CHANGELOG、测试与仓库 instructions，保留用户修改。
    同时读取 corpus-protocol.md、corpus/coverage.json、检索断点和 journal-qualification-queue.json。
    本地数据库缺失时从公开快照恢复；先续检尚未完成的题录、许可、图索引和实际读图队列。

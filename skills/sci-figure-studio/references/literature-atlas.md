@@ -81,10 +81,13 @@ Nature Medicine、Nature Communications、Radiology 在绍兴文理学院图书�
    图像/统计权重、同一变量的视觉一致性；不以“加了一层颜色”当作改进。
 7. 统计与数据诚实优先于模仿。论文的呈现方式不是其方法在当前数据上有效的证明。
 
-## 本仓库的两个可运行布局研究
+## 当前可运行布局研究
+
+2026-12-03：用户禁止点线类表达，下列初版布局说明仅作历史记录，旧函数已禁用。
+当前复现入口生成矩阵/无点密度、剂量区间面积/数值表和状态流/构成三张图。
 
 ```bash
-python scripts/publication_examples.py --out outputs/publication-study
+python scripts/preference_examples.py --out outputs/preference-study
 ```
 
 - radiotherapy-composite：183 × 146 mm，体模/剂量/差值 + DVH + 配对覆盖 + 95% CI 效应。

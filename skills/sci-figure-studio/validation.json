@@ -1,30 +1,100 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "unit_tests": {
     "command": "python -m unittest discover -s skills/sci-figure-studio/tests -v",
-    "tests": 27,
+    "tests": 29,
     "status": "passed"
   },
   "synthetic_examples": {
-    "charts": [
-      "distribution",
-      "paired",
-      "scatter",
-      "trend",
-      "heatmap"
-    ],
-    "status": "rendered_and_visually_inspected",
-    "size_mm": [
-      120,
-      85
-    ],
-    "dpi": 300,
-    "pixels": [
-      1417,
-      1003
-    ],
-    "machine_findings": [],
-    "review_scope": "PNG appearance, labels, pairing, trend gap and heatmap missing cell; PDF dimensions/embedded TrueType and SVG text checked programmatically. Not journal compliance."
+    "status": "replaced_by_owner_preference",
+    "legacy_point_line_examples": "retired; render functions reject use",
+    "current_gallery": {
+      "imaging": {
+        "skill_version": "1.2.0",
+        "seed": 20261203,
+        "simulated": true,
+        "api_called": false,
+        "point_line_artist_count": 0,
+        "off_page_text": [],
+        "pdf_size_mm": [
+          182.9999999999947,
+          164.00000000000722
+        ],
+        "png_pixels": [
+          2881,
+          2582
+        ],
+        "dpi": 400,
+        "visual_review": "reviewed_color_preview_layout_labels_and_legends",
+        "journal_compliance": "pending_target_journal",
+        "sources": {
+          "02-segmentation-subject-organ.csv": "81c15fd4bbdc3ae6e2793a0a0a11467bbb2ebb92a8119c98ba2c924b2488178e"
+        },
+        "script_sha256": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
+        "references": [
+          "10.1038/s41467-026-78732-1 Fig3/Fig4: anatomy hierarchy and distinct evidence levels; owner preference overrides point/line encodings."
+        ],
+        "machine_file_checks": "passed",
+        "grayscale_review": "preview_generated; full_accessibility_pending"
+      },
+      "plans": {
+        "skill_version": "1.2.0",
+        "seed": 20261203,
+        "simulated": true,
+        "api_called": false,
+        "point_line_artist_count": 0,
+        "off_page_text": [],
+        "pdf_size_mm": [
+          182.9999999999947,
+          144.99999999998442
+        ],
+        "png_pixels": [
+          2881,
+          2283
+        ],
+        "dpi": 400,
+        "visual_review": "reviewed_color_preview_layout_labels_and_legends",
+        "journal_compliance": "pending_target_journal",
+        "sources": {
+          "01-plan-subjects.csv": "5741dc792ebf6d1e63176e53bc3d62bbb5006e5a1836ef196c30b29300a65cb3",
+          "01-subject-dvh.npz": "574dda8cd8ddeda0317d37bda5e6be71fcc91b57c21503ddda11d7870e43cd3c"
+        },
+        "script_sha256": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
+        "references": [
+          "10.1038/s41591-021-01359-w Fig4: connect individual/case evidence to cohort variability; original area/density adaptation."
+        ],
+        "machine_file_checks": "passed",
+        "grayscale_review": "preview_generated; full_accessibility_pending"
+      },
+      "toxicity": {
+        "skill_version": "1.2.0",
+        "seed": 20261203,
+        "simulated": true,
+        "api_called": false,
+        "point_line_artist_count": 0,
+        "off_page_text": [],
+        "pdf_size_mm": [
+          182.9999999999947,
+          157.9999999999889
+        ],
+        "png_pixels": [
+          2881,
+          2488
+        ],
+        "dpi": 400,
+        "visual_review": "reviewed_color_preview_layout_labels_and_legends",
+        "journal_compliance": "pending_target_journal",
+        "sources": {
+          "03-toxicity-longitudinal.csv": "9b0fc73a5c85dd619a330d7d7231554e8071ba6c50d088310bba56da7c6ee7f0"
+        },
+        "script_sha256": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
+        "references": [
+          "10.1038/s41467-026-78088-6 Fig2/Fig3: preserve patient states, denominators and missingness; original alluvial/composition adaptation."
+        ],
+        "machine_file_checks": "passed",
+        "grayscale_review": "preview_generated; full_accessibility_pending"
+      }
+    }
   },
   "live_openai_api": {
     "status": "blocked_missing_existing_user_key",
@@ -42,13 +112,19 @@
   "python": "3.12.14",
   "files_sha256": {
     ".gitignore": "a5381190fbfcd49a922938b311f5c360ba138caf74498d50b547b334684d8d43",
-    "CHANGELOG.md": "dc732d90b2f3c2b4dd04b30af4b594f7da01c297bb95327ac907396869268d88",
+    "CHANGELOG.md": "2ef2389adc692c5b81c75f636c6c67f037ad35bf7cb257ddebb6e24fa8001500",
     "LICENSE": "1f72044db17a4ac172fe51d7557d7065304c751cf973069f806fe69203b270b9",
-    "README.md": "32db1ff4e30e663c6c599b384cf6ca07aae56ff4bd4aec9ba0675a2ede8cfd77",
-    "SKILL.md": "4a160ae7be0da464abed487681c842688ec0cc87172130b1439222285b3bec94",
-    "agents/openai.yaml": "775714c352cc3dbe3c5a35f79fd7ecd3974545afd96802438a2279cb61a34693",
-    "assets/previews/imaging-composite.png": "cd3761fbede358564810fb7e78ee4aa0d9cf036db4cdf67725e81ca35cda5ad4",
-    "assets/previews/radiotherapy-composite.png": "0f709916d4242b7416b98a49438155d3c2908581aa78adb68efb9ad9b5e384f7",
+    "README.md": "87f14d42400e1dd7ee68e25ee12bb961501aac345cd9e7c5c8a82479ff0d5965",
+    "SKILL.md": "8512d3929302919298a5ef1aa72ad7a66fce4916c752fbcd90b78c83da827299",
+    "agents/openai.yaml": "73a572824f0fe652c1bf52ff0529c07e8643c1e2592d26e866f9b04f639a7863",
+    "assets/previews/dose-envelopes-density.png": "5cceef856bffa72952ef2f4b27d4674db1dab4b230c7f5103c8e2ada38f4509e",
+    "assets/previews/imaging-matrix-density.png": "82b9d82d4e9640da784cee78c3e4a2c3c04b86c8217dd298e1a335224075f231",
+    "assets/previews/toxicity-state-flows.png": "81571494ffa0b6e69df2d9f58c3370df0196dfb40e0ad47c471a501cfd02dfe5",
+    "examples/review-data/01-plan-subjects.csv": "5741dc792ebf6d1e63176e53bc3d62bbb5006e5a1836ef196c30b29300a65cb3",
+    "examples/review-data/01-subject-dvh.npz": "574dda8cd8ddeda0317d37bda5e6be71fcc91b57c21503ddda11d7870e43cd3c",
+    "examples/review-data/02-segmentation-subject-organ.csv": "81c15fd4bbdc3ae6e2793a0a0a11467bbb2ebb92a8119c98ba2c924b2488178e",
+    "examples/review-data/03-toxicity-longitudinal.csv": "9b0fc73a5c85dd619a330d7d7231554e8071ba6c50d088310bba56da7c6ee7f0",
+    "examples/review-data/README.md": "33e3fbbfc8af2497c9cc049d6b9984b2f977b2b8bb4f23a1f39f6d0e82db29b9",
     "references/corpus/README.md": "dce93e6ffd9abc71f4db99a265d905f55ac6a31a30eabfd85cc76c9e938bc18b",
     "references/corpus/articles.csv.gz": "8116539b5bfdd1b7295255848a4d9e75bc38d7eeee0f0ce5a7fa791394e4619b",
     "references/corpus/coverage.json": "14e1d8ab1e99d21ab8f8474e635a5ffca20e133ad1f6fa967a5c105013e1a0e5",
@@ -61,24 +137,26 @@
     "references/corpus/retrieval-events.csv.gz": "b8f60bb72a5a2a6a0047049c6a7c01de7dd4d4e5c803232a29a314bdf0139284",
     "references/corpus/year-counts.csv": "abc35d4a0ec1aeea05b39173eacf57003e4df708770d58da326a8b945044c34b",
     "references/corpus-protocol.md": "666618fcdf1447f07f456a0d6b070bce2ec23c06913a871651b850127fffb502",
-    "references/design.md": "b0d8cb9c8939303df825b01cfac939f32cc67566ec31d8aae600e2fb8ec24726",
+    "references/design.md": "45973b07c3d64332dccb9d0ab28cb12ca82e17cb7ff4db67696848f79ba3c871",
     "references/figure-lessons.json": "9176910d9c128e96cf6d97c6dd8d699150422e4ea06dbed39ae143f5ca32685f",
     "references/journal-check.md": "19d8a22766ab42517b6c6a412be546ccea62da1b200a75c2fce406df3ce71f38",
     "references/journal-policy.json": "54a5509c88dd2c2f23a0cab039dc5825d91f0db044005188d23212517e896121",
     "references/journal-qualification-queue.json": "f4fc523c8b188ff34bfabf2b373973520792976f76ba8b7d2d8429029e76e3f6",
-    "references/learned-design-rules.md": "62e071e499ef05b91528e42d816b1ba1227092b9a4561887ed7e8034820ae509",
-    "references/literature-atlas.md": "3fb66b185e1bc0efab2c46e31f8c8c204c82b027e201cb135f0c2d6544e0f58f",
-    "references/maintenance.md": "e07bf0ce4863d7b3187eb4dc8164bfc3d7ac4a5b3bdc5b42d2a8bc0979eb78f5",
+    "references/learned-design-rules.md": "1f1e50e3bf66e692b2b574d075e8b6184b5c8c0c7bddadb44a19ddd1ba83df80",
+    "references/literature-atlas.md": "e8383aa5a244bfb323da03b6b5722a2faa6285f405fe5f41fbd7d614663cb929",
+    "references/maintenance.md": "b8e20427b1a913a043fbd3d811687bfefb7b29d398063f289bd2312dcce4ec70",
+    "references/owner-preferences.json": "737f2d4802670dfe8de48955d5f098731810ab513a66c165c598645eb0e9e6a5",
     "references/sources.md": "9ebf98a418efff2d8bb6302f244ec270d8eae77c6eaed9aeab5cc89a6e61862d",
     "requirements.txt": "0ff95e75c8bb3232f8764037cc30c30d0feaffb90239dac6ce5f88b6726b7c6c",
-    "scripts/demo.py": "59e147f62895f6411dc884045e687c7c26137de2652550ec629cd1bd9b4894da",
+    "scripts/demo.py": "78fa252c7973fad0e749fc84e08ac19f2bff660ba24410986eb1448a7bd6c761",
     "scripts/figure_corpus.py": "98f6c236459727983b867bf5366682f49e610e0b50af5913392c37decf9dd29e",
-    "scripts/figure_studio.py": "805393f28b5608c410955b82e3a9c77c49d19a51e08a1850c6cd31e97c15e9b8",
-    "scripts/literature_design.py": "b84de136c2ff2ef3a126720e8469be82e6b7761d6c4e7d6df6b2589bfc27f953",
-    "scripts/publication_examples.py": "587957b2fddb61f7465aa2f955b2a5aa13b33819a0dec2adcf00106e8e5f77e4",
+    "scripts/figure_studio.py": "c3b11762eb6e2c4a54e4144d319e817b0da9f2b425d7b78dacf987bf87d24712",
+    "scripts/literature_design.py": "6b80eba6c5b7f803d6b5fe6bae5d7ac35c2a1f2bed980d8d3c6b4e7ea5eb449a",
+    "scripts/preference_examples.py": "d35348ed54fc3838076659208231326d05b6d960304f43bd11b60ac41a08c6b2",
+    "scripts/publication_examples.py": "66c8315042cb658b88c8b68bf4cb4f2e684d6354a3590810f3c88d44a9d14631",
     "tests/test_corpus.py": "af64acae1a151cc90c0996c96e332f4abcff45292fc9e383c68e6ea907eefa07",
-    "tests/test_publication.py": "4a3ddf49c0c080936e6d104b60c844a58397a5d0fe19228d18fe6b3d59b4de1c",
-    "tests/test_studio.py": "c54f87dc7cecb975559418335df628e7fa1403445f0177b4447ad5dc7829c891"
+    "tests/test_publication.py": "7d72917b93b1f83cb5dd8fe81e5d78fc2f58e217390b31d4b8140a074d13903f",
+    "tests/test_studio.py": "c1e79d1d7b2b2d7b0edc50ecdd0f5c0b88bd6b9f19bdb308cdbd1208b5d285cf"
   },
   "literature_examples": {
     "status": "rendered_and_color_and_grayscale_visually_inspected",
@@ -113,7 +191,7 @@
     ],
     "source": "https://lib.usx.edu.cn/info/1904/4774.htm"
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "corpus": {
     "cutoff": "2026-12-02",
     "generated_at_utc": "2026-12-02T16:01:56.715421+00:00",
@@ -145,5 +223,16 @@
       "Figure indexing is not image acquisition or visual learning.",
       "Some sources remain inaccessible or unresolved."
     ]
+  },
+  "owner_preference": {
+    "source": "explicit user instruction 2026-12-03",
+    "file": "references/owner-preferences.json",
+    "blocked_legacy_types": [
+      "paired",
+      "scatter",
+      "trend"
+    ],
+    "distribution_renderer": "filled violin; no points, center marks or whiskers",
+    "scheduled_maintenance_prompts": "updated"
   }
 }

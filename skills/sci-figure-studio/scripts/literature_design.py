@@ -13,6 +13,13 @@ import urllib.error
 import urllib.request
 
 from figure_studio import API_URL, write_json, sha
+import re
+
+
+def reject_forbidden_encodings(plan):
+    forbidden = r'scatter|jitter|dot[ -]?(whisker|plot)|forest[ -]?plot|lollipop|raincloud|paired[ -]?(dot|line)|line[ -]?with[ -]?markers|散点|抖动点|点线|森林图|点误差棒|带点折线|雨云图'
+    if any(re.search(forbidden, str(panel.get('encoding','')), re.I) for panel in plan['panels']):
+        raise ValueError('Forbidden by owner preference: point/line encoding; redesign the figure.')
 
 
 def object_schema(properties):
@@ -60,7 +67,8 @@ def propose(brief, notes, images, model, key, opener=urllib.request.urlopen, ima
     approved_dois = {r["doi"] for r in sources}
     if len(images) != len(image_dois) or any(doi not in approved_dois for doi in image_dois):
         raise ValueError("Each reference image requires an eligible source DOI.")
-    content = [{"type": "input_text", "text": json.dumps({"brief": brief, "reference_notes": notes,
+    preferences=json.loads((Path(__file__).resolve().parents[1]/'references/owner-preferences.json').read_text())
+    content = [{"type": "input_text", "text": json.dumps({"brief": brief, "reference_notes": notes,"owner_preferences":preferences,
                 "only_permitted_style_sources": sources}, ensure_ascii=False)}]
     for path, doi in zip(images, image_dois):
         suffix = Path(path).suffix.lower()
@@ -89,6 +97,10 @@ def propose(brief, notes, images, model, key, opener=urllib.request.urlopen, ima
             "repetitive single-plot templates, fake CT images, invented data or redundant chart panels. "
             "Keep unknown statistical and journal requirements unresolved. Explain what should not be imitated. "
             "Return only schema JSON in the brief's language; this is a design proposal, not proof of compliance."
+            " The owner's explicit preference overrides all reference designs: NEVER use scatter/jittered points, "
+            "paired dot-lines, point-errorbar/forest plots, lollipops, lines with markers or rainclouds with points. "
+            "Choose patient-by-anatomy matrices, annotated heatmaps, filled densities without points, composition, "
+            "alluvial states or matched image/difference plates. Preserve uncertainty in numerical tables or appropriate areas."
         ),
         "input": [{"role": "user", "content": content}],
         "text": {"format": {"type": "json_schema", "name": "literature_figure_contract", "strict": True, "schema": SCHEMA}}}
@@ -118,6 +130,7 @@ def propose(brief, notes, images, model, key, opener=urllib.request.urlopen, ima
     approved = {(r["journal"], r["doi"]) for r in sources}
     if not plan["references"] or any((r.get("journal"), r.get("doi")) not in approved for r in plan["references"]):
         raise ValueError("Proposal contains missing, unverified, or disallowed journal references.")
+    reject_forbidden_encodings(plan)
     return {"proposal": plan, "api": {"provider": "OpenAI", "response_id": result.get("id"),
             "model": result.get("model", model), "usage": result.get("usage"), "store": False},
             "reference_images": [{"doi": doi, "sha256": sha(p)} for p, doi in zip(images, image_dois)],

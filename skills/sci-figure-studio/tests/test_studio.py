@@ -63,9 +63,21 @@ class IntegrityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unknown column"):
             studio.validate_design(design("scatter", "x", "fake"), pd.DataFrame({"x": [1], "y": [2]}))
 
+    def test_distribution_has_no_points_or_lines(self):
+        from matplotlib.collections import PathCollection
+        name,df,d=next(fixtures());fig,*_=studio.make_figure(df,d)
+        self.assertEqual(len(fig.axes[0].lines),0)
+        self.assertFalse(any(isinstance(x,PathCollection) for x in fig.axes[0].collections))
+        import matplotlib.pyplot as plt
+        plt.close(fig)
+
     def test_exports_real_dimensions_fonts_and_raster(self):
-        # All five paths must generate parseable deliverables at the requested size.
+        # Allowed paths export; historical point/line plans are rejected.
         for name, df, d in fixtures():
+            if name in ['paired','scatter','trend']:
+                with self.subTest(chart=name), self.assertRaisesRegex(ValueError,'Forbidden by owner'):
+                    studio.make_figure(df,d)
+                continue
             with self.subTest(chart=name), tempfile.TemporaryDirectory() as tmp:
                 out = Path(tmp) / "out"
                 report = studio.export(df, {"designs": [d], "source_sha256": "synthetic"}, out,
@@ -100,7 +112,7 @@ class ApiTests(unittest.TestCase):
         return result, captured
 
     def test_transport_and_provenance(self):
-        plan = {"designs": [design("scatter", "x", "y")]}
+        plan = {"designs": [design("heatmap", "x", "y", value='v')]}
         result, captured = self.call_with({"id": "response-test", "model": "test-model", "status": "completed",
             "output": [{"type": "message", "content": [{"type": "output_text", "text": json.dumps(plan)}]}]})
         self.assertEqual(captured["url"], "https://api.openai.com/v1/responses")

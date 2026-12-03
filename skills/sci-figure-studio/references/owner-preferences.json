@@ -1,0 +1,10 @@
+{
+  "owner": "liuzhiwei1997",
+  "updated": "2026-12-03",
+  "priority": "explicit_user_instruction_overrides_default_design_advice_and_legacy_examples",
+  "forbidden_encodings": ["scatter", "jittered_points", "paired_dot_line", "dot_whisker", "forest_plot", "lollipop", "line_with_markers", "raincloud_with_points"],
+  "blocked_legacy_chart_types": ["paired", "scatter", "trend"],
+  "preferred_alternatives": ["patient_by_anatomy_matrix", "annotated_heatmap", "filled_density_without_points", "distribution_violin_without_points_or_whiskers", "stacked_composition", "alluvial_state_transitions", "matched_image_plate_with_difference_map", "numerical_interval_table"],
+  "uncertainty": "Preserve patient-level estimates and interval methods in numerical tables or justified area encodings. Never omit uncertainty merely to obey a style preference.",
+  "data_integrity": "Preserve pairing, missingness, sample units, denominators, and unfavorable results. Alternative encoding must not change data or imply new conclusions."
+}

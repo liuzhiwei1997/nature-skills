@@ -53,6 +53,11 @@ class LiteraturePolicyTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "disallowed journal"):
             self.call(self.plan("Unknown Journal", "10.0000/fake"))
 
+    def test_owner_preference_overrides_eligible_paper_style(self):
+        plan=self.plan();plan['panels'][0]['encoding']='forest plot with confidence intervals'
+        with self.assertRaisesRegex(ValueError,'Forbidden by owner'):
+            self.call(plan)
+
     def test_unattributed_images_are_rejected_before_network(self):
         with self.assertRaisesRegex(ValueError, "eligible source DOI"):
             propose("brief", "notes", ["not-opened.png"], "test", "TEST-ONLY")

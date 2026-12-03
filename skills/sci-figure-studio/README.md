@@ -1,4 +1,6 @@
-# SCI Figure Studio — 使用说明
+# SCI Figure Studio
+
+**1.2.0：按用户要求禁用散点、配对点线、点误差棒、森林图与带点折线。** 当前展示采用矩阵、无点密度、面积、数值区间表和状态流。
 
 这是可安装的 Codex skill，也包含可独立运行的 Python CLI。
 默认只在本地读取数据；`plan` 和文献构图命令在明确允许后各向 OpenAI 发起一次请求。
@@ -16,11 +18,11 @@
 这些候选记录还需主题筛选；没有访问或未实际看图的部分不计为完成学习。
 检索器的 source registry 是有依据的可核验子集，仍需扩展，不能冒充所有合格期刊全集。
 
-![放疗剂量比较的原创解析体模布局研究](assets/previews/radiotherapy-composite.png)
+![放疗剂量区间面积与分布布局研究](assets/previews/dose-envelopes-density.png)
 
-![多中心影像分割的原创模拟数据布局研究](assets/previews/imaging-composite.png)
+![多中心影像分割的原创模拟数据布局研究](assets/previews/imaging-matrix-density.png)
 
-上图使用解析体模和模拟队列，不是患者影像、临床证据或真实 API 输出。
+上图使用模拟队列，不是患者影像、临床证据或真实 API 输出。
 
 ## 用文献指导多面板构图（首选）
 
@@ -43,12 +45,13 @@ python scripts/literature_design.py \
 复现本页完整布局研究：
 
 ```bash
-python scripts/publication_examples.py --out outputs/publication-study
+python scripts/preference_examples.py --out outputs/preference-study
 ```
 
-导出 PDF/SVG/400 dpi RGB TIFF/PNG、解析体模数组、模拟受试者表、DVH、图注和 manifest。
-布局、物理比例、病例对照和统计层次可参考；真实数据、结果和期刊参数须重新核验。
-下方 figure_studio.py 的五类单图用于基础模块与功能验证。
+导出 PDF/SVG/400 dpi RGB TIFF/PNG、区间数值表、状态计数、图注和 manifest。
+模拟源数据在 examples/review-data；本轮未调用真实 OpenAI API。
+布局和统计层次可参考；真实数据、结果和期刊参数须重新核验。
+当前基础 CLI 允许无点密度分布和热图；paired/scatter/trend 旧方案会被拒绝。
 
 ## 安装 skill
 
@@ -138,7 +141,7 @@ TIFF 为 RGB LZW。项目间字号与字体应保持一致；中文图可指定�
 python scripts/demo.py --out outputs/synthetic-demo
 ```
 
-生成五种明确标有 SYNTHETIC DEMO 的图。示例方案为手写测试夹具，**没有调用 API**。
+生成无点密度与热图两种明确标有 SYNTHETIC DEMO 的图。示例方案为手写测试夹具，**没有调用 API**。
 可用于检查安装、导出、字体与不同设计路径，不是研究数据。
 
 ## 自动维护

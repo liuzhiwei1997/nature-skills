@@ -6,12 +6,22 @@ description: >-
   提出有依据的设计方案，使用真实数据和可复现代码生成最终数据图；减少模板感，
   核验目标期刊的实时要求，交付可编辑源文件、图注、来源和质量检查记录。
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   maintainer: liuzhiwei1997
-  reviewed: "2026-12-02"
+  reviewed: "2026-12-03"
 ---
 
 # SCI Figure Studio
+
+## 用户明确禁用的表达（最高优先级）
+
+用户于 2026-12-03 明确要求：以后不再出现示例中的点线图。
+禁止散点/抖动点、配对点线、点加误差棒、森林图、棒棒糖图、带点折线及含散点的雨云图。
+不能改颜色、点形、横竖方向后重新交付同类图。此要求优先于下文通用建议、文献原图和旧版样例。
+读取 [owner-preferences.json](references/owner-preferences.json)；旧 paired/scatter/trend 渲染入口已阻止。
+按研究问题改用病例—器官矩阵、注释热图、无点密度/小提琴、构成图、状态迁移流图，
+或真实影像配对与差值板。置信区间可放入数值表，不能删去不确定性、负面结果或患者配对信息。
+旧的点线示例仅属历史记录，不得再作为推荐样例或继续运行其出图函数。
 
 服务于证据表达，而非固定的“Nature 风”模板。中文沟通优先；英文投稿图默认用准确、
 简洁的英文标签。论文图、幻灯片和图形摘要按各自用途设计。
@@ -98,9 +108,9 @@ API 返回受 schema 约束的绘图方案，包含备选、理由和待审查�
 
 ## 三、实现设计
 
-内置 renderer 支持 distribution、paired、scatter、trend、heatmap，
-是常用起点，并非所有科研问题的万能绘图器。更复杂的多面板、ROC/PR、
-校准、Bland–Altman、生存分析、森林图、DVH、剂量差图，按设计指南另写可复现脚本。
+内置 renderer 现在只出无点 density distribution 与 heatmap；paired/scatter/trend 保留旧数据校验兼容，
+禁止出图。更复杂任务按研究问题使用病例矩阵、无点密度、构成、状态流或真实影像/差值板，
+另写可复现脚本；优先复用 scripts/preference_examples.py。不要因旧文档提过森林/散点就恢复它们。
 统计量、区间、p 值均来自核验后的计算或用户已确认的分析，不能让 LLM 编造。
 
 editorial、clinical、technical 三个基础风格用于不同任务，不对应任何期刊认证。

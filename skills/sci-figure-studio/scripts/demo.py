@@ -52,6 +52,8 @@ def main():
     root.mkdir(parents=True, exist_ok=True)
     reports = []
     for name, df, d in fixtures():
+        if name not in ['distribution','heatmap']:
+            continue  # Historical fixtures remain for data-integrity tests only.
         csv = root / f"{name}.csv"
         if csv.exists():
             raise ValueError("Demo files already exist; choose a new directory.")
